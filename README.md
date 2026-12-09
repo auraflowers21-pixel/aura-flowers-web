@@ -16,7 +16,8 @@ Web estática (HTML, CSS y JavaScript, sin dependencias) publicada con GitHub Pa
 | Página | Para qué |
 |---|---|
 | `index.html` | Portada, colección, historia, taller, a medida, Instagram, preguntas y contacto |
-| `producto.html?id=ID` | Ficha de cada pieza (enlace ideal para anuncios) |
+| `ID.html` (p. ej. `collar-narciso.html`) | Página propia de cada pieza, generada automáticamente (enlace ideal para anuncios y para Google) |
+| `producto.html?id=ID` | Enlace antiguo: redirige a la página de la pieza (los enlaces de anuncios ya publicados siguen funcionando) |
 | `checkout.html` | Carrito → datos → envío → pago → confirmación |
 | `legal.html` | Aviso legal, condiciones de venta, privacidad y cookies |
 
@@ -56,3 +57,12 @@ La pieza sigue visible en la web con la etiqueta **VENDIDA** y el botón «Encar
 - `assets/hero/`, `assets/taller/`: fotos de la portada, del taller y de ambiente.
 - `assets/historia/`: fotos de infancia (solo se usan en la historia).
 - `assets/aura/`, `assets/ig/`: fotos de las piezas. Las de `assets/ig/` son de baja resolución (360×640); conviene sustituirlas por fotos originales.
+
+## Velocidad y SEO (cómo funciona)
+
+- **Páginas de cada pieza:** `herramientas/generar-paginas.mjs` crea `ID.html` para cada pieza de `js/productos.js`, con su título, descripción, imagen para compartir y datos estructurados (schema.org `Product` + `BreadcrumbList`), y pinta la colección dentro de `index.html` para que Google y las IA la lean sin JavaScript. También genera `sitemap.xml`, `llms.txt` (resumen de la marca para ChatGPT, Claude, Perplexity…) y `js/generado.js`.
+- **Se ejecuta solo:** la acción `.github/workflows/generar-paginas.yml` lo lanza cada vez que subes cambios de piezas, configuración o fotos, guarda el resultado y vuelve a publicar la web. Para lanzarlo a mano: pestaña **Actions → Generar páginas y fotos → Run workflow**. En tu ordenador: `node herramientas/generar-paginas.mjs`.
+- **Fotos:** sube las fotos en JPG como siempre; se crean solas sus versiones WebP (`foto.webp` y `foto-480.webp` para móvil) y la web las usa automáticamente.
+- **Vídeo de portada:** si lo cambias, comprímelo antes (H.264, sin audio, ~1–1,5 Mbps); `aura-hero-720.mp4` es el que se usa casi siempre.
+- **Datos estructurados de la portada** (`index.html`, bloque `application/ld+json`): tienda (`JewelryStore`), web y preguntas frecuentes. Si cambias el teléfono, la dirección o las redes, actualízalos también ahí.
+- **Si cambias de dominio** (p. ej. a auraflowers21.com): cambia `marca.url` en `js/config.js`, las URL de `index.html`, `legal.html`, `robots.txt` y las rutas `/aura-flowers-web/` de `404.html`, y vuelve a generar.

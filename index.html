@@ -8,7 +8,9 @@
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#f8f4ed">
 <link rel="canonical" href="https://auraflowers21-pixel.github.io/aura-flowers-web/">
-<link rel="icon" type="image/png" href="assets/brand/favicon-512.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/brand/favicon-192.png">
+<link rel="manifest" href="site.webmanifest">
 <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
 
 <!-- Open Graph / redes sociales -->
@@ -23,34 +25,161 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Logotipo de Aura Flowers junto a un colgante con una orquídea natural">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aura Flowers · Flores naturales convertidas en joyas únicas">
+<meta name="twitter:description" content="Orquídeas y flores reales preservadas a mano en piezas exclusivas. Hecho en Lloret de Mar.">
+<meta name="twitter:image" content="https://auraflowers21-pixel.github.io/aura-flowers-web/assets/brand/og-image.jpg">
+<meta name="author" content="Aura Flowers">
+<meta name="geo.region" content="ES-GI">
+<meta name="geo.placename" content="Lloret de Mar">
 
 <!-- Los píxeles de Meta, TikTok, Google Analytics y Google Ads NO se pegan aquí:
      se activan escribiendo su ID en js/config.js → seguimiento. -->
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap"></noscript>
 <link rel="stylesheet" href="css/aura.css">
-<link rel="preload" as="image" href="assets/video/aura-hero-portada.jpg">
-<script>(function(){var c="js",r=document.documentElement;try{if(sessionStorage.getItem("aura_intro")||matchMedia("(prefers-reduced-motion: reduce)").matches)c+=" intro-seen";else c+=" intro-pending";sessionStorage.setItem("aura_intro","1")}catch(e){c+=" intro-seen"}r.className=c;setTimeout(function(){r.classList.remove("intro-pending")},2600)})();</script>
+<link rel="preload" as="image" href="assets/video/aura-hero-portada.webp" fetchpriority="high">
+<script>(function(){var c="js",r=document.documentElement;try{if(sessionStorage.getItem("aura_intro")||matchMedia("(prefers-reduced-motion: reduce)").matches)c+=" intro-seen";else c+=" intro-pending";sessionStorage.setItem("aura_intro","1")}catch(e){c+=" intro-seen"}r.className=c;setTimeout(function(){r.classList.remove("intro-pending")},1300)})();</script>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "JewelryStore",
-  "name": "Aura Flowers",
-  "description": "Joyería artesanal con flores naturales preservadas en resina, hecha a mano en Lloret de Mar.",
-  "url": "https://auraflowers21-pixel.github.io/aura-flowers-web/",
-  "logo": "https://auraflowers21-pixel.github.io/aura-flowers-web/assets/brand/aura-logo-original.jpg",
-  "image": "https://auraflowers21-pixel.github.io/aura-flowers-web/assets/brand/og-image.jpg",
-  "telephone": "+34 633 84 70 52",
-  "founder": { "@type": "Person", "name": "Amanda" },
-  "address": { "@type": "PostalAddress", "addressLocality": "Lloret de Mar", "addressRegion": "Girona", "addressCountry": "ES" },
-  "sameAs": ["https://www.instagram.com/aura_flowers21/"]
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": [
+    "JewelryStore",
+    "LocalBusiness"
+   ],
+   "@id": "https://auraflowers21-pixel.github.io/aura-flowers-web/#tienda",
+   "name": "Aura Flowers",
+   "alternateName": "Aura Flowers Joyería Botánica",
+   "description": "Joyería artesanal con flores naturales (orquídeas, rosas, margaritas, narcisos) preservadas a mano en resina. Collares, pendientes y anillos de piezas únicas y joyas a medida con las flores del cliente, creadas por Amanda en Lloret de Mar.",
+   "url": "https://auraflowers21-pixel.github.io/aura-flowers-web/",
+   "logo": "https://auraflowers21-pixel.github.io/aura-flowers-web/assets/brand/aura-logo-original.jpg",
+   "image": [
+    "https://auraflowers21-pixel.github.io/aura-flowers-web/assets/brand/og-image.jpg",
+    "https://auraflowers21-pixel.github.io/aura-flowers-web/assets/productos/colgante-orquidea-fucsia.jpg"
+   ],
+   "telephone": "+34633847052",
+     "currenciesAccepted": "EUR",
+   "paymentAccepted": "Bizum, Transferencia bancaria",
+   "founder": {
+    "@type": "Person",
+    "name": "Amanda",
+    "jobTitle": "Fundadora y artesana"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Lloret de Mar",
+    "addressRegion": "Girona",
+    "postalCode": "17310",
+    "addressCountry": "ES"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "España"
+   },
+   "knowsAbout": [
+    "joyería con flores naturales",
+    "flores preservadas en resina",
+    "orquídeas",
+    "joyas personalizadas con flores de ramo de novia"
+   ],
+   "makesOffer": [
+    {
+     "@type": "Offer",
+     "itemOffered": {
+      "@type": "Service",
+      "name": "Joya a medida con tus flores",
+      "description": "Conservación de flores del cliente (ramo de novia, aniversario, recuerdos) y diseño de una joya única."
+     }
+    }
+   ],
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+34633847052",
+    "contactType": "customer service",
+    "availableLanguage": [
+     "es"
+    ]
+   },
+   "sameAs": [
+    "https://www.instagram.com/aura_flowers21/"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://auraflowers21-pixel.github.io/aura-flowers-web/#web",
+   "url": "https://auraflowers21-pixel.github.io/aura-flowers-web/",
+   "name": "Aura Flowers",
+   "inLanguage": "es-ES",
+   "publisher": {
+    "@id": "https://auraflowers21-pixel.github.io/aura-flowers-web/#tienda"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://auraflowers21-pixel.github.io/aura-flowers-web/#preguntas",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Cómo funciona la compra?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Añades tus piezas al carrito, rellenas tus datos y la dirección de envío y eliges Bizum o transferencia. Al recibir tu pedido te confirmamos la disponibilidad, el importe total y el envío, y te indicamos cómo pagar. En cuanto recibimos el pago, preparamos tu pieza."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Las flores son reales?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, al 100 %. Cada pieza contiene flores naturales que se recogen, se secan y se encapsulan a mano. Por eso ninguna joya es igual a otra y los tonos pueden variar ligeramente respecto a las fotos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué significa «pieza única»?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Que solo existe una. Cuando alguien la compra, se marca como agotada y deja de estar disponible, aunque la seguimos mostrando en la colección como parte de nuestro archivo. Si te enamora una pieza agotada, podemos crear una similar para ti."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto tarda en llegar mi pedido?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cada pieza se prepara a mano y sale desde Lloret de Mar. Al confirmar tu pedido te indicamos el plazo estimado y, cuando se envíe, el número de seguimiento."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo cuido mi joya?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Evita el contacto prolongado con agua, perfumes y cremas, y no la dejes al sol directo durante horas. Guárdala en su caja y límpiala con un paño suave."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo devolver mi pedido?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tienes 14 días desde la entrega para desistir de la compra de piezas del catálogo. Las piezas personalizadas o hechas con tus flores no admiten devolución salvo defecto. Consulta todos los detalles en las condiciones de venta."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
+<!-- LISTA:INICIO --><script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Colección de Aura Flowers","itemListElement":[{"@type":"ListItem","position":1,"url":"https://auraflowers21-pixel.github.io/aura-flowers-web/colgante-orquidea-fucsia.html","name":"Colgante Orquídea Fucsia"},{"@type":"ListItem","position":2,"url":"https://auraflowers21-pixel.github.io/aura-flowers-web/collar-orquidea-burdeos.html","name":"Collar Orquídea Burdeos"},{"@type":"ListItem","position":3,"url":"https://auraflowers21-pixel.github.io/aura-flowers-web/conjunto-orquidea-burdeos.html","name":"Conjunto Orquídea Burdeos"},{"@type":"ListItem","position":4,"url":"https://auraflowers21-pixel.github.io/aura-flowers-web/collar-rosa-eterna.html","name":"Collar Rosa Eterna"},{"@type":"ListItem","position":5,"url":"https://auraflowers21-pixel.github.io/aura-flowers-web/collar-narciso.html","name":"Collar Narciso"},{"@type":"ListItem","position":6,"url":"https://auraflowers21-pixel.github.io/aura-flowers-web/colgante-narciso-libelula.html","name":"Colgante Narciso y Libélula"},{"@type":"ListItem","position":7,"url":"https://auraflowers21-pixel.github.io/aura-flowers-web/colgante-buganvilla.html","name":"Colgante Buganvilla"},{"@type":"ListItem","position":8,"url":"https://auraflowers21-pixel.github.io/aura-flowers-web/pendientes-jardin-azul.html","name":"Pendientes Jardín Azul"},{"@type":"ListItem","position":9,"url":"https://auraflowers21-pixel.github.io/aura-flowers-web/anillo-cielo-azul.html","name":"Anillo Cielo Azul"},{"@type":"ListItem","position":10,"url":"https://auraflowers21-pixel.github.io/aura-flowers-web/anillos-perla-granate.html","name":"Anillos Pétalo"},{"@type":"ListItem","position":11,"url":"https://auraflowers21-pixel.github.io/aura-flowers-web/colgante-orquidea-lila.html","name":"Colgante Orquídea Lila"},{"@type":"ListItem","position":12,"url":"https://auraflowers21-pixel.github.io/aura-flowers-web/pendientes-margarita-lila.html","name":"Pendientes Margarita Lila"},{"@type":"ListItem","position":13,"url":"https://auraflowers21-pixel.github.io/aura-flowers-web/pendientes-margaritas.html","name":"Pendientes Margaritas"},{"@type":"ListItem","position":14,"url":"https://auraflowers21-pixel.github.io/aura-flowers-web/pendientes-jardin-rosa.html","name":"Pendientes Jardín Rosa"},{"@type":"ListItem","position":15,"url":"https://auraflowers21-pixel.github.io/aura-flowers-web/pendientes-gota-flor-blanca.html","name":"Pendientes Gota Flor Blanca"},{"@type":"ListItem","position":16,"url":"https://auraflowers21-pixel.github.io/aura-flowers-web/caja-regalo-flores.html","name":"Caja Regalo Flores"}]}</script><!-- LISTA:FIN -->
 </head>
 <body class="vhero-page">
-<div class="intro" aria-hidden="true"><img src="assets/brand/aura-logo-dorado.png" alt="" width="700" height="838"></div>
+<div class="intro" aria-hidden="true"><img src="assets/brand/aura-logo-dorado.webp" alt="" width="700" height="838"></div>
 <div class="progress" aria-hidden="true"><span></span></div>
 <a class="skip" href="#main">Saltar al contenido</a>
 
@@ -64,8 +193,8 @@
     </nav>
     <button class="burger" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
     <a class="brand" href="#inicio" aria-label="Aura Flowers, inicio">
-      <img class="brand-orchid" src="assets/brand/aura-orquidea-dorado.png" alt="" width="300" height="280">
-      <img src="assets/brand/aura-texto-dorado.png" alt="Aura" width="600" height="164">
+      <img class="brand-orchid" src="assets/brand/aura-orquidea-dorado.webp" alt="" width="300" height="280">
+      <img src="assets/brand/aura-texto-dorado.webp" alt="Aura" width="600" height="164">
     </a>
     <div class="header-actions">
       <a class="icon-btn" data-social="instagram" href="#" aria-label="Instagram de Aura Flowers"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".5"/></svg></a>
@@ -88,10 +217,10 @@
   <!-- ================================ PORTADA · VÍDEO ================================
        Vídeo: assets/video/aura-hero.mp4 · Portada mientras carga: assets/video/aura-hero-portada.jpg -->
   <section class="vhero" id="inicio" aria-labelledby="hero-title" data-vhero>
-    <div class="vhero-bg" aria-hidden="true"><video data-vbg muted loop playsinline preload="none" poster="assets/video/aura-hero-portada.jpg"></video></div>
+    <div class="vhero-bg" aria-hidden="true"><video data-vbg muted loop playsinline preload="none" poster="assets/video/aura-hero-portada.webp"></video></div>
     <div class="vhero-stage">
       <div class="vhero-frame" data-vframe>
-        <video data-vmain data-src-sd="assets/video/aura-hero-720.mp4" data-src-hd="assets/video/aura-hero-1080.mp4" poster="assets/video/aura-hero-portada.jpg" autoplay muted loop playsinline preload="auto" aria-label="Vídeo de Aura Flowers: piezas, taller y empaquetado"></video>
+        <video data-vmain data-src-sd="assets/video/aura-hero-720.mp4" data-src-hd="assets/video/aura-hero-1080.mp4" poster="assets/video/aura-hero-portada.webp" autoplay muted loop playsinline preload="auto" aria-label="Vídeo de Aura Flowers: piezas, taller y empaquetado"></video>
         <audio data-vaudio src="assets/video/aura-musica.m4a" loop preload="none"></audio>
         <span class="vhero-progress" aria-hidden="true"><span data-vprog></span></span>
       </div>
@@ -117,7 +246,7 @@
     </div>
     <div class="container hero-grid">
       <div class="hero-copy">
-        <img class="hero-logo reveal" src="assets/brand/aura-logo-dorado.png" alt="Aura Flowers" width="700" height="838" loading="lazy">
+        <img class="hero-logo reveal" src="assets/brand/aura-logo-dorado.webp" alt="Aura Flowers" width="700" height="838" loading="lazy">
         <span class="hero-logo-sub reveal">Flowers · Joyería botánica</span>
         <h2 id="brand-title" class="hero-h" data-split>Cada flor, convertida en <em>una pieza única.</em></h2>
         <p class="lead reveal">Orquídeas y flores reales preservadas a mano en piezas únicas. Creadas una a una en Lloret de Mar para guardar tus momentos más bonitos.</p>
@@ -135,18 +264,18 @@
       <div class="hero-visual reveal">
         <div class="arch">
           <div class="slides" data-slides>
-            <div class="slide is-active"><img src="assets/productos/colgante-orquidea-fucsia.jpg" alt="Colgante con una orquídea fucsia natural preservada en resina" width="900" height="1600" loading="lazy" decoding="async"></div>
-            <div class="slide"><img src="assets/productos/collar-orquidea-burdeos.jpg" alt="Collar con una orquídea burdeos natural y cadena de mariposas" width="900" height="1600" loading="lazy" decoding="async"></div>
-            <div class="slide"><img src="assets/productos/collar-rosa-eterna.jpg" alt="Collar con una rosa natural preservada y cadena de corazones" width="1080" height="1918" loading="lazy" decoding="async"></div>
-            <div class="slide"><img src="assets/productos/colgante-narciso-libelula.jpg" alt="Colgante con un narciso natural en aro dorado y libélula" width="900" height="1600" loading="lazy" decoding="async"></div>
+            <div class="slide is-active"><img src="assets/productos/colgante-orquidea-fucsia.webp" srcset="assets/productos/colgante-orquidea-fucsia-480.webp 480w, assets/productos/colgante-orquidea-fucsia.webp 1000w" sizes="(max-width: 900px) 90vw, 45vw" alt="Colgante con una orquídea fucsia natural preservada en resina" width="900" height="1600" loading="lazy" decoding="async"></div>
+            <div class="slide"><img src="assets/productos/collar-orquidea-burdeos.webp" srcset="assets/productos/collar-orquidea-burdeos-480.webp 480w, assets/productos/collar-orquidea-burdeos.webp 1000w" sizes="(max-width: 900px) 90vw, 45vw" alt="Collar con una orquídea burdeos natural y cadena de mariposas" width="900" height="1600" loading="lazy" decoding="async"></div>
+            <div class="slide"><img src="assets/productos/collar-rosa-eterna.webp" srcset="assets/productos/collar-rosa-eterna-480.webp 480w, assets/productos/collar-rosa-eterna.webp 1000w" sizes="(max-width: 900px) 90vw, 45vw" alt="Collar con una rosa natural preservada y cadena de corazones" width="1080" height="1918" loading="lazy" decoding="async"></div>
+            <div class="slide"><img src="assets/productos/colgante-narciso-libelula.webp" srcset="assets/productos/colgante-narciso-libelula-480.webp 480w, assets/productos/colgante-narciso-libelula.webp 1000w" sizes="(max-width: 900px) 90vw, 45vw" alt="Colgante con un narciso natural en aro dorado y libélula" width="900" height="1600" loading="lazy" decoding="async"></div>
           </div>
           <div class="slide-dots" data-dots></div>
         </div>
         <div class="seal" aria-hidden="true">
           <svg viewBox="0 0 200 200"><defs><path id="sealp" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#sealp">Piezas únicas · Flores naturales · Hecho a mano ·</textPath></text></svg>
-          <img src="assets/brand/aura-orquidea-dorado.png" alt="" width="300" height="280">
+          <img src="assets/brand/aura-orquidea-dorado.webp" alt="" width="300" height="280">
         </div>
-        <div class="hero-round"><img src="assets/hero/hibisco-margarita.jpg" alt="Collar con una margarita natural" width="904" height="1358" decoding="async"></div>
+        <div class="hero-round"><img src="assets/hero/hibisco-margarita.webp" srcset="assets/hero/hibisco-margarita-480.webp 480w, assets/hero/hibisco-margarita.webp 1000w" sizes="200px" alt="Collar con una margarita natural" width="904" height="1358" decoding="async"></div>
       </div>
     </div>
   </section>
@@ -173,7 +302,7 @@
         <p>Estas piezas ya tienen dueña: cada una es única y no se repite. Descubre el estilo de Aura Flowers y encarga la tuya, inspirada en la que más te guste.</p>
         <a class="btn btn--sm" data-wa data-wa-text="¡Hola Aura Flowers! 🌸 He visto vuestras piezas y me gustaría encargar una para mí." href="#">Encargar mi pieza <i class="arr" aria-hidden="true"></i></a>
       </div>
-      <div class="grid" data-grid></div>
+      <div class="grid" data-grid><!-- COLECCION:INICIO --><article class="card is-agotado" data-cat="collares" data-estado="agotado"><a class="card-media" href="colgante-orquidea-fucsia.html" aria-label="Colgante Orquídea Fucsia"><img src="assets/productos/colgante-orquidea-fucsia.webp" srcset="assets/productos/colgante-orquidea-fucsia-480.webp 480w, assets/productos/colgante-orquidea-fucsia.webp 1000w" sizes="(max-width: 640px) 46vw, (max-width: 1100px) 30vw, 360px" alt="Colgante Orquídea Fucsia" loading="lazy" decoding="async" width="900" height="1200" style="object-position:50% 42%"><span class="state"><span>Vendida</span></span></a><div class="card-body"><p class="card-cat">Collares</p><h3 class="card-title"><a href="colgante-orquidea-fucsia.html">Colgante Orquídea Fucsia</a></h3><p class="card-desc">Una orquídea Phalaenopsis fucsia, entera y natural, preservada en resina sobre cadena dorada.</p><p class="card-mat">Orquídea Phalaenopsis natural · Dorada</p><div class="card-actions card-actions--one"><a class="btn btn--line btn--sm" href="colgante-orquidea-fucsia.html">Encargar una similar</a></div></div></article><article class="card is-agotado" data-cat="collares" data-estado="agotado"><a class="card-media" href="collar-orquidea-burdeos.html" aria-label="Collar Orquídea Burdeos"><img src="assets/productos/collar-orquidea-burdeos.webp" srcset="assets/productos/collar-orquidea-burdeos-480.webp 480w, assets/productos/collar-orquidea-burdeos.webp 1000w" sizes="(max-width: 640px) 46vw, (max-width: 1100px) 30vw, 360px" alt="Collar Orquídea Burdeos" loading="lazy" decoding="async" width="900" height="1200" style="object-position:50% 45%"><span class="state"><span>Vendida</span></span></a><div class="card-body"><p class="card-cat">Collares</p><h3 class="card-title"><a href="collar-orquidea-burdeos.html">Collar Orquídea Burdeos</a></h3><p class="card-desc">Una orquídea Cymbidium burdeos en collar en Y, con cadena dorada de pequeñas mariposas.</p><p class="card-mat">Orquídea Cymbidium natural · Dorada con mariposas, en Y</p><div class="card-actions card-actions--one"><a class="btn btn--line btn--sm" href="collar-orquidea-burdeos.html">Encargar una similar</a></div></div></article><article class="card is-agotado" data-cat="collares" data-estado="agotado"><a class="card-media" href="conjunto-orquidea-burdeos.html" aria-label="Conjunto Orquídea Burdeos"><img src="assets/productos/conjunto-orquidea-burdeos.webp" srcset="assets/productos/conjunto-orquidea-burdeos-480.webp 480w, assets/productos/conjunto-orquidea-burdeos.webp 1000w" sizes="(max-width: 640px) 46vw, (max-width: 1100px) 30vw, 360px" alt="Conjunto Orquídea Burdeos" loading="lazy" decoding="async" width="900" height="1200" style="object-position:50% 35%"><span class="state"><span>Vendida</span></span></a><div class="card-body"><p class="card-cat">Collares</p><h3 class="card-title"><a href="conjunto-orquidea-burdeos.html">Conjunto Orquídea Burdeos</a></h3><p class="card-desc">Collar de orquídea burdeos con doble cadena y anillo en forma de gota con pétalos de orquídea.</p><p class="card-mat">Orquídea Cymbidium natural · Collar y anillo en gota</p><div class="card-actions card-actions--one"><a class="btn btn--line btn--sm" href="conjunto-orquidea-burdeos.html">Encargar una similar</a></div></div></article><article class="card is-agotado" data-cat="collares" data-estado="agotado"><a class="card-media" href="collar-rosa-eterna.html" aria-label="Collar Rosa Eterna"><img src="assets/productos/collar-rosa-eterna.webp" srcset="assets/productos/collar-rosa-eterna-480.webp 480w, assets/productos/collar-rosa-eterna.webp 1000w" sizes="(max-width: 640px) 46vw, (max-width: 1100px) 30vw, 360px" alt="Collar Rosa Eterna" loading="lazy" decoding="async" width="900" height="1200" style="object-position:50% 45%"><span class="state"><span>Vendida</span></span></a><div class="card-body"><p class="card-cat">Collares</p><h3 class="card-title"><a href="collar-rosa-eterna.html">Collar Rosa Eterna</a></h3><p class="card-desc">Una rosa natural preservada en collar en Y, con cadena dorada de corazones.</p><p class="card-mat">Rosa natural · Dorada con corazones, en Y</p><div class="card-actions card-actions--one"><a class="btn btn--line btn--sm" href="collar-rosa-eterna.html">Encargar una similar</a></div></div></article><article class="card is-agotado" data-cat="collares" data-estado="agotado"><a class="card-media" href="collar-narciso.html" aria-label="Collar Narciso"><img src="assets/productos/collar-narciso.webp" srcset="assets/productos/collar-narciso-480.webp 480w, assets/productos/collar-narciso.webp 1000w" sizes="(max-width: 640px) 46vw, (max-width: 1100px) 30vw, 360px" alt="Collar Narciso" loading="lazy" decoding="async" width="900" height="1200" style="object-position:55% 45%"><span class="state"><span>Vendida</span></span></a><div class="card-body"><p class="card-cat">Collares</p><h3 class="card-title"><a href="collar-narciso.html">Collar Narciso</a></h3><p class="card-desc">Un narciso blanco natural con corazón dorado, sobre collar largo de doble cadena.</p><p class="card-mat">Narciso natural · Dorada, doble y larga</p><div class="card-actions card-actions--one"><a class="btn btn--line btn--sm" href="collar-narciso.html">Encargar una similar</a></div></div></article><article class="card is-agotado" data-cat="collares" data-estado="agotado"><a class="card-media" href="colgante-narciso-libelula.html" aria-label="Colgante Narciso y Libélula"><img src="assets/productos/colgante-narciso-libelula.webp" srcset="assets/productos/colgante-narciso-libelula-480.webp 480w, assets/productos/colgante-narciso-libelula.webp 1000w" sizes="(max-width: 640px) 46vw, (max-width: 1100px) 30vw, 360px" alt="Colgante Narciso y Libélula" loading="lazy" decoding="async" width="900" height="1200" style="object-position:50% 50%"><span class="state"><span>Vendida</span></span></a><div class="card-body"><p class="card-cat">Collares</p><h3 class="card-title"><a href="colgante-narciso-libelula.html">Colgante Narciso y Libélula</a></h3><p class="card-desc">Un narciso natural dentro de un aro dorado, con una libélula dorada colgando.</p><p class="card-mat">Narciso natural · Aro y libélula dorados</p><div class="card-actions card-actions--one"><a class="btn btn--line btn--sm" href="colgante-narciso-libelula.html">Encargar una similar</a></div></div></article><article class="card is-agotado" data-cat="collares" data-estado="agotado"><a class="card-media" href="colgante-buganvilla.html" aria-label="Colgante Buganvilla"><img src="assets/productos/colgante-buganvilla.webp" srcset="assets/productos/colgante-buganvilla-480.webp 480w, assets/productos/colgante-buganvilla.webp 1000w" sizes="(max-width: 640px) 46vw, (max-width: 1100px) 30vw, 360px" alt="Colgante Buganvilla" loading="lazy" decoding="async" width="900" height="1200" style="object-position:40% 45%"><span class="state"><span>Vendida</span></span></a><div class="card-body"><p class="card-cat">Collares</p><h3 class="card-title"><a href="colgante-buganvilla.html">Colgante Buganvilla</a></h3><p class="card-desc">Una bráctea de buganvilla natural bajo un disco dorado martelé y un aro fino.</p><p class="card-mat">Buganvilla natural · Disco martelé y aro dorados</p><div class="card-actions card-actions--one"><a class="btn btn--line btn--sm" href="colgante-buganvilla.html">Encargar una similar</a></div></div></article><article class="card is-agotado" data-cat="pendientes" data-estado="agotado"><a class="card-media" href="pendientes-jardin-azul.html" aria-label="Pendientes Jardín Azul"><img src="assets/productos/pendientes-jardin-azul.webp" srcset="assets/productos/pendientes-jardin-azul-480.webp 480w, assets/productos/pendientes-jardin-azul.webp 1000w" sizes="(max-width: 640px) 46vw, (max-width: 1100px) 30vw, 360px" alt="Pendientes Jardín Azul" loading="lazy" decoding="async" width="900" height="1200" style="object-position:50% 42%"><span class="state"><span>Vendida</span></span></a><div class="card-body"><p class="card-cat">Pendientes</p><h3 class="card-title"><a href="pendientes-jardin-azul.html">Pendientes Jardín Azul</a></h3><p class="card-desc">Diminutas flores blancas sobre pétalos azules, en círculo de resina con borde dorado.</p><p class="card-mat">Flores blancas y pétalos azules · Botón martelé dorado</p><div class="card-actions card-actions--one"><a class="btn btn--line btn--sm" href="pendientes-jardin-azul.html">Encargar una similar</a></div></div></article><article class="card is-agotado" data-cat="anillos" data-estado="agotado"><a class="card-media" href="anillo-cielo-azul.html" aria-label="Anillo Cielo Azul"><img src="assets/productos/anillo-cielo-azul.webp" srcset="assets/productos/anillo-cielo-azul-480.webp 480w, assets/productos/anillo-cielo-azul.webp 1000w" sizes="(max-width: 640px) 46vw, (max-width: 1100px) 30vw, 360px" alt="Anillo Cielo Azul" loading="lazy" decoding="async" width="900" height="1200" style="object-position:50% 38%"><span class="state"><span>Vendida</span></span></a><div class="card-body"><p class="card-cat">Anillos</p><h3 class="card-title"><a href="anillo-cielo-azul.html">Anillo Cielo Azul</a></h3><p class="card-desc">Pétalos azules y destellos dorados en un gran cabujón ovalado, sobre aro ajustable.</p><p class="card-mat">Pétalos azules naturales · Ajustable</p><div class="card-actions card-actions--one"><a class="btn btn--line btn--sm" href="anillo-cielo-azul.html">Encargar una similar</a></div></div></article><article class="card is-agotado" data-cat="anillos" data-estado="agotado"><a class="card-media" href="anillos-perla-granate.html" aria-label="Anillos Pétalo"><img src="assets/productos/anillos-perla-granate.webp" srcset="assets/productos/anillos-perla-granate-480.webp 480w, assets/productos/anillos-perla-granate.webp 1000w" sizes="(max-width: 640px) 46vw, (max-width: 1100px) 30vw, 360px" alt="Anillos Pétalo" loading="lazy" decoding="async" width="900" height="1200" style="object-position:45% 55%"><span class="state"><span>Vendida</span></span></a><div class="card-body"><p class="card-cat">Anillos</p><h3 class="card-title"><a href="anillos-perla-granate.html">Anillos Pétalo</a></h3><p class="card-desc">Anillos finos con una esfera de resina con pétalos en rosa, granate o bicolor.</p><p class="card-mat">Pétalos naturales · Ajustable</p><div class="card-actions card-actions--one"><a class="btn btn--line btn--sm" href="anillos-perla-granate.html">Encargar una similar</a></div></div></article><article class="card is-agotado" data-cat="collares" data-estado="agotado"><a class="card-media" href="colgante-orquidea-lila.html" aria-label="Colgante Orquídea Lila"><img src="assets/aura/collar-orquidea.webp" srcset="assets/aura/collar-orquidea-480.webp 480w, assets/aura/collar-orquidea.webp 1000w" sizes="(max-width: 640px) 46vw, (max-width: 1100px) 30vw, 360px" alt="Colgante Orquídea Lila" loading="lazy" decoding="async" width="900" height="1200"><span class="state"><span>Vendida</span></span></a><div class="card-body"><p class="card-cat">Collares</p><h3 class="card-title"><a href="colgante-orquidea-lila.html">Colgante Orquídea Lila</a></h3><p class="card-desc">Una orquídea lila entera, tal y como la creó la naturaleza, en colgante de acero.</p><p class="card-mat">Orquídea Phalaenopsis natural · Acero inoxidable</p><div class="card-actions card-actions--one"><a class="btn btn--line btn--sm" href="colgante-orquidea-lila.html">Encargar una similar</a></div></div></article><article class="card is-agotado" data-cat="pendientes" data-estado="agotado"><a class="card-media" href="pendientes-margarita-lila.html" aria-label="Pendientes Margarita Lila"><img src="assets/ig/ig-07.webp" alt="Pendientes Margarita Lila" loading="lazy" decoding="async" width="900" height="1200"><span class="state"><span>Vendida</span></span></a><div class="card-body"><p class="card-cat">Pendientes</p><h3 class="card-title"><a href="pendientes-margarita-lila.html">Pendientes Margarita Lila</a></h3><p class="card-desc">Dos margaritas lilas enteras en resina transparente, con brillo de cristal.</p><p class="card-mat">Margaritas lilas naturales · Acero inoxidable bañado en oro</p><div class="card-actions card-actions--one"><a class="btn btn--line btn--sm" href="pendientes-margarita-lila.html">Encargar una similar</a></div></div></article><article class="card is-agotado" data-cat="pendientes" data-estado="agotado"><a class="card-media" href="pendientes-margaritas.html" aria-label="Pendientes Margaritas"><img src="assets/ig/ig-04.webp" alt="Pendientes Margaritas" loading="lazy" decoding="async" width="900" height="1200"><span class="state"><span>Vendida</span></span></a><div class="card-body"><p class="card-cat">Pendientes</p><h3 class="card-title"><a href="pendientes-margaritas.html">Pendientes Margaritas</a></h3><p class="card-desc">Margaritas naturales de verdad, ligeras como un día de primavera.</p><p class="card-mat">Margaritas naturales · Acero inoxidable bañado en oro</p><div class="card-actions card-actions--one"><a class="btn btn--line btn--sm" href="pendientes-margaritas.html">Encargar una similar</a></div></div></article><article class="card is-agotado" data-cat="pendientes" data-estado="agotado"><a class="card-media" href="pendientes-jardin-rosa.html" aria-label="Pendientes Jardín Rosa"><img src="assets/ig/ig-05.webp" alt="Pendientes Jardín Rosa" loading="lazy" decoding="async" width="900" height="1200"><span class="state"><span>Vendida</span></span></a><div class="card-body"><p class="card-cat">Pendientes</p><h3 class="card-title"><a href="pendientes-jardin-rosa.html">Pendientes Jardín Rosa</a></h3><p class="card-desc">Florecillas rosas y helecho en un círculo de resina con borde dorado.</p><p class="card-mat">Flores rosas y helecho · Círculo con borde dorado</p><div class="card-actions card-actions--one"><a class="btn btn--line btn--sm" href="pendientes-jardin-rosa.html">Encargar una similar</a></div></div></article><article class="card is-agotado" data-cat="pendientes" data-estado="agotado"><a class="card-media" href="pendientes-gota-flor-blanca.html" aria-label="Pendientes Gota Flor Blanca"><img src="assets/ig/ig-09.webp" alt="Pendientes Gota Flor Blanca" loading="lazy" decoding="async" width="900" height="1200"><span class="state"><span>Vendida</span></span></a><div class="card-body"><p class="card-cat">Pendientes</p><h3 class="card-title"><a href="pendientes-gota-flor-blanca.html">Pendientes Gota Flor Blanca</a></h3><p class="card-desc">Aro dorado en forma de gota con diminutas flores blancas en resina.</p><p class="card-mat">Flores blancas y hojas verdes · Acero inoxidable bañado en oro</p><div class="card-actions card-actions--one"><a class="btn btn--line btn--sm" href="pendientes-gota-flor-blanca.html">Encargar una similar</a></div></div></article><article class="card is-agotado" data-cat="regalos" data-estado="agotado"><a class="card-media" href="caja-regalo-flores.html" aria-label="Caja Regalo Flores"><img src="assets/productos/caja-regalo.webp" srcset="assets/productos/caja-regalo-480.webp 480w, assets/productos/caja-regalo.webp 1000w" sizes="(max-width: 640px) 46vw, (max-width: 1100px) 30vw, 360px" alt="Caja Regalo Flores" loading="lazy" decoding="async" width="900" height="1200" style="object-position:50% 70%"><span class="state"><span>Vendida</span></span></a><div class="card-body"><p class="card-cat">Para regalar</p><h3 class="card-title"><a href="caja-regalo-flores.html">Caja Regalo Flores</a></h3><p class="card-desc">Tu pieza en caja de regalo atada con cordel y decorada con gipsófila seca.</p><p class="card-mat">Pendientes + caja de regalo · Cordel de algodón y flores secas</p><div class="card-actions card-actions--one"><a class="btn btn--line btn--sm" href="caja-regalo-flores.html">Encargar una similar</a></div></div></article><!-- COLECCION:FIN --></div>
       <noscript><p class="center">Activa JavaScript para ver la colección y comprar.</p></noscript>
       <div class="shop-foot reveal">
         <p>Cada flor es distinta: los tonos pueden variar ligeramente respecto a las fotografías. Las piezas vendidas se quedan aquí, como archivo de todo lo que hemos creado.</p>
@@ -184,7 +313,7 @@
 
   <!-- ================================ MANIFIESTO ================================ -->
   <section class="manifesto" aria-label="Manifiesto">
-    <div class="manifesto-bg" data-parallax="0.12"><img src="assets/hero/jardin-espaldas.jpg" alt="" width="900" height="1600" loading="lazy" decoding="async"></div>
+    <div class="manifesto-bg" data-parallax="0.12"><img src="assets/hero/jardin-espaldas.webp" srcset="assets/hero/jardin-espaldas-480.webp 480w, assets/hero/jardin-espaldas.webp 1000w" sizes="(max-width: 900px) 90vw, 45vw" alt="" width="900" height="1600" loading="lazy" decoding="async"></div>
     <div class="manifesto-inner">
       <p class="eyebrow eyebrow--center fade">Aura Flowers</p>
       <blockquote data-split>No regalas una flor. <em>Regalas un recuerdo que no se marchita.</em></blockquote>
@@ -206,7 +335,7 @@
         <article class="chapter">
           <div class="chapter-media">
             <figure class="photo photo--print reveal" style="transform:rotate(-2deg)">
-              <div class="ph reveal-img"><img src="assets/historia/nina-cesta-flores.jpg" alt="Amanda de niña, vestida de blanco, abrazando una cesta llena de flores" width="900" height="1295" loading="lazy" decoding="async"></div>
+              <div class="ph reveal-img"><img src="assets/historia/nina-cesta-flores.webp" srcset="assets/historia/nina-cesta-flores-480.webp 480w, assets/historia/nina-cesta-flores.webp 1000w" sizes="(max-width: 900px) 90vw, 45vw" alt="Amanda de niña, vestida de blanco, abrazando una cesta llena de flores" width="900" height="1295" loading="lazy" decoding="async"></div>
               <figcaption>Mi primera cesta de flores</figcaption>
             </figure>
           </div>
@@ -223,11 +352,11 @@
           <div class="chapter-media">
             <div class="stack">
               <figure class="photo photo--print photo--a reveal">
-                <div class="ph reveal-img"><img src="assets/historia/boda-mama.jpg" alt="Boda de la madre de Amanda; Amanda, de niña, posa junto a los novios" width="1000" height="1333" loading="lazy" decoding="async"></div>
+                <div class="ph reveal-img"><img src="assets/historia/boda-mama.webp" srcset="assets/historia/boda-mama-480.webp 480w, assets/historia/boda-mama.webp 1000w" sizes="(max-width: 900px) 90vw, 45vw" alt="Boda de la madre de Amanda; Amanda, de niña, posa junto a los novios" width="1000" height="1333" loading="lazy" decoding="async"></div>
                 <figcaption>La boda de mamá</figcaption>
               </figure>
               <figure class="photo photo--print photo--b reveal" style="--d:.25s" data-parallax="0.06">
-                <div class="ph reveal-img"><img src="assets/historia/ramo-boda.jpg" alt="Amanda de niña junto al ramo de novia de su madre" width="900" height="1063" loading="lazy" decoding="async"></div>
+                <div class="ph reveal-img"><img src="assets/historia/ramo-boda.webp" srcset="assets/historia/ramo-boda-480.webp 480w, assets/historia/ramo-boda.webp 1000w" sizes="(max-width: 900px) 90vw, 45vw" alt="Amanda de niña junto al ramo de novia de su madre" width="900" height="1063" loading="lazy" decoding="async"></div>
                 <figcaption>El ramo</figcaption>
               </figure>
             </div>
@@ -244,8 +373,8 @@
         <article class="chapter">
           <div class="chapter-media">
             <div class="duo">
-              <div class="photo arch-sm reveal-img"><img src="assets/hero/cattleya.jpg" alt="Orquídeas Cattleya lilas en flor" width="392" height="899" loading="lazy" decoding="async"></div>
-              <div class="photo reveal-img" style="--d:.2s" data-parallax="0.08"><img src="assets/hero/hibisco-margarita.jpg" alt="Amanda con una flor de hibisco en el pelo y un collar de margarita" width="904" height="1358" loading="lazy" decoding="async"></div>
+              <div class="photo arch-sm reveal-img"><img src="assets/hero/cattleya.webp" alt="Orquídeas Cattleya lilas en flor" width="392" height="899" loading="lazy" decoding="async"></div>
+              <div class="photo reveal-img" style="--d:.2s" data-parallax="0.08"><img src="assets/hero/hibisco-margarita.webp" srcset="assets/hero/hibisco-margarita-480.webp 480w, assets/hero/hibisco-margarita.webp 1000w" sizes="(max-width: 900px) 90vw, 45vw" alt="Amanda con una flor de hibisco en el pelo y un collar de margarita" width="904" height="1358" loading="lazy" decoding="async"></div>
             </div>
           </div>
           <div class="chapter-text">
@@ -260,8 +389,8 @@
         <article class="chapter chapter--rev">
           <div class="chapter-media">
             <div class="duo">
-              <div class="photo reveal-img"><img src="assets/taller/taller-mesa.jpg" alt="Mesa de trabajo de Aura Flowers con flores secas, herramientas y orquídeas al fondo" width="530" height="899" loading="lazy" decoding="async"></div>
-              <div class="photo reveal-img" style="--d:.2s" data-parallax="0.08"><img src="assets/taller/lampara-uv.jpg" alt="Orquídeas en resina curándose bajo una lámpara ultravioleta" width="528" height="899" loading="lazy" decoding="async"></div>
+              <div class="photo reveal-img"><img src="assets/taller/taller-mesa.webp" alt="Mesa de trabajo de Aura Flowers con flores secas, herramientas y orquídeas al fondo" width="530" height="899" loading="lazy" decoding="async"></div>
+              <div class="photo reveal-img" style="--d:.2s" data-parallax="0.08"><img src="assets/taller/lampara-uv.webp" alt="Orquídeas en resina curándose bajo una lámpara ultravioleta" width="528" height="899" loading="lazy" decoding="async"></div>
             </div>
           </div>
           <div class="chapter-text">
@@ -276,9 +405,9 @@
         <article class="chapter">
           <div class="chapter-media">
             <div class="stack">
-              <figure class="photo photo--a reveal-img" style="border-radius:999px 999px 0 0"><img src="assets/hero/buganvilla.jpg" alt="Amanda frente a una pared de buganvillas fucsias" width="900" height="1600" loading="lazy" decoding="async" style="aspect-ratio:3/4.2"></figure>
+              <figure class="photo photo--a reveal-img" style="border-radius:999px 999px 0 0"><img src="assets/hero/buganvilla.webp" srcset="assets/hero/buganvilla-480.webp 480w, assets/hero/buganvilla.webp 1000w" sizes="(max-width: 900px) 90vw, 45vw" alt="Amanda frente a una pared de buganvillas fucsias" width="900" height="1600" loading="lazy" decoding="async" style="aspect-ratio:3/4.2"></figure>
               <figure class="photo photo--print photo--b reveal" style="--d:.25s" data-parallax="0.06">
-                <div class="ph reveal-img"><img src="assets/hero/colgante-orquidea-fucsia.jpg" alt="Colgante de orquídea fucsia de Aura Flowers" width="395" height="899" loading="lazy" decoding="async"></div>
+                <div class="ph reveal-img"><img src="assets/hero/colgante-orquidea-fucsia.webp" alt="Colgante de orquídea fucsia de Aura Flowers" width="395" height="899" loading="lazy" decoding="async"></div>
                 <figcaption>Hoy</figcaption>
               </figure>
             </div>
@@ -294,7 +423,7 @@
       </div>
 
       <div class="story-sign reveal">
-        <img src="assets/brand/aura-orquidea-dorado.png" alt="" width="300" height="280" loading="lazy">
+        <img src="assets/brand/aura-orquidea-dorado.webp" alt="" width="300" height="280" loading="lazy">
         <p class="signature">Amanda</p>
         <p class="small-caps">Fundadora de Aura Flowers</p>
       </div>
@@ -309,10 +438,10 @@
         <h2 id="process-title" class="h2" data-split>Del jardín <em>a tu piel.</em></h2>
       </div>
       <ol class="steps">
-        <li class="step reveal"><div class="photo reveal-img"><img src="assets/hero/phalaenopsis-cesta.jpg" alt="Flores de orquídea Phalaenopsis sobre una cesta de mimbre" width="392" height="899" loading="lazy" decoding="async"></div><div><span class="step-n">01</span><h3>Elegir la flor</h3><p>Orquídeas, rosas y margaritas reales, escogidas una a una.</p></div></li>
-        <li class="step reveal" style="--d:.1s"><div class="photo reveal-img"><img src="assets/taller/orquideas-estante.jpg" alt="Orquídeas en maceta en el estudio de Aura Flowers" width="529" height="899" loading="lazy" decoding="async"></div><div><span class="step-n">02</span><h3>Preservar</h3><p>Se secan con paciencia para conservar su forma y su color.</p></div></li>
-        <li class="step reveal" style="--d:.2s"><div class="photo reveal-img"><img src="assets/productos/orquideas-burdeos-resina.jpg" alt="Orquídeas burdeos naturales encapsuladas en resina" width="900" height="1600" loading="lazy" decoding="async"></div><div><span class="step-n">03</span><h3>Encapsular</h3><p>Resina con protección UV, pulida y montada a mano.</p></div></li>
-        <li class="step reveal" style="--d:.3s"><div class="photo reveal-img"><img src="assets/productos/caja-regalo.jpg" alt="Cajas de regalo de Aura Flowers con cordel y gipsófila" width="900" height="1600" loading="lazy" decoding="async"></div><div><span class="step-n">04</span><h3>Para ti</h3><p>Sale envuelta con mimo, lista para regalar o regalarte.</p></div></li>
+        <li class="step reveal"><div class="photo reveal-img"><img src="assets/hero/phalaenopsis-cesta.webp" alt="Flores de orquídea Phalaenopsis sobre una cesta de mimbre" width="392" height="899" loading="lazy" decoding="async"></div><div><span class="step-n">01</span><h3>Elegir la flor</h3><p>Orquídeas, rosas y margaritas reales, escogidas una a una.</p></div></li>
+        <li class="step reveal" style="--d:.1s"><div class="photo reveal-img"><img src="assets/taller/orquideas-estante.webp" alt="Orquídeas en maceta en el estudio de Aura Flowers" width="529" height="899" loading="lazy" decoding="async"></div><div><span class="step-n">02</span><h3>Preservar</h3><p>Se secan con paciencia para conservar su forma y su color.</p></div></li>
+        <li class="step reveal" style="--d:.2s"><div class="photo reveal-img"><img src="assets/productos/orquideas-burdeos-resina.webp" srcset="assets/productos/orquideas-burdeos-resina-480.webp 480w, assets/productos/orquideas-burdeos-resina.webp 1000w" sizes="(max-width: 900px) 90vw, 45vw" alt="Orquídeas burdeos naturales encapsuladas en resina" width="900" height="1600" loading="lazy" decoding="async"></div><div><span class="step-n">03</span><h3>Encapsular</h3><p>Resina con protección UV, pulida y montada a mano.</p></div></li>
+        <li class="step reveal" style="--d:.3s"><div class="photo reveal-img"><img src="assets/productos/caja-regalo.webp" srcset="assets/productos/caja-regalo-480.webp 480w, assets/productos/caja-regalo.webp 1000w" sizes="(max-width: 900px) 90vw, 45vw" alt="Cajas de regalo de Aura Flowers con cordel y gipsófila" width="900" height="1600" loading="lazy" decoding="async"></div><div><span class="step-n">04</span><h3>Para ti</h3><p>Sale envuelta con mimo, lista para regalar o regalarte.</p></div></li>
       </ol>
     </div>
   </section>
@@ -332,8 +461,8 @@
         <a class="btn btn--gold reveal" data-wa="medida" href="#">Contar mi historia <i class="arr" aria-hidden="true"></i></a>
       </div>
       <div class="custom-media">
-        <div class="arch-sm reveal-img"><img src="assets/aura/orquideas-mesa.jpg" alt="Orquídeas en flor de colores rosa, amarillo y blanco en sus macetas" width="1150" height="1200" loading="lazy" decoding="async"></div>
-        <div class="mini reveal-img" style="--d:.3s" data-parallax="0.1"><img src="assets/productos/orquidea-salon.jpg" alt="Orquídea en flor junto a una ventana" width="1080" height="1918" loading="lazy" decoding="async"></div>
+        <div class="arch-sm reveal-img"><img src="assets/aura/orquideas-mesa.webp" srcset="assets/aura/orquideas-mesa-480.webp 480w, assets/aura/orquideas-mesa.webp 1000w" sizes="(max-width: 900px) 90vw, 45vw" alt="Orquídeas en flor de colores rosa, amarillo y blanco en sus macetas" width="1150" height="1200" loading="lazy" decoding="async"></div>
+        <div class="mini reveal-img" style="--d:.3s" data-parallax="0.1"><img src="assets/productos/orquidea-salon.webp" srcset="assets/productos/orquidea-salon-480.webp 480w, assets/productos/orquidea-salon.webp 1000w" sizes="(max-width: 900px) 90vw, 45vw" alt="Orquídea en flor junto a una ventana" width="1080" height="1918" loading="lazy" decoding="async"></div>
       </div>
     </div>
   </section>
@@ -350,7 +479,7 @@
     <div class="container reel-wrap" data-need="redes.videoDestacado">
       <div class="reel reveal" data-reel>
         <button class="reel-poster" type="button" data-reel-play aria-label="Reproducir el vídeo de Aura Flowers">
-          <img src="assets/video/aura-reel-portada.jpg" alt="" width="720" height="1280" loading="lazy" decoding="async">
+          <img src="assets/video/aura-reel-portada.webp" srcset="assets/video/aura-reel-portada-480.webp 480w, assets/video/aura-reel-portada.webp 1000w" sizes="(max-width: 900px) 90vw, 45vw" alt="" width="720" height="1280" loading="lazy" decoding="async">
           <span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></span>
           <span class="reel-label">Ver el vídeo</span>
         </button>
@@ -397,7 +526,7 @@
 
   <!-- ================================ CONTACTO ================================ -->
   <section class="contact" id="contacto" aria-labelledby="contact-title">
-    <img class="orchid-bg" src="assets/brand/aura-orquidea-dorado.png" alt="" width="300" height="280" loading="lazy" data-parallax="0.08">
+    <img class="orchid-bg" src="assets/brand/aura-orquidea-dorado.webp" alt="" width="300" height="280" loading="lazy" data-parallax="0.08">
     <div class="container">
       <p class="eyebrow eyebrow--center reveal">Hablemos</p>
       <h2 id="contact-title" class="h2" data-split>¿Cuál será <em>tu flor?</em></h2>
@@ -414,7 +543,7 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <img class="footer-logo" src="assets/brand/aura-logo-marfil.png" alt="Aura Flowers" width="700" height="838" loading="lazy">
+        <img class="footer-logo" src="assets/brand/aura-logo-marfil.webp" alt="Aura Flowers" width="700" height="838" loading="lazy">
         <p>Flores naturales convertidas en joyas únicas, hechas a mano en <span data-cfg="marca.ciudad">Lloret de Mar</span>.</p>
         <div class="social">
           <a data-social="instagram" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".5"/></svg></a>
@@ -451,9 +580,10 @@
   <button class="btn btn--line btn--sm" data-cart-open>Carrito (<span data-cart-count>0</span>)</button>
 </div>
 
-<script src="js/config.js"></script>
-<script src="js/productos.js"></script>
-<script src="js/core.js"></script>
+<script src="js/config.js" defer></script>
+<script src="js/productos.js" defer></script>
+<script src="js/generado.js" defer></script>
+<script src="js/core.js" defer></script>
 <script src="js/home.js" defer></script>
 </body>
 </html>

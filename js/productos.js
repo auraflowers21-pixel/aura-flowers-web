@@ -3,10 +3,12 @@
    --------------------------------------------------------------------------
    AÑADIR UNA PIEZA NUEVA
    1. Sube sus fotos a assets/productos/ (verticales, mínimo 900 px de ancho).
+      Al subir el cambio a GitHub se crean solas la versión WebP de las fotos
+      y la página propia de la pieza (herramientas/generar-paginas.mjs).
    2. Copia un bloque { ... } de "productos", pégalo ARRIBA del todo (las más
       nuevas primero) y cambia sus datos. Separa cada bloque con una coma.
    3. "id": único, en minúsculas y con guiones (se usa en el enlace de la pieza:
-      producto.html?id=tu-id → ideal para anuncios).
+      tu-id.html → ideal para anuncios; también funciona producto.html?id=tu-id).
    4. "foco" (opcional): qué parte de la foto se prioriza al recortarla en la
       tarjeta, p. ej. "50% 40%" (horizontal vertical).
 

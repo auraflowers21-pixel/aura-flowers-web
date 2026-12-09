@@ -3,13 +3,13 @@
   "use strict";
   var A = window.Aura, $ = A.$, $$ = A.$$, esc = A.esc;
   var box = $("[data-pdp]"), bar = $("[data-pbar]");
-  var id = new URLSearchParams(location.search).get("id");
+  var id = document.body.getAttribute("data-producto") || new URLSearchParams(location.search).get("id");
   var p = id && A.product(id);
   var qty = 1, tracked = false, first = true;
 
   if (!p) {
     document.title = "Pieza no encontrada · Aura Flowers";
-    box.innerHTML = '<div class="empty" style="padding:120px 0"><img src="assets/brand/aura-orquidea-dorado.png" alt="" width="70" height="65"><h1 class="h2" style="margin-bottom:14px">Esta pieza ya no está aquí</h1><p>Puede que el enlace haya cambiado. Descubre las piezas disponibles ahora.</p><a class="btn" href="index.html#coleccion">Ver la colección</a></div>';
+    box.innerHTML = '<div class="empty" style="padding:120px 0"><img src="assets/brand/aura-orquidea-dorado.webp" alt="" width="70" height="65"><h1 class="h2" style="margin-bottom:14px">Esta pieza ya no está aquí</h1><p>Puede que el enlace haya cambiado. Descubre las piezas disponibles ahora.</p><a class="btn" href="index.html#coleccion">Ver la colección</a></div>';
     if (bar) bar.remove();
     related();
     return;
@@ -22,7 +22,7 @@
   setMeta('meta[property="og:title"]', p.nombre + " · Aura Flowers");
   setMeta('meta[property="og:description"]', p.resumen);
   setMeta('meta[property="og:image"]', abs(p.imagenes[0]));
-  var canon = document.createElement("link"); canon.rel = "canonical"; canon.href = abs("producto.html?id=" + encodeURIComponent(p.id)); document.head.appendChild(canon);
+  if (!document.querySelector('link[rel="canonical"]')) { var canon = document.createElement("link"); canon.rel = "canonical"; canon.href = abs(A.pageUrl(p)); document.head.appendChild(canon); }
   function setMeta(sel, v) { var m = $(sel); if (m) m.setAttribute("content", v); }
 
   function render() {
@@ -58,10 +58,10 @@
       '<nav class="crumbs" aria-label="Ruta"><a href="index.html">Inicio</a><span>/</span><a href="index.html#coleccion">Colección</a><span>/</span><span>' + esc(A.catName(p.categoria)) + "</span></nav>" +
       '<div class="pdp-grid"><div class="pdp-gallery">' +
         '<div class="gallery-main' + (s.estado !== "disponible" ? " card is-" + s.estado : "") + '">' +
-          imgs.map(function (src, i) { return '<img src="' + esc(src) + '" alt="' + esc(p.nombre) + (i ? " · vista " + (i + 1) : "") + '" style="opacity:' + (i ? 0 : 1) + (p.foco && !i ? ";object-position:" + esc(p.foco) : "") + '"' + (i ? ' loading="lazy"' : ' fetchpriority="high"') + ' data-gi="' + i + '">'; }).join("") +
+          imgs.map(function (src, i) { return '<img ' + A.imgAttrs(src, "(max-width: 900px) 100vw, 50vw") + ' width="900" height="1200" alt="' + esc(p.nombre) + (i ? " · vista " + (i + 1) : "") + '" style="opacity:' + (i ? 0 : 1) + (p.foco && !i ? ";object-position:" + esc(p.foco) : "") + '"' + (i ? ' loading="lazy"' : ' fetchpriority="high"') + ' data-gi="' + i + '">'; }).join("") +
           (s.estado === "agotado" ? '<span class="state"><span>Vendida</span></span>' : s.estado === "proximamente" ? '<span class="state"><span>Próximamente</span></span>' : "") +
         "</div>" +
-        (imgs.length > 1 ? '<div class="thumbs">' + imgs.map(function (src, i) { return '<button class="' + (i ? "" : "is-active") + '" data-thumb="' + i + '" aria-label="Ver imagen ' + (i + 1) + '"><img src="' + esc(src) + '" alt=""></button>'; }).join("") + "</div>" : "") +
+        (imgs.length > 1 ? '<div class="thumbs">' + imgs.map(function (src, i) { return '<button class="' + (i ? "" : "is-active") + '" data-thumb="' + i + '" aria-label="Ver imagen ' + (i + 1) + '"><img ' + A.imgAttrs(src, "80px") + ' alt="" loading="lazy"></button>'; }).join("") + "</div>" : "") +
       "</div>" +
       '<div class="pdp-info">' +
         '<span class="card-cat">' + esc(A.catName(p.categoria)) + "</span>" +
