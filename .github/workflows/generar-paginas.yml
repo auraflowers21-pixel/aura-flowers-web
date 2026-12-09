@@ -17,7 +17,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
 
 concurrency:
   group: generar-paginas
@@ -45,8 +44,3 @@ jobs:
           git commit -m "Actualiza páginas de piezas, fotos WebP y sitemap"
           git push
           echo "cambios=si" >> "$GITHUB_OUTPUT"
-      - name: Volver a publicar GitHub Pages
-        if: steps.guardar.outputs.cambios == 'si'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true

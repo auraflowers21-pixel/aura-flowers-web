@@ -61,7 +61,7 @@ window.AURA_CONFIG = {
      ------------------------------------------------------------------------ */
   pagos: {
     bizum: {
-      activo: true,
+      activo: false,       // Desactivado: solo se acepta transferencia
       telefono: "",        // Teléfono asociado a Bizum de Aura Flowers
       titular: ""          // Nombre que verá el cliente al enviar el Bizum
     },
@@ -92,9 +92,9 @@ window.AURA_CONFIG = {
 
   /* Datos legales (obligatorios en una tienda online en España: LSSI-CE). */
   legal: {
-    titular: "",       // Nombre y apellidos o razón social
+    titular: "Amanda Carrasco Guijarro", // Nombre y apellidos o razón social
     nif: "",
-    domicilio: "",
+    domicilio: "Carrer de les Puntaires, 17310 Lloret de Mar (Girona)",
     email: ""
   }
 };

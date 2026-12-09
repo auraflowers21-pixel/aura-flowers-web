@@ -44,7 +44,7 @@
         '<button class="btn" data-buy="' + esc(p.id) + '" data-qty="' + qty + '">Comprar ahora <i class="arr"></i></button></div>' :
         '<div class="pdp-actions"><button class="btn btn--full" data-buy="' + esc(p.id) + '">Comprar ahora <i class="arr"></i></button></div>') +
         '<div class="pdp-actions"><button class="btn btn--line btn--full" data-add="' + esc(p.id) + '" data-qty="' + qty + '"' + (maxAdd <= 0 ? " disabled" : "") + '>' + (maxAdd <= 0 ? "Ya está en tu carrito" : "Añadir al carrito") + "</button></div>" +
-        '<p class="pdp-note">Al hacer tu pedido te confirmamos disponibilidad, importe y envío. Pago por Bizum o transferencia.</p>';
+        '<p class="pdp-note">Al hacer tu pedido te confirmamos disponibilidad, importe y envío. Pago por transferencia bancaria.</p>';
     } else if (s.estado === "proximamente") {
       buy = '<div class="pdp-actions"><button class="btn btn--full" disabled>Próximamente</button><a class="btn btn--line btn--full" data-wa data-wa-text="' + esc("¡Hola Aura Flowers! 🌸 Avisadme cuando esté disponible: " + p.nombre) + '" href="#">Avísame cuando esté disponible</a></div>';
     } else {
@@ -77,7 +77,7 @@
         '<div class="acc">' +
           (specs ? '<details open><summary>Materiales y detalles<i></i></summary><div class="acc-body">' + specs + "</div></details>" : "") +
           '<details><summary>Cuidados<i></i></summary><div class="acc-body">Evita el contacto prolongado con agua, perfumes y cremas, y no la dejes al sol directo durante horas. Guárdala en su caja y límpiala con un paño suave. Al ser una flor natural, su tono puede variar ligeramente respecto a la foto.</div></details>' +
-          '<details><summary>Envío y pago<i></i></summary><div class="acc-body">Sale desde ' + esc(A.get("marca.ciudad") || "Lloret de Mar") + ' envuelta y lista para regalar. Tras tu pedido te confirmamos el importe total con el envío y te indicamos cómo pagar por Bizum o transferencia bancaria. <a href="legal.html#condiciones" style="border-bottom:1px solid var(--gold)">Condiciones de venta</a>.</div></details>' +
+          '<details><summary>Envío y pago<i></i></summary><div class="acc-body">Sale desde ' + esc(A.get("marca.ciudad") || "Lloret de Mar") + ' envuelta y lista para regalar. Tras tu pedido te confirmamos el importe total con el envío y te indicamos cómo pagar por transferencia bancaria. <a href="legal.html#condiciones" style="border-bottom:1px solid var(--gold)">Condiciones de venta</a>.</div></details>' +
         "</div>" +
       "</div></div>";
 
