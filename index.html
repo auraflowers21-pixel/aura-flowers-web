@@ -1,285 +1,459 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" class="no-js">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Durduc Corporation — Agencia de marketing</title>
-  <meta name="description" content="Branding, diseño web, redes sociales y publicidad para marcas que quieren dejar de pasar desapercibidas.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🖤</text></svg>">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aura Flowers · Joyería artesanal con flores naturales | Lloret de Mar</title>
+<meta name="description" content="Joyas únicas hechas a mano con orquídeas y flores naturales preservadas en resina. Collares, pendientes y anillos de Aura Flowers, creados por Amanda en Lloret de Mar. Piezas exclusivas y limitadas.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#f8f4ed">
+<link rel="canonical" href="https://auraflowers21-pixel.github.io/aura-flowers-web/">
+<link rel="icon" type="image/png" href="assets/brand/favicon-512.png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+
+<!-- Open Graph / redes sociales -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Aura Flowers">
+<meta property="og:title" content="Aura Flowers · Flores naturales convertidas en joyas únicas">
+<meta property="og:description" content="Orquídeas y flores reales preservadas a mano en piezas exclusivas. Hecho en Lloret de Mar.">
+<meta property="og:url" content="https://auraflowers21-pixel.github.io/aura-flowers-web/">
+<meta property="og:image" content="https://auraflowers21-pixel.github.io/aura-flowers-web/assets/brand/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logotipo de Aura Flowers junto a un colgante con una orquídea natural">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Los píxeles de Meta, TikTok, Google Analytics y Google Ads NO se pegan aquí:
+     se activan escribiendo su ID en js/config.js → seguimiento. -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/aura.css">
+<link rel="preload" as="image" href="assets/video/aura-hero-portada.jpg">
+<script>(function(){var c="js",r=document.documentElement;try{if(sessionStorage.getItem("aura_intro")||matchMedia("(prefers-reduced-motion: reduce)").matches)c+=" intro-seen";else c+=" intro-pending";sessionStorage.setItem("aura_intro","1")}catch(e){c+=" intro-seen"}r.className=c;setTimeout(function(){r.classList.remove("intro-pending")},2600)})();</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "JewelryStore",
+  "name": "Aura Flowers",
+  "description": "Joyería artesanal con flores naturales preservadas en resina, hecha a mano en Lloret de Mar.",
+  "url": "https://auraflowers21-pixel.github.io/aura-flowers-web/",
+  "logo": "https://auraflowers21-pixel.github.io/aura-flowers-web/assets/brand/aura-logo-original.jpg",
+  "image": "https://auraflowers21-pixel.github.io/aura-flowers-web/assets/brand/og-image.jpg",
+  "telephone": "+34 633 84 70 52",
+  "founder": { "@type": "Person", "name": "Amanda" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Lloret de Mar", "addressRegion": "Girona", "addressCountry": "ES" },
+  "sameAs": ["https://www.instagram.com/aura_flowers21/"]
+}
+</script>
 </head>
-<body>
+<body class="vhero-page">
+<div class="intro" aria-hidden="true"><img src="assets/brand/aura-logo-dorado.png" alt="" width="700" height="838"></div>
+<div class="progress" aria-hidden="true"><span></span></div>
+<a class="skip" href="#main">Saltar al contenido</a>
 
-<div class="grain"></div>
-<div class="orb orb-a"></div>
-<div class="orb orb-b"></div>
-<div class="orb orb-c"></div>
-<div class="cursor" id="cursor"></div>
-
-<header>
-  <div class="wrap nav">
-    <div class="logo">
-      <b>DURDUC</b>
-      <span>corporation</span>
-    </div>
-    <nav class="nav-links">
-      <a href="#servicios" data-i18n="nav_services">Servicios</a>
-      <a href="#nosotros" data-i18n="nav_about">Nosotros</a>
-      <a href="#contacto" data-i18n="nav_contact">Contacto</a>
+<header class="header">
+  <div class="container header-inner">
+    <nav class="nav" aria-label="Principal">
+      <a href="#coleccion">Colección</a>
+      <a href="#historia">Historia</a>
+      <a href="#taller">El taller</a>
+      <a href="#a-medida">A medida</a>
     </nav>
-    <div class="nav-right">
-      <div class="langs" data-langs>
-        <button data-lang="es" class="active">ES</button>
-        <button data-lang="ca">CA</button>
-        <button data-lang="ro">RO</button>
-      </div>
-      <a href="#contacto" class="btn btn-solid btn-nav" data-i18n="nav_cta">Hablemos</a>
-      <button class="burger" id="burgerBtn" aria-label="Menu"><span></span></button>
+    <button class="burger" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+    <a class="brand" href="#inicio" aria-label="Aura Flowers, inicio">
+      <img class="brand-orchid" src="assets/brand/aura-orquidea-dorado.png" alt="" width="300" height="280">
+      <img src="assets/brand/aura-texto-dorado.png" alt="Aura" width="600" height="164">
+    </a>
+    <div class="header-actions">
+      <a class="icon-btn" data-social="instagram" href="#" aria-label="Instagram de Aura Flowers"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".5"/></svg></a>
+      <button class="icon-btn" data-cart-open aria-label="Abrir carrito"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12.2H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="cart-count" data-cart-count>0</span></button>
     </div>
   </div>
 </header>
 
-<div class="mobile-menu" id="mobileMenu">
-  <button class="close" id="closeMenu">✕</button>
-  <a href="#servicios" data-i18n="nav_services">Servicios</a>
-  <a href="#nosotros" data-i18n="nav_about">Nosotros</a>
-  <a href="#contacto" data-i18n="nav_contact">Contacto</a>
-  <div class="langs" data-langs>
-    <button data-lang="es" class="active">ES</button>
-    <button data-lang="ca">CA</button>
-    <button data-lang="ro">RO</button>
-  </div>
+<div class="mobile-menu" aria-label="Menú">
+  <a class="mm-link" href="#coleccion">Colección</a>
+  <a class="mm-link" href="#historia">Nuestra historia</a>
+  <a class="mm-link" href="#taller">El taller</a>
+  <a class="mm-link" href="#a-medida">A medida</a>
+  <a class="mm-link" href="#contacto">Contacto</a>
+  <div class="mm-foot"><a class="btn btn--line btn--sm" data-social="instagram" href="#">Instagram</a><a class="btn btn--line btn--sm" data-wa="general" href="#">WhatsApp</a></div>
 </div>
 
-<main>
-  <section class="hero">
-    <div class="wrap hero-inner">
-      <div class="hero-copy">
-        <p class="eyebrow" data-i18n="hero_eyebrow">DURDUC CORPORATION · AGENCIA DE MARKETING</p>
-        <h1 data-i18n-html="hero_title_html">Marcas que <em>se notan</em>.</h1>
-        <p class="hero-sub" data-i18n="hero_sub">Branding, diseño web, redes sociales y publicidad para marcas que quieren dejar de pasar desapercibidas.</p>
-        <div class="hero-ctas">
-          <a href="#contacto" class="btn btn-solid" data-i18n="hero_cta_primary">Empecemos tu proyecto</a>
-          <a href="#servicios" class="btn btn-ghost" data-i18n="hero_cta_secondary">Ver servicios</a>
-        </div>
-        <div class="scroll-cue"><span class="dot"></span><span data-i18n="hero_eyebrow2">Descubre más</span></div>
+<main id="main">
+
+  <!-- ================================ PORTADA · VÍDEO ================================
+       Vídeo: assets/video/aura-hero.mp4 · Portada mientras carga: assets/video/aura-hero-portada.jpg -->
+  <section class="vhero" id="inicio" aria-labelledby="hero-title" data-vhero>
+    <div class="vhero-bg" aria-hidden="true"><video data-vbg muted loop playsinline preload="none" poster="assets/video/aura-hero-portada.jpg"></video></div>
+    <div class="vhero-stage">
+      <div class="vhero-frame" data-vframe>
+        <video data-vmain data-src-sd="assets/video/aura-hero-720.mp4" data-src-hd="assets/video/aura-hero-1080.mp4" poster="assets/video/aura-hero-portada.jpg" autoplay muted loop playsinline preload="auto" aria-label="Vídeo de Aura Flowers: piezas, taller y empaquetado"></video>
+        <audio data-vaudio src="assets/video/aura-musica.m4a" loop preload="none"></audio>
+        <span class="vhero-progress" aria-hidden="true"><span data-vprog></span></span>
       </div>
-      <div class="photo-panel photo-mood-2 hero-photo reveal">
-        <img src="hero.jpg" alt="Fundadora de Durduc Corporation" style="object-position:50% 18%;">
-        <div class="tone"></div>
-        <div class="frame"></div>
-        <div class="hero-photo-mark"><b>Durduc</b><span>Corporation</span></div>
+    </div>
+    <div class="vhero-shade" aria-hidden="true"></div>
+    <div class="vhero-copy">
+      <p class="vhero-kicker v-in" style="--i:0">Joyería botánica · Hecha a mano</p>
+      <h1 id="hero-title" class="vhero-title v-in" style="--i:1">Flores naturales, convertidas en <em>joyas eternas.</em></h1>
+      <div class="vhero-cta v-in" style="--i:2"><a class="btn btn--light" href="#coleccion">Descubrir la colección <i class="arr" aria-hidden="true"></i></a></div>
+    </div>
+    <button class="vhero-sound v-in" style="--i:3" type="button" data-vsound><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-vsound-label>Activar sonido</span></button>
+    <a class="vhero-scroll v-in" style="--i:4" href="#marca" aria-label="Seguir bajando">Descubrir<i></i></a>
+  </section>
+
+  <!-- ================================ LA MARCA ================================ -->
+  <section class="hero hero--brand" id="marca" aria-labelledby="brand-title">
+    <div class="petals" aria-hidden="true">
+      <span class="petal" style="left:8%;--d:19s;--delay:0s;--x:80px"><svg viewBox="0 0 14 20"><path d="M7 0C12 5 14 12 7 20 0 12 2 5 7 0z" fill="#e7c9d6"/></svg></span>
+      <span class="petal" style="left:28%;--d:23s;--delay:6s;--x:-60px"><svg viewBox="0 0 14 20"><path d="M7 0C12 5 14 12 7 20 0 12 2 5 7 0z" fill="#d9c3e4"/></svg></span>
+      <span class="petal" style="left:52%;--d:21s;--delay:3s;--x:70px"><svg viewBox="0 0 14 20"><path d="M7 0C12 5 14 12 7 20 0 12 2 5 7 0z" fill="#ecd9b4"/></svg></span>
+      <span class="petal" style="left:74%;--d:25s;--delay:10s;--x:-90px"><svg viewBox="0 0 14 20"><path d="M7 0C12 5 14 12 7 20 0 12 2 5 7 0z" fill="#e7c9d6"/></svg></span>
+      <span class="petal" style="left:90%;--d:20s;--delay:14s;--x:-40px"><svg viewBox="0 0 14 20"><path d="M7 0C12 5 14 12 7 20 0 12 2 5 7 0z" fill="#d9c3e4"/></svg></span>
+    </div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <img class="hero-logo reveal" src="assets/brand/aura-logo-dorado.png" alt="Aura Flowers" width="700" height="838" loading="lazy">
+        <span class="hero-logo-sub reveal">Flowers · Joyería botánica</span>
+        <h2 id="brand-title" class="hero-h" data-split>Cada flor, convertida en <em>una pieza única.</em></h2>
+        <p class="lead reveal">Orquídeas y flores reales preservadas a mano en piezas únicas. Creadas una a una en Lloret de Mar para guardar tus momentos más bonitos.</p>
+        <div class="hero-cta reveal">
+          <a class="btn" href="#coleccion">Descubrir la colección <i class="arr" aria-hidden="true"></i></a>
+          <a class="link" href="#historia">Nuestra historia</a>
+        </div>
+        <ul class="hero-trust reveal">
+          <li>Flores 100 % naturales</li>
+          <li>Piezas únicas</li>
+          <li>Hecho a mano</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="arch">
+          <div class="slides" data-slides>
+            <div class="slide is-active"><img src="assets/productos/colgante-orquidea-fucsia.jpg" alt="Colgante con una orquídea fucsia natural preservada en resina" width="900" height="1600" loading="lazy" decoding="async"></div>
+            <div class="slide"><img src="assets/productos/collar-orquidea-burdeos.jpg" alt="Collar con una orquídea burdeos natural y cadena de mariposas" width="900" height="1600" loading="lazy" decoding="async"></div>
+            <div class="slide"><img src="assets/productos/collar-rosa-eterna.jpg" alt="Collar con una rosa natural preservada y cadena de corazones" width="1080" height="1918" loading="lazy" decoding="async"></div>
+            <div class="slide"><img src="assets/productos/colgante-narciso-libelula.jpg" alt="Colgante con un narciso natural en aro dorado y libélula" width="900" height="1600" loading="lazy" decoding="async"></div>
+          </div>
+          <div class="slide-dots" data-dots></div>
+        </div>
+        <div class="seal" aria-hidden="true">
+          <svg viewBox="0 0 200 200"><defs><path id="sealp" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#sealp">Piezas únicas · Flores naturales · Hecho a mano ·</textPath></text></svg>
+          <img src="assets/brand/aura-orquidea-dorado.png" alt="" width="300" height="280">
+        </div>
+        <div class="hero-round"><img src="assets/hero/hibisco-margarita.jpg" alt="Collar con una margarita natural" width="904" height="1358" decoding="async"></div>
       </div>
     </div>
   </section>
 
-  <div class="marquee">
-    <div class="marquee-track">
-      <span data-i18n="marquee_text">
-        <b>BRANDING</b>·<b>DISEÑO WEB</b>·<b>REDES SOCIALES</b>·<b>PUBLICIDAD</b>·<b>CONTENIDO</b>
-      </span>
-      <span aria-hidden="true">
-        <b>BRANDING</b>·<b>DISEÑO WEB</b>·<b>REDES SOCIALES</b>·<b>PUBLICIDAD</b>·<b>CONTENIDO</b>
-      </span>
+  <div class="ribbon" aria-hidden="true">
+    <div class="ribbon-track">
+      <span>Orquídeas reales</span><span>Piezas únicas y limitadas</span><span>Hecho a mano en Lloret de Mar</span><span>Listas para regalar</span><span>Flores que no se marchitan</span>
+      <span>Orquídeas reales</span><span>Piezas únicas y limitadas</span><span>Hecho a mano en Lloret de Mar</span><span>Listas para regalar</span><span>Flores que no se marchitan</span>
     </div>
   </div>
 
-  <section class="quote">
-    <div class="wrap">
-      <blockquote class="reveal"><span class="drop" data-i18n="quote_drop">E</span><span data-i18n="quote_rest">l marketing no tiene que ser aburrido para funcionar.</span>
-        <cite data-i18n="quote_cite">— Durduc Corporation</cite>
-      </blockquote>
-    </div>
-  </section>
-
-  <section id="servicios">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="eyebrow" data-i18n="services_eyebrow">QUÉ HACEMOS</p>
-        <h2 data-i18n="services_title">Todo lo que tu marca necesita para destacar.</h2>
+  <!-- ================================ COLECCIÓN ================================ -->
+  <section class="section shop" id="coleccion" aria-labelledby="shop-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow reveal">La colección</p>
+          <h2 id="shop-title" class="h2" data-split>Piezas únicas, <em>como cada flor.</em></h2>
+        </div>
+        <div class="filters reveal" role="group" aria-label="Filtrar la colección" data-filters></div>
       </div>
-
-      <div class="services-grid reveal">
-        <div class="service">
-          <span class="service-num">01</span>
-          <h3 data-i18n="service1_title">Branding &amp; Identidad</h3>
-          <span class="service-hook" data-i18n="service1_hook">Una marca que se recuerda a la primera.</span>
-          <p class="service-desc" data-i18n="service1_desc">Naming, logotipo, paleta y guía de estilo pensados para que tu marca se reconozca en cualquier sitio.</p>
-          <div class="service-ctas">
-            <a href="#contacto" class="service-more"><span data-i18n="more_info">Más información</span> ›</a>
-            <a href="#contacto" class="btn btn-solid"><span data-i18n="service1_cta">Quiero mi identidad</span></a>
-          </div>
-        </div>
-        <div class="service">
-          <span class="service-num">02</span>
-          <h3 data-i18n="service2_title">Diseño Web</h3>
-          <span class="service-hook" data-i18n="service2_hook">Una web que enamora y que vende.</span>
-          <p class="service-desc" data-i18n="service2_desc">Sitios rápidos, cuidados al detalle y pensados para convertir visitas en clientes reales.</p>
-          <div class="service-ctas">
-            <a href="#contacto" class="service-more"><span data-i18n="more_info">Más información</span> ›</a>
-            <a href="#contacto" class="btn btn-solid"><span data-i18n="service2_cta">Quiero mi web</span></a>
-          </div>
-        </div>
-        <div class="service">
-          <span class="service-num">03</span>
-          <h3 data-i18n="service3_title">Redes Sociales</h3>
-          <span class="service-hook" data-i18n="service3_hook">Presencia constante, sin que tú muevas un dedo.</span>
-          <p class="service-desc" data-i18n="service3_desc">Estrategia, contenido y calendario editorial gestionados de principio a fin, con resultados medibles.</p>
-          <div class="service-ctas">
-            <a href="#contacto" class="service-more"><span data-i18n="more_info">Más información</span> ›</a>
-            <a href="#contacto" class="btn btn-solid"><span data-i18n="service3_cta">Quiero gestionar mis redes</span></a>
-          </div>
-        </div>
-        <div class="service">
-          <span class="service-num">04</span>
-          <h3 data-i18n="service4_title">Publicidad &amp; Performance</h3>
-          <span class="service-hook" data-i18n="service4_hook">Campañas que generan resultados, no solo alcance.</span>
-          <p class="service-desc" data-i18n="service4_desc">Publicidad en Meta y Google optimizada al detalle, con informes claros mes a mes.</p>
-          <div class="service-ctas">
-            <a href="#contacto" class="service-more"><span data-i18n="more_info">Más información</span> ›</a>
-            <a href="#contacto" class="btn btn-solid"><span data-i18n="service4_cta">Quiero más clientes</span></a>
-          </div>
-        </div>
+      <!-- Aviso que aparece solo cuando no hay ninguna pieza disponible -->
+      <div class="shop-note reveal" data-shop-note hidden>
+        <p>Estas piezas ya tienen dueña: cada una es única y no se repite. Descubre el estilo de Aura Flowers y encarga la tuya, inspirada en la que más te guste.</p>
+        <a class="btn btn--sm" data-wa data-wa-text="¡Hola Aura Flowers! 🌸 He visto vuestras piezas y me gustaría encargar una para mí." href="#">Encargar mi pieza <i class="arr" aria-hidden="true"></i></a>
+      </div>
+      <div class="grid" data-grid></div>
+      <noscript><p class="center">Activa JavaScript para ver la colección y comprar.</p></noscript>
+      <div class="shop-foot reveal">
+        <p>Cada flor es distinta: los tonos pueden variar ligeramente respecto a las fotografías. Las piezas vendidas se quedan aquí, como archivo de todo lo que hemos creado.</p>
+        <a class="link" data-wa="regalo" href="#">¿Buscas un regalo? Te ayudamos a elegir</a>
       </div>
     </div>
   </section>
 
-  <section id="nosotros">
-    <div class="wrap">
-      <div class="about-grid">
-        <div class="about-copy reveal">
-          <p class="eyebrow" data-i18n="about_eyebrow">QUIÉNES SOMOS</p>
-          <h2 data-i18n="about_title">Una agencia con nombre propio, no un departamento anónimo.</h2>
-          <p data-i18n="about_p1">Durduc Corporation nace con una idea simple: el marketing funciona mejor cuando hay alguien detrás que se lo toma como propio. Cada proyecto se piensa a medida, sin plantillas ni respuestas automáticas.</p>
-          <p data-i18n="about_p2">Cuando trabajas con nosotros, hablas siempre con la misma persona: quien diseña la estrategia es quien la ejecuta y quien te la explica.</p>
-          <a href="#contacto" class="btn btn-ghost" style="margin-top:8px;width:fit-content;" data-i18n="about_cta">Conoce cómo trabajamos</a>
-        </div>
-        <div class="about-visual reveal">
-          <div class="photo-panel photo-mood-1 photo-a">
-            <img src="about.jpg" alt="Fundadora de Durduc Corporation" style="object-position:50% 22%;">
-            <div class="tone"></div><div class="frame"></div>
-          </div>
-          <div class="photo-panel photo-mood-3 photo-b">
-            <img src="hero.jpg" alt="Fundadora de Durduc Corporation" style="object-position:50% 8%;">
-            <div class="tone"></div><div class="frame"></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="stats reveal">
-        <div class="stat"><b>&lt;24h</b><span data-i18n="stat1_label">Tiempo de respuesta</span></div>
-        <div class="stat"><b>100%</b><span data-i18n="stat2_label">Proyectos a medida</span></div>
-        <div class="stat"><b>3</b><span data-i18n="stat3_label">Idiomas, un mismo equipo</span></div>
-        <div class="stat"><b>0</b><span data-i18n="stat4_label">Permanencia obligatoria</span></div>
-      </div>
-
-      <div style="margin-top:100px;">
-        <div class="section-head reveal" style="margin-bottom:0;">
-          <p class="eyebrow" data-i18n="why_eyebrow">POR QUÉ DURDUC</p>
-          <h2 data-i18n="why_title">Trato cercano y resultados que no dependen de la suerte.</h2>
-          <p style="color:var(--cream-dim);font-size:15px;" data-i18n="why_sub">Nada de plantillas ni contratos eternos. Cada decisión se toma pensando en tu negocio, no en la comodidad de la agencia.</p>
-        </div>
-        <div class="why-list reveal">
-          <div class="why-item">
-            <span class="n">01</span>
-            <h3 data-i18n="why1_title">Sin permanencia</h3>
-            <p data-i18n="why1_desc">Trabajamos mes a mes. Una buena relación se sostiene con resultados, no con letra pequeña.</p>
-          </div>
-          <div class="why-item">
-            <span class="n">02</span>
-            <h3 data-i18n="why2_title">Informes claros</h3>
-            <p data-i18n="why2_desc">Sabrás siempre en qué se invierte cada euro, sin tecnicismos ni excusas.</p>
-          </div>
-          <div class="why-item">
-            <span class="n">03</span>
-            <h3 data-i18n="why3_title">Un único interlocutor</h3>
-            <p data-i18n="why3_desc">Hablas siempre con quien lleva tu proyecto, nunca con un buzón de voz.</p>
-          </div>
-        </div>
-      </div>
+  <!-- ================================ MANIFIESTO ================================ -->
+  <section class="manifesto" aria-label="Manifiesto">
+    <div class="manifesto-bg" data-parallax="0.12"><img src="assets/hero/jardin-espaldas.jpg" alt="" width="900" height="1600" loading="lazy" decoding="async"></div>
+    <div class="manifesto-inner">
+      <p class="eyebrow eyebrow--center fade">Aura Flowers</p>
+      <blockquote data-split>No regalas una flor. <em>Regalas un recuerdo que no se marchita.</em></blockquote>
     </div>
   </section>
 
-  <section>
-    <div class="wrap">
-      <div class="cta2 reveal">
-        <p class="eyebrow" data-i18n="cta2_eyebrow">SIGUIENTE PASO</p>
-        <h2 data-i18n="cta2_title">Démosle a tu marca el lugar que merece.</h2>
-        <p data-i18n="cta2_sub">Cuéntanos tu proyecto y te decimos, sin compromiso, por dónde empezar.</p>
-        <a href="#contacto" class="btn btn-solid" data-i18n="cta2_button">Cuéntanos tu proyecto</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="contacto">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="eyebrow" data-i18n="contact_eyebrow">HABLEMOS</p>
-        <h2 data-i18n="contact_title">Escríbenos y empecemos.</h2>
-        <p style="color:var(--cream-dim);font-size:15px;" data-i18n="contact_sub">Respondemos en menos de 24 horas con una propuesta concreta, no con un formulario automático.</p>
+  <!-- ================================ HISTORIA ================================ -->
+  <section class="section story" id="historia" aria-labelledby="story-title">
+    <div class="container">
+      <div class="story-intro">
+        <p class="eyebrow eyebrow--center reveal">Nuestra historia</p>
+        <h2 id="story-title" class="h2" data-split>Todo empezó en <em>un jardín.</em></h2>
+        <p class="lead reveal">Antes de ser una marca, Aura Flowers fue una niña rodeada de flores. Esta es la historia de cómo aquellas orquídeas acabaron convertidas en joyas.</p>
       </div>
 
-      <div class="contact-grid reveal">
-        <div class="contact-info">
-          <a href="mailto:hola@durduccorporation.com">✉ &nbsp; hola@durduccorporation.com</a>
-          <a href="https://instagram.com" target="_blank" rel="noopener">◎ &nbsp; @durduc.corporation</a>
-          <a href="#contacto">☏ &nbsp; +34 600 000 000</a>
-        </div>
+      <div class="chapters" data-chapters>
+        <div class="story-line" aria-hidden="true"><span data-story-line></span></div>
 
-        <form id="contactForm">
-          <div class="row2">
-            <div class="field">
-              <label data-i18n="form_name">Nombre</label>
-              <input type="text" id="f-name" required>
-            </div>
-            <div class="field">
-              <label data-i18n="form_email">Email</label>
-              <input type="email" id="f-email" required>
+        <article class="chapter">
+          <div class="chapter-media">
+            <figure class="photo photo--print reveal" style="transform:rotate(-2deg)">
+              <div class="ph reveal-img"><img src="assets/historia/nina-cesta-flores.jpg" alt="Amanda de niña, vestida de blanco, abrazando una cesta llena de flores" width="900" height="1295" loading="lazy" decoding="async"></div>
+              <figcaption>Mi primera cesta de flores</figcaption>
+            </figure>
+          </div>
+          <div class="chapter-text">
+            <span class="chapter-num reveal" aria-hidden="true">I</span>
+            <span class="chapter-kicker reveal">Cómo comenzó</span>
+            <h3 class="reveal">Una niña <em>entre flores.</em></h3>
+            <p class="reveal">Amanda creció en Cuba, en una casa con jardín donde las flores formaban parte de cada día. Allí, entre hojas enormes y colores tropicales, aprendió a mirarlas despacio: a fijarse en su forma, en su color, en cómo cambian con la luz.</p>
+            <p class="reveal">Todavía no lo sabía, pero aquella niña con su cesta de flores ya estaba empezando a imaginar Aura Flowers.</p>
+          </div>
+        </article>
+
+        <article class="chapter chapter--rev">
+          <div class="chapter-media">
+            <div class="stack">
+              <figure class="photo photo--print photo--a reveal">
+                <div class="ph reveal-img"><img src="assets/historia/boda-mama.jpg" alt="Boda de la madre de Amanda; Amanda, de niña, posa junto a los novios" width="1000" height="1333" loading="lazy" decoding="async"></div>
+                <figcaption>La boda de mamá</figcaption>
+              </figure>
+              <figure class="photo photo--print photo--b reveal" style="--d:.25s" data-parallax="0.06">
+                <div class="ph reveal-img"><img src="assets/historia/ramo-boda.jpg" alt="Amanda de niña junto al ramo de novia de su madre" width="900" height="1063" loading="lazy" decoding="async"></div>
+                <figcaption>El ramo</figcaption>
+              </figure>
             </div>
           </div>
-          <div class="field">
-            <label data-i18n="form_company">Empresa (opcional)</label>
-            <input type="text" id="f-company">
+          <div class="chapter-text">
+            <span class="chapter-num reveal" aria-hidden="true">II</span>
+            <span class="chapter-kicker reveal">De dónde nació la idea</span>
+            <h3 class="reveal">El ramo <em>de mamá.</em></h3>
+            <p class="reveal">Las orquídeas Cattleya lilas del jardín de su casa fueron las protagonistas del ramo de novia de su madre. Amanda estaba allí, vestida de blanco, a su lado.</p>
+            <blockquote class="chapter-quote reveal">“Las flores de mi vida son las orquídeas Cattleya lilas. Crecí viéndolas en el jardín de mi casa, y fueron las protagonistas del ramo de boda de mi mamá.”</blockquote>
           </div>
-          <div class="field">
-            <label data-i18n="form_service_label">SERVICIO DE INTERÉS</label>
-            <select id="f-service">
-              <option data-i18n="opt_service1">Branding &amp; Identidad</option>
-              <option data-i18n="opt_service2">Diseño Web</option>
-              <option data-i18n="opt_service3">Redes Sociales</option>
-              <option data-i18n="opt_service4">Publicidad &amp; Performance</option>
-              <option data-i18n="opt_service5">No estoy segura</option>
-            </select>
+        </article>
+
+        <article class="chapter">
+          <div class="chapter-media">
+            <div class="duo">
+              <div class="photo arch-sm reveal-img"><img src="assets/hero/cattleya.jpg" alt="Orquídeas Cattleya lilas en flor" width="392" height="899" loading="lazy" decoding="async"></div>
+              <div class="photo reveal-img" style="--d:.2s" data-parallax="0.08"><img src="assets/hero/hibisco-margarita.jpg" alt="Amanda con una flor de hibisco en el pelo y un collar de margarita" width="904" height="1358" loading="lazy" decoding="async"></div>
+            </div>
           </div>
-          <div class="field">
-            <label data-i18n="form_message">Cuéntanos tu proyecto</label>
-            <textarea id="f-message" required></textarea>
+          <div class="chapter-text">
+            <span class="chapter-num reveal" aria-hidden="true">III</span>
+            <span class="chapter-kicker reveal">Pasión por las flores</span>
+            <h3 class="reveal">La energía <em>de un recuerdo.</em></h3>
+            <p class="reveal">Con los años, las flores siguieron acompañándola. Y con ellas, una idea: que una flor no es solo una flor. Guarda un lugar, una persona, un momento.</p>
+            <blockquote class="chapter-quote reveal">“Por eso llamé a mi marca Aura Flowers: para mí, las flores capturan la energía de nuestros recuerdos más bonitos, y quiero inmortalizarla.”</blockquote>
           </div>
-          <label class="checkline">
-            <input type="checkbox" required>
-            <span data-i18n="form_privacy">He leído y acepto la política de privacidad.</span>
-          </label>
-          <button type="submit" class="btn btn-solid" style="justify-content:center;" data-i18n="form_submit">Enviar mensaje</button>
-          <p class="form-success" id="formSuccess"><span data-i18n="form_success">Mensaje recibido. Te escribimos muy pronto.</span></p>
-        </form>
+        </article>
+
+        <article class="chapter chapter--rev">
+          <div class="chapter-media">
+            <div class="duo">
+              <div class="photo reveal-img"><img src="assets/taller/taller-mesa.jpg" alt="Mesa de trabajo de Aura Flowers con flores secas, herramientas y orquídeas al fondo" width="530" height="899" loading="lazy" decoding="async"></div>
+              <div class="photo reveal-img" style="--d:.2s" data-parallax="0.08"><img src="assets/taller/lampara-uv.jpg" alt="Orquídeas en resina curándose bajo una lámpara ultravioleta" width="528" height="899" loading="lazy" decoding="async"></div>
+            </div>
+          </div>
+          <div class="chapter-text">
+            <span class="chapter-num reveal" aria-hidden="true">IV</span>
+            <span class="chapter-kicker reveal">Las primeras piezas</span>
+            <h3 class="reveal">Un taller <em>en casa.</em></h3>
+            <p class="reveal">Las primeras piezas nacieron en una mesa llena de pétalos, rodeada de orquídeas. Secar cada flor con paciencia, encapsularla sin que pierda su color, pulirla a mano: un proceso lento que no admite prisas.</p>
+            <p class="reveal">Pieza a pieza, aquellas pruebas se convirtieron en collares, pendientes y anillos que ya no se marchitan.</p>
+          </div>
+        </article>
+
+        <article class="chapter">
+          <div class="chapter-media">
+            <div class="stack">
+              <figure class="photo photo--a reveal-img" style="border-radius:999px 999px 0 0"><img src="assets/hero/buganvilla.jpg" alt="Amanda frente a una pared de buganvillas fucsias" width="900" height="1600" loading="lazy" decoding="async" style="aspect-ratio:3/4.2"></figure>
+              <figure class="photo photo--print photo--b reveal" style="--d:.25s" data-parallax="0.06">
+                <div class="ph reveal-img"><img src="assets/hero/colgante-orquidea-fucsia.jpg" alt="Colgante de orquídea fucsia de Aura Flowers" width="395" height="899" loading="lazy" decoding="async"></div>
+                <figcaption>Hoy</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="chapter-text">
+            <span class="chapter-num reveal" aria-hidden="true">V</span>
+            <span class="chapter-kicker reveal">Hoy</span>
+            <h3 class="reveal">Aura Flowers, <em>hoy.</em></h3>
+            <p class="reveal">Hoy Aura Flowers crea desde Lloret de Mar, a orillas del Mediterráneo. Cada joya sigue haciéndose a mano, una a una, con flores naturales. Por eso ninguna se repite: cuando una pieza se vende, se queda en nuestro archivo y nace otra distinta.</p>
+            <p class="reveal">La niña del jardín sigue ahí, en cada flor.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="story-sign reveal">
+        <img src="assets/brand/aura-orquidea-dorado.png" alt="" width="300" height="280" loading="lazy">
+        <p class="signature">Amanda</p>
+        <p class="small-caps">Fundadora de Aura Flowers</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================ EL TALLER ================================ -->
+  <section class="section process" id="taller" aria-labelledby="process-title">
+    <div class="container">
+      <div class="section-head section-head--center">
+        <p class="eyebrow eyebrow--center reveal">El taller</p>
+        <h2 id="process-title" class="h2" data-split>Del jardín <em>a tu piel.</em></h2>
+      </div>
+      <ol class="steps">
+        <li class="step reveal"><div class="photo reveal-img"><img src="assets/hero/phalaenopsis-cesta.jpg" alt="Flores de orquídea Phalaenopsis sobre una cesta de mimbre" width="392" height="899" loading="lazy" decoding="async"></div><div><span class="step-n">01</span><h3>Elegir la flor</h3><p>Orquídeas, rosas y margaritas reales, escogidas una a una.</p></div></li>
+        <li class="step reveal" style="--d:.1s"><div class="photo reveal-img"><img src="assets/taller/orquideas-estante.jpg" alt="Orquídeas en maceta en el estudio de Aura Flowers" width="529" height="899" loading="lazy" decoding="async"></div><div><span class="step-n">02</span><h3>Preservar</h3><p>Se secan con paciencia para conservar su forma y su color.</p></div></li>
+        <li class="step reveal" style="--d:.2s"><div class="photo reveal-img"><img src="assets/productos/orquideas-burdeos-resina.jpg" alt="Orquídeas burdeos naturales encapsuladas en resina" width="900" height="1600" loading="lazy" decoding="async"></div><div><span class="step-n">03</span><h3>Encapsular</h3><p>Resina con protección UV, pulida y montada a mano.</p></div></li>
+        <li class="step reveal" style="--d:.3s"><div class="photo reveal-img"><img src="assets/productos/caja-regalo.jpg" alt="Cajas de regalo de Aura Flowers con cordel y gipsófila" width="900" height="1600" loading="lazy" decoding="async"></div><div><span class="step-n">04</span><h3>Para ti</h3><p>Sale envuelta con mimo, lista para regalar o regalarte.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================================ A MEDIDA ================================ -->
+  <section class="section custom" id="a-medida" aria-labelledby="custom-title">
+    <div class="container custom-grid">
+      <div>
+        <p class="eyebrow reveal">Piezas a medida</p>
+        <h2 id="custom-title" class="h2" data-split>¿Tienes una flor <em>que no quieres olvidar?</em></h2>
+        <p class="lead reveal">La de tu ramo de novia, la de un aniversario o la de alguien especial. Amanda la conserva y la transforma en una joya única, diseñada contigo.</p>
+        <ul class="custom-list">
+          <li class="reveal"><b>1</b>Nos cuentas la historia de tus flores.</li>
+          <li class="reveal" style="--d:.08s"><b>2</b>Te explicamos cómo conservarlas y diseñamos juntas la pieza.</li>
+          <li class="reveal" style="--d:.16s"><b>3</b>La creamos a mano y te la enviamos.</li>
+        </ul>
+        <a class="btn btn--gold reveal" data-wa="medida" href="#">Contar mi historia <i class="arr" aria-hidden="true"></i></a>
+      </div>
+      <div class="custom-media">
+        <div class="arch-sm reveal-img"><img src="assets/aura/orquideas-mesa.jpg" alt="Orquídeas en flor de colores rosa, amarillo y blanco en sus macetas" width="1150" height="1200" loading="lazy" decoding="async"></div>
+        <div class="mini reveal-img" style="--d:.3s" data-parallax="0.1"><img src="assets/productos/orquidea-salon.jpg" alt="Orquídea en flor junto a una ventana" width="1080" height="1918" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================ INSTAGRAM ================================ -->
+  <section class="section insta" id="instagram" aria-labelledby="insta-title">
+    <div class="container section-head section-head--center">
+      <p class="eyebrow eyebrow--center reveal">@<span data-cfg="redes.instagramUsuario">aura_flowers21</span></p>
+      <h2 id="insta-title" class="h2" data-split>Un poco de <em>nuestro mundo.</em></h2>
+    </div>
+
+    <!-- Vídeo destacado: archivo en js/config.js → redes.videoDestacado (alojado en la web,
+         sin reproductor de Instagram). Enlace "Verlo en Instagram" → redes.reelDestacado. -->
+    <div class="container reel-wrap" data-need="redes.videoDestacado">
+      <div class="reel reveal" data-reel>
+        <button class="reel-poster" type="button" data-reel-play aria-label="Reproducir el vídeo de Aura Flowers">
+          <img src="assets/video/aura-reel-portada.jpg" alt="" width="720" height="1280" loading="lazy" decoding="async">
+          <span class="reel-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></span>
+          <span class="reel-label">Ver el vídeo</span>
+        </button>
+      </div>
+      <div class="reel-text">
+        <p class="eyebrow reveal">En movimiento</p>
+        <h3 class="h2" data-split>De una flor efímera <em>a una joya eterna.</em></h3>
+        <p class="lead reveal">Así nace una pieza de Aura Flowers: una orquídea real, preservada a mano con paciencia para que su belleza dure para siempre.</p>
+        <a class="link reveal" data-reel-link href="#" target="_blank" rel="noopener">Verlo en Instagram</a>
+      </div>
+    </div>
+
+    <div class="insta-track fade" data-insta></div>
+    <div class="insta-foot">
+      <a class="btn" data-social="instagram" href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></svg>Síguenos en Instagram</a>
+      <a class="btn btn--line" data-social="tiktok" href="#">TikTok</a>
+      <a class="btn btn--line" data-social="facebook" href="#">Facebook</a>
+    </div>
+  </section>
+
+  <!-- ================================ PREGUNTAS ================================ -->
+  <section class="section" id="preguntas" aria-labelledby="faq-title" style="background:var(--paper)">
+    <div class="container faq-grid">
+      <div>
+        <p class="eyebrow reveal">Compra con tranquilidad</p>
+        <h2 id="faq-title" class="h2" data-split>Preguntas <em>frecuentes.</em></h2>
+        <ul class="info-list reveal">
+          <li><b>Hecho en</b><span data-cfg="marca.ciudad">Lloret de Mar</span></li>
+          <li><b>Formas de pago</b><span>Bizum · Transferencia bancaria</span></li>
+          <li><b>Presentación</b><span>En caja, lista para regalar</span></li>
+          <li><b>Atención</b><span>Personal, por WhatsApp o email</span></li>
+        </ul>
+      </div>
+      <div class="acc reveal">
+        <details><summary>¿Cómo funciona la compra?<i></i></summary><div class="acc-body">Añades tus piezas al carrito, rellenas tus datos y la dirección de envío y eliges Bizum o transferencia. Al recibir tu pedido te confirmamos la disponibilidad, el importe total y el envío, y te indicamos cómo pagar. En cuanto recibimos el pago, preparamos tu pieza.</div></details>
+        <details><summary>¿Las flores son reales?<i></i></summary><div class="acc-body">Sí, al 100 %. Cada pieza contiene flores naturales que se recogen, se secan y se encapsulan a mano. Por eso ninguna joya es igual a otra y los tonos pueden variar ligeramente respecto a las fotos.</div></details>
+        <details><summary>¿Qué significa «pieza única»?<i></i></summary><div class="acc-body">Que solo existe una. Cuando alguien la compra, se marca como agotada y deja de estar disponible, aunque la seguimos mostrando en la colección como parte de nuestro archivo. Si te enamora una pieza agotada, podemos crear una similar para ti.</div></details>
+        <details><summary>¿Cuánto tarda en llegar mi pedido?<i></i></summary><div class="acc-body">Cada pieza se prepara a mano y sale desde Lloret de Mar. Al confirmar tu pedido te indicamos el plazo estimado y, cuando se envíe, el número de seguimiento.</div></details>
+        <details><summary>¿Cómo cuido mi joya?<i></i></summary><div class="acc-body">Evita el contacto prolongado con agua, perfumes y cremas, y no la dejes al sol directo durante horas. Guárdala en su caja y límpiala con un paño suave.</div></details>
+        <details><summary>¿Puedo devolver mi pedido?<i></i></summary><div class="acc-body">Tienes 14 días desde la entrega para desistir de la compra de piezas del catálogo. Las piezas personalizadas o hechas con tus flores no admiten devolución salvo defecto. Consulta todos los detalles en las <a href="legal.html#condiciones" style="border-bottom:1px solid var(--gold)">condiciones de venta</a>.</div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================ CONTACTO ================================ -->
+  <section class="contact" id="contacto" aria-labelledby="contact-title">
+    <img class="orchid-bg" src="assets/brand/aura-orquidea-dorado.png" alt="" width="300" height="280" loading="lazy" data-parallax="0.08">
+    <div class="container">
+      <p class="eyebrow eyebrow--center reveal">Hablemos</p>
+      <h2 id="contact-title" class="h2" data-split>¿Cuál será <em>tu flor?</em></h2>
+      <p class="lead reveal">Te ayudamos a elegir la pieza perfecta o a crear la tuya. Respondemos personalmente cada mensaje.</p>
+      <div class="contact-cta reveal">
+        <a class="btn" data-wa="general" href="#">Escribir por WhatsApp <i class="arr" aria-hidden="true"></i></a>
+        <a class="btn btn--line" data-social="instagram" href="#">Escribir por Instagram</a>
       </div>
     </div>
   </section>
 </main>
 
-<footer>
-  <div class="wrap foot-row">
-    <div class="logo">
-      <b>DURDUC</b>
-      <span class="foot-tag" data-i18n="footer_tagline">Marcas que se notan.</span>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img class="footer-logo" src="assets/brand/aura-logo-marfil.png" alt="Aura Flowers" width="700" height="838" loading="lazy">
+        <p>Flores naturales convertidas en joyas únicas, hechas a mano en <span data-cfg="marca.ciudad">Lloret de Mar</span>.</p>
+        <div class="social">
+          <a data-social="instagram" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".5"/></svg></a>
+          <a data-social="tiktok" href="#" aria-label="TikTok"><svg class="fill" viewBox="0 0 24 24"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9.1a7.4 7.4 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6z"/></svg></a>
+          <a data-social="facebook" href="#" aria-label="Facebook"><svg class="fill" viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.9c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2v2.2H7.5V13h2.7v8z"/></svg></a>
+          <a data-social="pinterest" href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M10.5 20.5l2-8.2m-1 1.7c.5 1 1.3 1.5 2.3 1.5 2 0 3.2-1.8 3.2-4.1 0-2.3-1.9-4-4.4-4-2.8 0-4.6 2-4.6 4.2 0 1 .4 1.9 1.1 2.3"/></svg></a>
+          <a data-wa="general" href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8.5 8.5 0 1 1 8.4 19z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Tienda</h4>
+        <ul><li><a href="#coleccion">Colección</a></li><li><a href="#a-medida">Piezas a medida</a></li><li><a href="checkout.html">Mi carrito</a></li></ul>
+      </div>
+      <div>
+        <h4>Aura Flowers</h4>
+        <ul><li><a href="#historia">Nuestra historia</a></li><li><a href="#taller">El taller</a></li><li><a href="#preguntas">Preguntas frecuentes</a></li></ul>
+      </div>
+      <div>
+        <h4>Ayuda</h4>
+        <ul>
+          <li><a data-tel href="#"></a></li>
+          <li data-need="contacto.email"><a data-mail href="#"></a></li>
+          <li><a href="legal.html#condiciones">Envíos y devoluciones</a></li>
+          <li><a href="legal.html">Aviso legal y privacidad</a></li>
+        </ul>
+      </div>
     </div>
-    <div class="foot-meta">
-      <span>© <span id="year"></span> Durduc Corporation. <span data-i18n="footer_rights">Todos los derechos reservados.</span></span>
-      <span>Barcelona</span>
-    </div>
+    <div class="footer-bottom"><span>© <span data-year>2026</span> Aura Flowers · Hecho a mano con flores naturales</span><span>Pago por Bizum o transferencia bancaria</span></div>
   </div>
 </footer>
 
-<script src="main.js"></script>
+<div class="mbar" data-mbar>
+  <a class="btn btn--sm" href="#coleccion">Ver colección</a>
+  <button class="btn btn--line btn--sm" data-cart-open>Carrito (<span data-cart-count>0</span>)</button>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/productos.js"></script>
+<script src="js/core.js"></script>
+<script src="js/home.js" defer></script>
 </body>
 </html>
