@@ -14,7 +14,7 @@ window.AURA_CONFIG = {
     nombre: "Aura Flowers",
     creadora: "Amanda",
     ciudad: "Lloret de Mar",
-    url: "https://auraflowers21-pixel.github.io/aura-flowers-web"
+    url: "https://auraflowers21.com"
   },
 
   contacto: {
@@ -67,8 +67,8 @@ window.AURA_CONFIG = {
     },
     transferencia: {
       activo: true,
-      iban: "",            // IBAN de la cuenta de Aura Flowers
-      titular: "",         // Titular de la cuenta
+      iban: "BE64 9059 7050 8952", // IBAN de la cuenta de Aura Flowers
+      titular: "Amanda Carrasco Guijarro", // Titular de la cuenta
       banco: ""            // Opcional
     },
     // Texto adicional que se muestra junto a las instrucciones de pago (opcional)

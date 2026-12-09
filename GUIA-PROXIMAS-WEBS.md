@@ -1,7 +1,7 @@
 # Guía para las próximas webs
 
 Todo lo que se diseñó, se decidió y se aprendió creando **Aura Flowers**, para reutilizarlo en las webs de otros clientes.
-Web de referencia: https://auraflowers21-pixel.github.io/aura-flowers-web/
+Web de referencia: https://auraflowers21.com/
 
 > Cómo usarla: en una conversación nueva con Claude, di *«usa como base la web de Aura Flowers y su GUIA-PROXIMAS-WEBS.md»* e indica la carpeta `Descargas\aura-flowers-web` o el repositorio.
 

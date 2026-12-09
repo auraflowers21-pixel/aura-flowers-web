@@ -1,6 +1,6 @@
 # Cada vez que cambian las piezas, la configuración o las fotos, crea las
 # versiones WebP de las fotos nuevas, las páginas de cada pieza, sitemap.xml
-# y llms.txt, guarda el resultado en main y vuelve a publicar la web.
+# y llms.txt y guarda el resultado en main (Vercel lo publica solo).
 name: Generar páginas y fotos
 
 on:
@@ -40,7 +40,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- . ':!node_modules'
+          git add -A .
           if git diff --cached --quiet; then echo "cambios=no" >> "$GITHUB_OUTPUT"; exit 0; fi
           git commit -m "Actualiza páginas de piezas, fotos WebP y sitemap"
           git push

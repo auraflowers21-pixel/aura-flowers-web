@@ -1,11 +1,11 @@
 # Aura Flowers
 
 Tienda online de **Aura Flowers**: joyería artesanal con flores naturales, hecha a mano por Amanda en Lloret de Mar.
-Web estática (HTML, CSS y JavaScript, sin dependencias) publicada con GitHub Pages desde la rama `main`.
+Web estática (HTML, CSS y JavaScript, sin dependencias) publicada en **https://auraflowers21.com** con Vercel desde la rama `main` (cada cambio en `main` se publica solo).
 
-**Web:** https://auraflowers21-pixel.github.io/aura-flowers-web/
+**Web:** https://auraflowers21.com/
 
-📣 **Kit de anuncios (diseños, textos, enlaces y segmentación):** https://auraflowers21-pixel.github.io/aura-flowers-web/anuncios/ — archivos en `anuncios/`
+📣 **Kit de anuncios (diseños, textos, enlaces y segmentación):** https://auraflowers21.com/anuncios/ — archivos en `anuncios/`
 
 🧭 **Ideas, decisiones y herramientas para las próximas webs:** [GUIA-PROXIMAS-WEBS.md](GUIA-PROXIMAS-WEBS.md) · carpeta `herramientas/`
 
@@ -65,4 +65,5 @@ La pieza sigue visible en la web con la etiqueta **VENDIDA** y el botón «Encar
 - **Fotos:** sube las fotos en JPG como siempre; se crean solas sus versiones WebP (`foto.webp` y `foto-480.webp` para móvil) y la web las usa automáticamente.
 - **Vídeo de portada:** si lo cambias, comprímelo antes (H.264, sin audio, ~1–1,5 Mbps); `aura-hero-720.mp4` es el que se usa casi siempre.
 - **Datos estructurados de la portada** (`index.html`, bloque `application/ld+json`): tienda (`JewelryStore`), web y preguntas frecuentes. Si cambias el teléfono, la dirección o las redes, actualízalos también ahí.
-- **Si cambias de dominio** (p. ej. a auraflowers21.com): cambia `marca.url` en `js/config.js`, las URL de `index.html`, `legal.html`, `robots.txt` y las rutas `/aura-flowers-web/` de `404.html`, y vuelve a generar.
+- **Si cambias de dominio:** cambia `marca.url` en `js/config.js` y las URL de `index.html`, `legal.html` y `robots.txt`, y vuelve a generar.
+- **Dominio:** auraflowers21.com está en el proyecto de Vercel *aura-flowers-web* (equipo *aura web*); el DNS se gestiona en Cloudflare. `www.auraflowers21.com` redirige al dominio principal.
