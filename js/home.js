@@ -184,15 +184,16 @@
   if (insta) {
     var imgs = [
       ["assets/hero/jardin-sonrisa.jpg", "Amanda en un jardín entre flores amarillas"],
+      ["assets/ig/mundo-playa-margarita.jpg", "Pendientes y collar de margarita blanca en la playa"],
       ["assets/ig/ig-06.jpg", "Orquídea natural encapsulada en resina"],
-      ["assets/aura/orquideas-mesa.jpg", "Orquídeas de colores en maceta"],
+      ["assets/ig/mundo-orquidea-anillo.jpg", "Collar de orquídea burdeos y anillo de pétalos puestos"],
       ["assets/ig/ig-07.jpg", "Pendientes de margarita lila"],
-      ["assets/hero/buganvilla.jpg", "Pared de buganvillas"],
-      ["assets/ig/ig-01.jpg", "Amanda con una flor de hibisco"],
+      ["assets/ig/mundo-collar-playa.jpg", "Collar de nácar con margarita sujeto frente al mar"],
+      ["assets/ig/mundo-orquidea-blanca.jpg", "Colgante de orquídea blanca sobre un vestido burdeos"],
       ["assets/ig/ig-05.jpg", "Pendientes con flores rosas"],
-      ["assets/taller/orquideas-estante.jpg", "Orquídeas en el estudio"],
-      ["assets/ig/ig-03.jpg", "Collar con rosa natural"],
-      ["assets/hero/phalaenopsis-cesta.jpg", "Orquídeas Phalaenopsis"]
+      ["assets/ig/mundo-pendiente-lila.jpg", "Pendiente con margarita lila puesto"],
+      ["assets/ig/mundo-orquidea-encaje.jpg", "Colgante de orquídea blanca sobre encaje negro"],
+      ["assets/ig/ig-03.jpg", "Collar con rosa natural"]
     ];
     var ig = A.get("redes.instagram") || "#";
     var html = imgs.map(function (x) { return '<a href="' + A.esc(ig) + '" target="_blank" rel="noopener" aria-label="Ver en Instagram"><img ' + A.imgAttrs(x[0], "(max-width: 640px) 45vw, 260px") + ' alt="' + A.esc(x[1]) + '" loading="lazy" decoding="async" width="360" height="640"></a>'; }).join("");
