@@ -71,6 +71,26 @@
       "source": "/caja-regalo-flores",
       "destination": "/#coleccion",
       "permanent": true
+    },
+    {
+      "source": "/pendientes-jardin-rosa.html",
+      "destination": "/#coleccion",
+      "permanent": true
+    },
+    {
+      "source": "/pendientes-jardin-rosa",
+      "destination": "/#coleccion",
+      "permanent": true
+    },
+    {
+      "source": "/pendientes-gota-flor-blanca.html",
+      "destination": "/#coleccion",
+      "permanent": true
+    },
+    {
+      "source": "/pendientes-gota-flor-blanca",
+      "destination": "/#coleccion",
+      "permanent": true
     }
   ]
 }

@@ -181,28 +181,6 @@ window.AURA_CATALOGO = {
       resumen: "Margaritas naturales de verdad, ligeras como un día de primavera.",
       descripcion: "Pequeñas margaritas naturales, recogidas y secadas a mano, con su centro dorado y sus pétalos blancos.",
       materiales: { "Flor": "Margaritas naturales", "Herrajes": "Acero inoxidable bañado en oro", "Acabado": "Resina con protección UV" }
-    },
-    {
-      id: "pendientes-jardin-rosa",
-      nombre: "Pendientes Jardín Rosa",
-      categoria: "pendientes",
-      estado: "agotado",
-      stock: 1,
-      imagenes: ["assets/ig/ig-05.jpg"],
-      resumen: "Florecillas rosas y helecho en un círculo de resina con borde dorado.",
-      descripcion: "Un pequeño jardín en cada pendiente: florecillas rosas y hojas de helecho dentro de un círculo de resina con borde dorado.",
-      materiales: { "Flores": "Flores rosas y helecho", "Forma": "Círculo con borde dorado", "Herrajes": "Acero inoxidable bañado en oro" }
-    },
-    {
-      id: "pendientes-gota-flor-blanca",
-      nombre: "Pendientes Gota Flor Blanca",
-      categoria: "pendientes",
-      estado: "agotado",
-      stock: 1,
-      imagenes: ["assets/ig/ig-09.jpg"],
-      resumen: "Aro dorado en forma de gota con diminutas flores blancas en resina.",
-      descripcion: "Un aro dorado en forma de gota del que cuelga un círculo de resina con diminutas flores blancas y un toque verde.",
-      materiales: { "Flores": "Flores blancas y hojas verdes", "Herrajes": "Acero inoxidable bañado en oro" }
     }
   ]
 };
