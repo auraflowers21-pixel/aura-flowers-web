@@ -333,9 +333,9 @@ em { font-style: italic; }
 .photo--print figcaption { position: absolute; left: 12px; right: 12px; bottom: 12px; font: italic 400 15px/1.2 var(--serif); color: var(--muted); text-align: center; }
 .photo--print .ph { overflow: hidden; }
 .photo--print .ph img { aspect-ratio: 4 / 5; }
-.stack { position: relative; padding: 0 0 18% 0; }
-.stack .photo--a { width: 74%; transform: rotate(-2.5deg); }
-.stack .photo--b { position: absolute; right: 0; bottom: 0; width: 52%; transform: rotate(3deg); z-index: 2; }
+.stack { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(18px, 2.4vw, 32px); align-items: start; padding: 0 6px; }
+.stack .photo--a { transform: rotate(-2deg); }
+.stack .photo--b { transform: rotate(2.5deg); margin-top: 14%; }
 .duo { display: grid; grid-template-columns: 1.1fr .9fr; gap: 14px; align-items: end; }
 .duo .photo:first-child img { aspect-ratio: 3 / 4.6; }
 .duo .photo:last-child img { aspect-ratio: 3 / 4.2; }
