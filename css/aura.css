@@ -334,6 +334,7 @@ em { font-style: italic; }
 .photo--print .ph { overflow: hidden; }
 .photo--print .ph img { aspect-ratio: 4 / 5; }
 .stack { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(18px, 2.4vw, 32px); align-items: start; padding: 0 6px; }
+.stack .photo { margin: 0; }
 .stack .photo--a { transform: rotate(-2deg); }
 .stack .photo--b { transform: rotate(2.5deg); margin-top: 14%; }
 .duo { display: grid; grid-template-columns: 1.1fr .9fr; gap: 14px; align-items: end; }
