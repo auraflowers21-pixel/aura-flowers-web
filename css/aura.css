@@ -333,9 +333,10 @@ em { font-style: italic; }
 .photo--print figcaption { position: absolute; left: 12px; right: 12px; bottom: 12px; font: italic 400 15px/1.2 var(--serif); color: var(--muted); text-align: center; }
 .photo--print .ph { overflow: hidden; }
 .photo--print .ph img { aspect-ratio: 4 / 5; }
-.stack { position: relative; padding: 0 0 18% 0; }
-.stack .photo--a { width: 74%; transform: rotate(-2.5deg); }
-.stack .photo--b { position: absolute; right: 0; bottom: 0; width: 52%; transform: rotate(3deg); z-index: 2; }
+.stack { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(18px, 2.4vw, 32px); align-items: start; padding: 0 6px; }
+.stack .photo { margin: 0; }
+.stack .photo--a { transform: rotate(-2deg); }
+.stack .photo--b { transform: rotate(2.5deg); margin-top: 14%; }
 .duo { display: grid; grid-template-columns: 1.1fr .9fr; gap: 14px; align-items: end; }
 .duo .photo:first-child img { aspect-ratio: 3 / 4.6; }
 .duo .photo:last-child img { aspect-ratio: 3 / 4.2; }
@@ -371,18 +372,20 @@ em { font-style: italic; }
 .step p { font-size: 14.5px; color: var(--ink-2); }
 
 /* ---------- A medida ---------- */
-.custom { background: var(--ink); color: var(--paper); overflow: hidden; }
+.custom { --choco: #4a3024; background: var(--choco); color: var(--paper); overflow: hidden; }
 .custom-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 7vw, 120px); align-items: center; }
 .custom .eyebrow { color: var(--gold-2); margin-bottom: 22px; }
 .custom .h2 { margin-bottom: 24px; }
 .custom .h2 em { color: var(--gold-2); }
-.custom .lead { color: rgba(255, 253, 249, .75); margin-bottom: 36px; }
+.custom .lead { color: rgba(255, 253, 249, .9); margin-bottom: 36px; }
 .custom-list { margin: 0 0 40px; display: grid; gap: 14px; }
-.custom-list li { display: flex; gap: 16px; align-items: baseline; color: rgba(255, 253, 249, .85); font-size: 15px; }
+.custom-list li { display: flex; gap: 16px; align-items: baseline; color: var(--paper); font-size: 15px; }
 .custom-list li b { font: italic 300 22px/1 var(--serif); color: var(--gold-2); min-width: 28px; }
+.custom .btn--gold { --bg: var(--gold-2); --bd: var(--gold-2); --fg: var(--ink); }
+.custom .btn--gold:hover { color: var(--paper); }
 .custom-media { position: relative; }
 .custom-media .arch-sm img { aspect-ratio: 4 / 5; }
-.custom-media .mini { position: absolute; left: -12%; bottom: 10%; width: 40%; border: 6px solid var(--ink); }
+.custom-media .mini { position: absolute; left: -12%; bottom: 10%; width: 40%; border: 6px solid var(--choco); }
 .custom-media .mini img { aspect-ratio: 3 / 4; }
 
 /* ---------- Instagram ---------- */
@@ -794,6 +797,7 @@ html:not(.menu-open) .vhero-page .header:not(.is-solid) .nav a::after { backgrou
 .vhero-kicker::before { content: ""; width: 28px; height: 1px; background: currentColor; }
 .vhero-title { font: 300 clamp(36px, 3.9vw, 66px)/1.03 var(--serif); margin: 20px 0 32px; text-shadow: 0 2px 30px rgba(0, 0, 0, .25); }
 .vhero-title em { color: #f3dfb4; }
+.vhero-motto { font: italic 300 clamp(19px, 1.6vw, 26px)/1.35 var(--serif); color: #f3dfb4; margin: -12px 0 30px; text-shadow: 0 2px 20px rgba(0, 0, 0, .35); }
 .vhero-sound { position: absolute; z-index: 3; right: var(--gutter); bottom: 13vh; display: inline-flex; align-items: center; gap: 12px; padding: 13px 20px; border: 1px solid rgba(255, 255, 255, .45); border-radius: 40px;
   background: rgba(20, 14, 12, .18); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); color: #fff; font: 400 11px/1 var(--sans); letter-spacing: .22em; text-transform: uppercase; transition: background .4s var(--ease), border-color .4s var(--ease); }
 .vhero-sound:hover { background: rgba(255, 255, 255, .16); border-color: #fff; }
@@ -837,6 +841,7 @@ html:not(.menu-open) .vhero-page .header:not(.is-solid) .nav a::after { backgrou
   .vhero-kicker { justify-content: center; font-size: 10px; letter-spacing: .26em; }
   .vhero-kicker::before { display: none; }
   .vhero-title { font-size: clamp(34px, 9.6vw, 46px); margin: 12px 0 22px; }
+  .vhero-motto { margin: -6px 0 20px; font-size: 19px; }
   .vhero-sound { top: calc(var(--header-h) + 10px); bottom: auto; right: var(--gutter); padding: 10px 15px; font-size: 10px; letter-spacing: .16em; }
   .vhero-scroll { display: none; }
   .vhero-progress { left: 0; right: 0; bottom: 0; }

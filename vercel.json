@@ -50,5 +50,27 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/colgante-orquidea-lila.html",
+      "destination": "/#coleccion",
+      "permanent": true
+    },
+    {
+      "source": "/colgante-orquidea-lila",
+      "destination": "/#coleccion",
+      "permanent": true
+    },
+    {
+      "source": "/caja-regalo-flores.html",
+      "destination": "/#coleccion",
+      "permanent": true
+    },
+    {
+      "source": "/caja-regalo-flores",
+      "destination": "/#coleccion",
+      "permanent": true
+    }
   ]
 }
