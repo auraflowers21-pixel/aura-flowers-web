@@ -30,10 +30,10 @@ window.AURA_CONFIG = {
     instagram: "https://www.instagram.com/aura_flowers21/",
     instagramUsuario: "aura_flowers21",
     // Vídeo destacado de la portada (archivo MP4 alojado en la web). Vacío = no se muestra.
-    videoDestacado: "assets/video/aura-reel.mp4",
-    videoPortada: "assets/video/aura-reel-portada.jpg",
+    videoDestacado: "assets/video/aura-reel-silice.mp4",
+    videoPortada: "assets/video/aura-reel-silice-portada.jpg",
     // Publicación original en Instagram (para el enlace "Verlo en Instagram").
-    reelDestacado: "https://www.instagram.com/p/Db9DN8BiWmf/",
+    reelDestacado: "https://www.instagram.com/reel/Dee66YEC9qu/",
     tiktok: "",      // p. ej. "https://www.tiktok.com/@tu_usuario"
     facebook: "",    // p. ej. "https://www.facebook.com/tu_pagina"
     pinterest: ""
