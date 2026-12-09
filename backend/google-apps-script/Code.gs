@@ -48,9 +48,7 @@ const PIEZAS_INICIALES = [
   ["anillo-cielo-azul", "Anillo Cielo Azul", 0, "agotado"],
   ["anillos-perla-granate", "Anillos Pétalo", 0, "agotado"],
   ["pendientes-margarita-lila", "Pendientes Margarita Lila", 0, "agotado"],
-  ["pendientes-margaritas", "Pendientes Margaritas", 0, "agotado"],
-  ["pendientes-jardin-rosa", "Pendientes Jardín Rosa", 0, "agotado"],
-  ["pendientes-gota-flor-blanca", "Pendientes Gota Flor Blanca", 0, "agotado"]
+  ["pendientes-margaritas", "Pendientes Margaritas", 0, "agotado"]
 ];
 
 const HOJA_PEDIDOS = "Pedidos";
