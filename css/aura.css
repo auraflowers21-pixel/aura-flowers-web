@@ -372,18 +372,20 @@ em { font-style: italic; }
 .step p { font-size: 14.5px; color: var(--ink-2); }
 
 /* ---------- A medida ---------- */
-.custom { background: var(--ink); color: var(--paper); overflow: hidden; }
+.custom { --choco: #4a3024; background: var(--choco); color: var(--paper); overflow: hidden; }
 .custom-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 7vw, 120px); align-items: center; }
 .custom .eyebrow { color: var(--gold-2); margin-bottom: 22px; }
 .custom .h2 { margin-bottom: 24px; }
 .custom .h2 em { color: var(--gold-2); }
-.custom .lead { color: rgba(255, 253, 249, .75); margin-bottom: 36px; }
+.custom .lead { color: rgba(255, 253, 249, .9); margin-bottom: 36px; }
 .custom-list { margin: 0 0 40px; display: grid; gap: 14px; }
-.custom-list li { display: flex; gap: 16px; align-items: baseline; color: rgba(255, 253, 249, .85); font-size: 15px; }
+.custom-list li { display: flex; gap: 16px; align-items: baseline; color: var(--paper); font-size: 15px; }
 .custom-list li b { font: italic 300 22px/1 var(--serif); color: var(--gold-2); min-width: 28px; }
+.custom .btn--gold { --bg: var(--gold-2); --bd: var(--gold-2); --fg: var(--ink); }
+.custom .btn--gold:hover { color: var(--paper); }
 .custom-media { position: relative; }
 .custom-media .arch-sm img { aspect-ratio: 4 / 5; }
-.custom-media .mini { position: absolute; left: -12%; bottom: 10%; width: 40%; border: 6px solid var(--ink); }
+.custom-media .mini { position: absolute; left: -12%; bottom: 10%; width: 40%; border: 6px solid var(--choco); }
 .custom-media .mini img { aspect-ratio: 3 / 4; }
 
 /* ---------- Instagram ---------- */
