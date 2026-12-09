@@ -200,7 +200,7 @@ index = index.replace(/<!-- LISTA:INICIO -->[\s\S]*?<!-- LISTA:FIN -->/, '<!-- L
 write("index.html", index);
 
 /* ---------- sitemap.xml ---------- */
-const urls = [{ loc: SITE + "/", pri: "1.0", imgs: ["assets/brand/og-image.jpg"] }, { loc: abs("ramo-de-novia.html"), pri: "0.9", imgs: ["assets/historia/ramo-boda.jpg"] }]
+const urls = [{ loc: SITE + "/", pri: "1.0", imgs: ["assets/brand/og-image.jpg"] }, { loc: abs("ramo-de-novia.html"), pri: "0.9", imgs: ["assets/historia/ramo-boda.jpg", "assets/novias/collar-flores-perla.jpg", "assets/novias/colgante-flores-rosa.jpg"] }]
   .concat(sorted.map((p) => ({ loc: abs(pageOf(p)), pri: status(p).comprable ? "0.9" : "0.6", imgs: p.imagenes || [] })))
   .concat([{ loc: abs("legal.html"), pri: "0.2", imgs: [] }]);
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' +
