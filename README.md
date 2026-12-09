@@ -1,50 +1,58 @@
-# Durduc Corporation
+# Aura Flowers
 
-Sitio web de la agencia de marketing Durduc Corporation. Es una web estática (HTML + CSS + JS, sin frameworks ni build), disponible en español, catalán y rumano.
+Tienda online de **Aura Flowers**: joyería artesanal con flores naturales, hecha a mano por Amanda en Lloret de Mar.
+Web estática (HTML, CSS y JavaScript, sin dependencias) publicada con GitHub Pages desde la rama `main`.
 
-## Estructura
+**Web:** https://auraflowers21-pixel.github.io/aura-flowers-web/
 
-```
-durduc-corporation/
-├── index.html        # estructura de la página
-├── css/style.css      # estilos
-├── js/main.js          # idiomas, menú móvil, cursor, animaciones, formulario
-├── images/
-│   ├── hero.jpg        # foto del hero
-│   └── about.jpg        # foto de la sección "Nosotros"
-└── package.json
-```
+📣 **Kit de anuncios (diseños, textos, enlaces y segmentación):** https://auraflowers21-pixel.github.io/aura-flowers-web/anuncios/ — archivos en `anuncios/`
 
-## Ver la web en tu ordenador
+🧭 **Ideas, decisiones y herramientas para las próximas webs:** [GUIA-PROXIMAS-WEBS.md](GUIA-PROXIMAS-WEBS.md) · carpeta `herramientas/`
 
-No hace falta instalar nada: puedes abrir `index.html` directamente con doble clic en el navegador.
+➡️ **Qué falta configurar (pagos, pedidos, píxeles, datos legales): [CONFIGURACION.md](CONFIGURACION.md)**
 
-Si prefieres servirla desde un servidor local (recomendado para que las rutas se comporten igual que en producción):
+## Páginas
 
-```bash
-npm start
-```
+| Página | Para qué |
+|---|---|
+| `index.html` | Portada, colección, historia, taller, a medida, Instagram, preguntas y contacto |
+| `producto.html?id=ID` | Ficha de cada pieza (enlace ideal para anuncios) |
+| `checkout.html` | Carrito → datos → envío → pago → confirmación |
+| `legal.html` | Aviso legal, condiciones de venta, privacidad y cookies |
 
-Esto usa `npx serve` para levantar un servidor en `http://localhost:3000`.
+## Dónde se edita cada cosa
 
-## Publicar en GitHub Pages
+| Quiero cambiar… | Archivo |
+|---|---|
+| Piezas: fotos, nombre, descripción, categoría, stock, estado (disponible / agotado / próximamente) | `js/productos.js` |
+| WhatsApp, redes sociales, datos de Bizum/IBAN, conexión de pedidos, píxeles, datos legales | `js/config.js` |
+| Textos de la portada y la historia | `index.html` |
+| Colores, tipografías y diseño | `css/aura.css` (variables al principio) |
+| Backend de pedidos (Google Sheets) | `backend/google-apps-script/Code.gs` |
 
-1. Crea el repositorio en GitHub y sube este proyecto:
-   ```bash
-   git init
-   git add .
-   git commit -m "Primera versión de la web de Durduc Corporation"
-   git branch -M main
-   git remote add origin https://github.com/<tu-usuario>/durduc-corporation.git
-   git push -u origin main
-   ```
-2. En el repositorio, ve a **Settings → Pages**.
-3. En "Source" elige la rama `main` y la carpeta `/ (root)`.
-4. Guarda. GitHub te dará una URL tipo `https://<tu-usuario>.github.io/durduc-corporation/`.
+## Añadir una pieza nueva (2 minutos)
 
-## Editar contenido
+1. Sube sus fotos a `assets/productos/` (verticales 4:5, mínimo 1000 px de ancho).
+2. En `js/productos.js`, copia un bloque `{ ... }`, pégalo arriba del todo y cambia sus datos.
+3. `estado: "disponible"`, `stock: 1` (pieza única). Guarda y sube el cambio.
+4. Si usas Google Sheets, añade también una fila en la hoja **Stock** con el mismo `id`.
 
-- **Textos e idiomas**: todos los textos de la web están en el objeto `i18n` al principio de `js/main.js`, con una clave por idioma (`es`, `ca`, `ro`). Cada texto tiene su propia clave (por ejemplo `hero_title_html`, `service1_cta`) que se corresponde con el atributo `data-i18n` del HTML.
-- **Fotos**: sustituye `images/hero.jpg` y `images/about.jpg` por otras del mismo nombre para cambiarlas, o cambia la ruta en `index.html` si usas otro nombre de archivo.
-- **Datos de contacto**: edita el email, Instagram y teléfono dentro de la sección `#contacto` en `index.html` (son de ejemplo, sustitúyelos por los reales).
-- **Colores**: están definidos como variables CSS al principio de `css/style.css` (`--black`, `--nude`, `--cream`, etc.).
+## Marcar una pieza como vendida
+
+- **Con Google Sheets conectado:** se marca sola como `agotado` al recibir el pedido. También puedes cambiar la columna *Estado* de la hoja **Stock**.
+- **Sin Google Sheets:** en `js/productos.js`, cambia `estado: "agotado"` (o `stock: 0`).
+
+La pieza sigue visible en la web con la etiqueta **VENDIDA** y el botón «Encargar una similar», como parte del portfolio de Aura Flowers. Para volver a ponerla a la venta: `estado: "disponible"` y `stock: 1`.
+
+## Vídeo de portada
+
+- `assets/video/aura-hero-1080.mp4` (ordenador) y `aura-hero-720.mp4` (móvil): lo primero que se ve al entrar. Se reproduce solo y en silencio (los navegadores no permiten sonido automático).
+- `assets/video/aura-musica.m4a`: música que suena al pulsar «Activar sonido». Pista «Chillout Lounge» de Good_B_Music (Pixabay, licencia de contenido de Pixabay: uso comercial gratuito, sin atribución obligatoria).
+- Para cambiar el vídeo, sustituye esos archivos por MP4 verticales H.264 con el mismo nombre, y `aura-hero-portada.jpg` por un fotograma suyo.
+
+## Fotos
+
+- `assets/brand/`: logotipo real (dorado y marfil con fondo transparente), favicon e imagen para compartir.
+- `assets/hero/`, `assets/taller/`: fotos de la portada, del taller y de ambiente.
+- `assets/historia/`: fotos de infancia (solo se usan en la historia).
+- `assets/aura/`, `assets/ig/`: fotos de las piezas. Las de `assets/ig/` son de baja resolución (360×640); conviene sustituirlas por fotos originales.

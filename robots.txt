@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /aura-flowers-web/checkout.html
+
+Sitemap: https://auraflowers21-pixel.github.io/aura-flowers-web/sitemap.xml
