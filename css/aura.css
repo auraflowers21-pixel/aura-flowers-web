@@ -875,6 +875,7 @@ html:not(.menu-open) .vhero-page .header:not(.is-solid) .nav a::after { backgrou
 .bride-pieces a { display: block; }
 .bride-pieces img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; margin-bottom: 14px; transition: transform .8s var(--ease); }
 .bride-pieces a:hover img { transform: scale(1.02); }
+.bride-pieces li > img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; margin-bottom: 14px; }
 .bride-pieces span { display: block; font: 400 24px/1.2 var(--serif); }
 .bride-pieces small { display: block; font-size: 13px; color: var(--muted); }
 .bride .custom .eyebrow { margin-bottom: 18px; }
