@@ -40,7 +40,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap"></noscript>
-<link rel="stylesheet" href="css/aura.css?v=20261209b">
+<link rel="stylesheet" href="css/aura.css?v=20261210a">
 <link rel="preload" as="image" href="assets/video/aura-hero-portada.webp" fetchpriority="high">
 <script>(function(){var c="js",r=document.documentElement;try{if(sessionStorage.getItem("aura_intro")||matchMedia("(prefers-reduced-motion: reduce)").matches)c+=" intro-seen";else c+=" intro-pending";sessionStorage.setItem("aura_intro","1")}catch(e){c+=" intro-seen"}r.className=c;setTimeout(function(){r.classList.remove("intro-pending")},1300)})();</script>
 <script type="application/ld+json">
@@ -435,18 +435,38 @@
         <p class="eyebrow reveal">Piezas a medida</p>
         <h2 id="custom-title" class="h2" data-split>¿Tienes una flor <em>que no quieres olvidar?</em></h2>
         <p class="lead reveal">La de tu ramo de novia, la de un aniversario o la de alguien especial. Amanda la conserva y la transforma en una joya única, diseñada contigo.</p>
-        <ul class="custom-list">
-          <li class="reveal"><b>1</b>Nos cuentas la historia de tus flores.</li>
-          <li class="reveal" style="--d:.08s"><b>2</b>Te explicamos cómo conservarlas y diseñamos juntas la pieza.</li>
-          <li class="reveal" style="--d:.16s"><b>3</b>La creamos a mano y te la enviamos.</li>
+        <ul class="custom-prices reveal" aria-label="Precios orientativos">
+          <li><span>Collar</span>desde 20&nbsp;€</li>
+          <li><span>Pendientes</span>desde 18&nbsp;€</li>
+          <li><span>Anillo</span>desde 15&nbsp;€</li>
         </ul>
-        <a class="btn btn--gold reveal" data-wa="medida" href="#">Contar mi historia <i class="arr" aria-hidden="true"></i></a>
+        <ul class="custom-list">
+          <li class="reveal"><b>1</b>Nos cuentas la historia de tus flores y qué pieza te gustaría.</li>
+          <li class="reveal" style="--d:.08s"><b>2</b>Secas tus flores en casa (te explicamos cómo) y nos las envías por correo en una caja rígida, envueltas en papel de seda.</li>
+          <li class="reveal" style="--d:.16s"><b>3</b>Diseñamos juntas la pieza y te confirmamos el precio final.</li>
+          <li class="reveal" style="--d:.24s"><b>4</b>La creamos a mano en 3 a 6 semanas y te la enviamos a cualquier punto de España.</li>
+        </ul>
+        <a class="btn btn--gold reveal" href="#encargo">Contar mi historia <i class="arr" aria-hidden="true"></i></a>
         <p class="reveal" style="margin-top:22px"><a class="link" href="ramo-de-novia.html" style="color:var(--gold-2)">¿Te casas? Qué hacer con tu ramo de novia</a></p>
       </div>
       <div class="custom-media">
         <div class="arch-sm reveal-img"><img src="assets/aura/flores-secas-ramo.webp" srcset="assets/aura/flores-secas-ramo-480.webp 480w, assets/aura/flores-secas-ramo.webp 900w" sizes="(max-width: 900px) 90vw, 45vw" alt="Bolsa con flores secas de un ramo, con paniculata rosa y eucalipto, lista para convertirse en joyas" width="900" height="1125" loading="lazy" decoding="async"></div>
         <div class="mini reveal-img" style="--d:.3s" data-parallax="0.1"><img src="assets/aura/anillos-flor-preservada.webp" srcset="assets/aura/anillos-flor-preservada-480.webp 480w, assets/aura/anillos-flor-preservada.webp 900w" sizes="(max-width: 900px) 40vw, 20vw" alt="Dos anillos de plata con flores preservadas en resina sobre conos de madera" width="900" height="1200" loading="lazy" decoding="async"></div>
       </div>
+    </div>
+    <div class="container">
+      <form class="custom-form reveal" id="encargo" data-encargo novalidate>
+        <h3>Cuéntanos <em>tu idea.</em></h3>
+        <p>Rellena estos datos y te responderemos por WhatsApp con todos los detalles.</p>
+        <div class="fields">
+          <div class="field"><label for="enc-nombre">Tu nombre <i>*</i></label><input id="enc-nombre" name="nombre" autocomplete="given-name" required><span class="err">Escribe tu nombre.</span></div>
+          <div class="field"><label for="enc-pieza">Qué pieza te gustaría</label><select id="enc-pieza" name="pieza"><option>Collar</option><option>Pendientes</option><option>Anillo</option><option>Aún no lo sé</option></select></div>
+          <div class="field"><label for="enc-flores">Qué flores son <i>*</i></label><input id="enc-flores" name="flores" placeholder="Ej.: rosas de mi ramo de novia" required><span class="err">Cuéntanos qué flores son.</span></div>
+          <div class="field"><label for="enc-fecha">Para cuándo la necesitas</label><input id="enc-fecha" name="fecha" placeholder="Ej.: para mi aniversario en marzo"></div>
+          <div class="field field--full"><label for="enc-historia">Su historia (opcional)</label><textarea id="enc-historia" name="historia" placeholder="¿De dónde vienen estas flores? ¿Qué significan para ti?"></textarea></div>
+        </div>
+        <button class="btn btn--gold" type="submit">Enviar por WhatsApp <i class="arr" aria-hidden="true"></i></button>
+      </form>
     </div>
   </section>
 
@@ -564,10 +584,10 @@
   <button class="btn btn--line btn--sm" data-cart-open>Carrito (<span data-cart-count>0</span>)</button>
 </div>
 
-<script src="js/config.js?v=20261209b" defer></script>
-<script src="js/productos.js?v=20261209b" defer></script>
-<script src="js/generado.js?v=20261209b" defer></script>
-<script src="js/core.js?v=20261209b" defer></script>
-<script src="js/home.js?v=20261209b" defer></script>
+<script src="js/config.js?v=20261210a" defer></script>
+<script src="js/productos.js?v=20261210a" defer></script>
+<script src="js/generado.js?v=20261210a" defer></script>
+<script src="js/core.js?v=20261210a" defer></script>
+<script src="js/home.js?v=20261210a" defer></script>
 </body>
 </html>

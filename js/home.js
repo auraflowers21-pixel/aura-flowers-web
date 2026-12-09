@@ -180,6 +180,25 @@
   }
 
   /* ---------- Carrusel de Instagram ---------- */
+  /* ---------- Formulario de encargo a medida → WhatsApp ---------- */
+  var enc = $("[data-encargo]");
+  if (enc) {
+    enc.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var ok = true;
+      $$("[required]", enc).forEach(function (el) {
+        var bad = !el.value.trim(); el.closest(".field").classList.toggle("has-error", bad); if (bad && ok) { el.focus(); ok = false; }
+      });
+      if (!ok) return;
+      var v = function (n) { return (enc.elements[n].value || "").trim(); };
+      var msg = "¡Hola Aura Flowers! 🌸 Me gustaría encargar una joya a medida.\n\n" +
+        "Nombre: " + v("nombre") + "\nPieza: " + v("pieza") + "\nFlores: " + v("flores") +
+        (v("fecha") ? "\nPara cuándo: " + v("fecha") : "") + (v("historia") ? "\nSu historia: " + v("historia") : "");
+      var u = A.wa(msg);
+      if (u) window.open(u, "_blank", "noopener");
+    });
+  }
+
   var insta = $("[data-insta]");
   if (insta) {
     var imgs = [
