@@ -48,7 +48,7 @@ La pieza sigue visible en la web con la etiqueta **VENDIDA** y el botón «Encar
 
 ## Vídeo de portada
 
-- `assets/video/aura-hero-1080.mp4` (ordenador) y `aura-hero-720.mp4` (móvil): lo primero que se ve al entrar. Se reproduce solo y en silencio (los navegadores no permiten sonido automático).
+- `assets/video/aura-hero-1080-v2.mp4` (ordenador) y `aura-hero-720-v2.mp4` (móvil): lo primero que se ve al entrar. Se reproduce solo y en silencio (los navegadores no permiten sonido automático).
 - `assets/video/aura-musica.m4a`: música que suena al pulsar «Activar sonido». Pista «Chillout Lounge» de Good_B_Music (Pixabay, licencia de contenido de Pixabay: uso comercial gratuito, sin atribución obligatoria).
 - Para cambiar el vídeo, sustituye esos archivos por MP4 verticales H.264 con el mismo nombre, y `aura-hero-portada.jpg` por un fotograma suyo.
 
@@ -64,7 +64,7 @@ La pieza sigue visible en la web con la etiqueta **VENDIDA** y el botón «Encar
 - **Páginas de cada pieza:** `herramientas/generar-paginas.mjs` crea `ID.html` para cada pieza de `js/productos.js`, con su título, descripción, imagen para compartir y datos estructurados (schema.org `Product` + `BreadcrumbList`), y pinta la colección dentro de `index.html` para que Google y las IA la lean sin JavaScript. También genera `sitemap.xml`, `llms.txt` (resumen de la marca para ChatGPT, Claude, Perplexity…) y `js/generado.js`.
 - **Se ejecuta solo:** la acción `.github/workflows/generar-paginas.yml` lo lanza cada vez que subes cambios de piezas, configuración o fotos, guarda el resultado y vuelve a publicar la web. Para lanzarlo a mano: pestaña **Actions → Generar páginas y fotos → Run workflow**. En tu ordenador: `node herramientas/generar-paginas.mjs`.
 - **Fotos:** sube las fotos en JPG como siempre; se crean solas sus versiones WebP (`foto.webp` y `foto-480.webp` para móvil) y la web las usa automáticamente.
-- **Vídeo de portada:** si lo cambias, comprímelo antes (H.264, sin audio, ~1–1,5 Mbps); `aura-hero-720.mp4` es el que se usa casi siempre.
+- **Vídeo de portada:** si lo cambias, comprímelo antes (H.264, sin audio, ~1–1,5 Mbps); `aura-hero-720-v2.mp4` es el que se usa casi siempre.
 - **Datos estructurados de la portada** (`index.html`, bloque `application/ld+json`): tienda (`JewelryStore`), web y preguntas frecuentes. Si cambias el teléfono, la dirección o las redes, actualízalos también ahí.
 - **Si cambias de dominio:** cambia `marca.url` en `js/config.js` y las URL de `index.html`, `legal.html` y `robots.txt`, y vuelve a generar.
 - **Dominio:** auraflowers21.com está en el proyecto de Vercel *aura-flowers-web* (equipo *aura web*); el DNS se gestiona en Cloudflare. `www.auraflowers21.com` redirige al dominio principal.
