@@ -79,7 +79,7 @@
     } else {
       next.hidden = false;
       el.innerHTML = list.map(function (x) {
-        return '<div class="line"><a href="producto.html?id=' + esc(x.p.id) + '"><img src="' + esc(x.p.imagenes[0]) + '" alt="' + esc(x.p.nombre) + '"></a><div>' +
+        return '<div class="line"><a href="' + esc(A.pageUrl(x.p)) + '"><img ' + A.imgAttrs(x.p.imagenes[0], "90px") + ' alt="' + esc(x.p.nombre) + '" loading="lazy"></a><div>' +
           "<h3>" + esc(x.p.nombre) + '</h3><p class="meta">' + esc(A.catName(x.p.categoria)) + (x.s.unica ? " · Pieza única" : " · " + x.s.stock + " disponibles") + "</p>" +
           '<div class="line-row"><div class="qty"><button type="button" data-q="-1" data-id="' + esc(x.p.id) + '" aria-label="Quitar una"' + (x.qty <= 1 ? " disabled" : "") + ">−</button><span>" + x.qty + '</span><button type="button" data-q="1" data-id="' + esc(x.p.id) + '" aria-label="Añadir una"' + (x.qty >= x.s.stock ? " disabled" : "") + '>+</button></div><button type="button" class="remove" data-rm="' + esc(x.p.id) + '">Eliminar</button></div></div></div>';
       }).join("");

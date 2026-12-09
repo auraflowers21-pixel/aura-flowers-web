@@ -7,6 +7,8 @@
 
   var CFG = window.AURA_CONFIG || {};
   var CAT = window.AURA_CATALOGO || { categorias: [], productos: [] };
+  // Páginas estáticas de cada pieza e imágenes WebP (js/generado.js, creado por herramientas/generar-paginas.mjs)
+  var GEN = window.AURA_GEN || { paginas: {}, img: {} };
   var doc = document, root = doc.documentElement;
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -45,6 +47,13 @@
     if (estado.indexOf("pr") === 0) estado = "proximamente";
     if (estado === "disponible" && stock <= 0) estado = "agotado";
     return { estado: estado, stock: Math.max(0, stock), unica: stock === 1, comprable: estado === "disponible" && stock > 0 };
+  }
+  function pageUrl(p) { return (GEN.paginas && GEN.paginas[p.id]) || "producto.html?id=" + encodeURIComponent(p.id); }
+  // Atributos src/srcset: usa la versión WebP (y la de 480 px) si existe
+  function imgAttrs(src, sizes) {
+    var v = GEN.img && GEN.img[src];
+    if (!v) return 'src="' + esc(src) + '"';
+    return 'src="' + esc(v[0]) + '"' + (v[1] ? ' srcset="' + esc(v[1]) + " 480w, " + esc(v[0]) + ' 1000w" sizes="' + (sizes || "100vw") + '"' : "");
   }
   function catName(id) { var c = CAT.categorias.filter(function (x) { return x.id === id; })[0]; return c ? c.nombre : ""; }
   function sortProducts(list) {
@@ -289,12 +298,12 @@
     var list = cart.detail(), body = $("[data-cart-body]", drawer), foot = $("[data-cart-foot]", drawer), n = cart.count();
     $("[data-cart-n]", drawer).textContent = n ? "(" + n + ")" : "";
     if (!list.length) {
-      body.innerHTML = '<div class="empty"><img src="assets/brand/aura-orquidea-dorado.png" alt="" width="70" height="65"><h3>Tu carrito está vacío</h3><p>Cada pieza es única. Descubre las que están disponibles ahora.</p><a class="btn btn--line" href="index.html#coleccion" data-cart-close>Ver la colección</a></div>';
+      body.innerHTML = '<div class="empty"><img src="assets/brand/aura-orquidea-dorado.webp" alt="" width="70" height="65"><h3>Tu carrito está vacío</h3><p>Cada pieza es única. Descubre las que están disponibles ahora.</p><a class="btn btn--line" href="index.html#coleccion" data-cart-close>Ver la colección</a></div>';
       foot.hidden = true; return;
     }
     foot.hidden = false;
     body.innerHTML = list.map(function (x) {
-      return '<div class="line"><a href="producto.html?id=' + esc(x.p.id) + '"><img src="' + esc(x.p.imagenes[0]) + '" alt="' + esc(x.p.nombre) + '" loading="lazy"></a><div>' +
+      return '<div class="line"><a href="' + esc(pageUrl(x.p)) + '"><img ' + imgAttrs(x.p.imagenes[0], "90px") + ' alt="' + esc(x.p.nombre) + '" loading="lazy" decoding="async"></a><div>' +
         '<h3>' + esc(x.p.nombre) + '</h3><p class="meta">' + esc(catName(x.p.categoria)) + (x.s.unica ? " · Pieza única" : "") + '</p>' +
         '<div class="line-row"><div class="qty" aria-label="Cantidad"><button data-q="-1" data-id="' + esc(x.p.id) + '" aria-label="Quitar una"' + (x.qty <= 1 ? " disabled" : "") + '>−</button><span>' + x.qty + '</span><button data-q="1" data-id="' + esc(x.p.id) + '" aria-label="Añadir una"' + (x.qty >= x.s.stock ? " disabled" : "") + '>+</button></div>' +
         '<button class="remove" data-rm="' + esc(x.p.id) + '">Eliminar</button></div></div></div>';
@@ -330,7 +339,7 @@
 
   /* ---------------- Tarjeta de producto (compartida) ---------------- */
   function card(p, i) {
-    var s = status(p), img = p.imagenes || [], url = "producto.html?id=" + encodeURIComponent(p.id);
+    var s = status(p), img = p.imagenes || [], url = pageUrl(p), SZ = "(max-width: 640px) 46vw, (max-width: 1100px) 30vw, 360px";
     var badge = s.estado === "disponible" ? (p.etiqueta || (s.unica ? "Pieza única" : "")) : "";
     var over = s.estado === "agotado" ? "Vendida" : s.estado === "proximamente" ? "Próximamente" : "";
     var mats = p.materiales ? Object.keys(p.materiales).slice(0, 2).map(function (k) { return p.materiales[k]; }).join(" · ") : "";
@@ -344,8 +353,8 @@
     }
     return '<article class="card reveal ' + (s.estado !== "disponible" ? "is-" + s.estado : "") + '" style="--d:' + ((i || 0) % 3) * .08 + 's" data-cat="' + esc(p.categoria) + '" data-estado="' + s.estado + '">' +
       '<a class="card-media" href="' + url + '" aria-label="' + esc(p.nombre) + '">' +
-      '<img src="' + esc(img[0]) + '" alt="' + esc(p.nombre) + '" loading="lazy" decoding="async" width="900" height="1200"' + (p.foco ? ' style="object-position:' + esc(p.foco) + '"' : "") + '>' +
-      (img[1] ? '<img class="alt" src="' + esc(img[1]) + '" alt="" loading="lazy" decoding="async">' : "") +
+      '<img ' + imgAttrs(img[0], SZ) + ' alt="' + esc(p.nombre) + '" loading="lazy" decoding="async" width="900" height="1200"' + (p.foco ? ' style="object-position:' + esc(p.foco) + '"' : "") + '>' +
+      (img[1] ? '<img class="alt" ' + imgAttrs(img[1], SZ) + ' alt="" loading="lazy" decoding="async" width="900" height="1200">' : "") +
       (badge ? '<span class="badge' + (p.etiqueta ? "" : " badge--gold") + '">' + esc(badge) + "</span>" : "") +
       (over ? '<span class="state"><span>' + over + "</span></span>" : "") +
       "</a>" +
@@ -380,7 +389,7 @@
     if (!("IntersectionObserver" in window) || reduce) { els.forEach(function (el) { el.classList.add("is-in"); }); return; }
     if (!io) io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("is-in"); io.unobserve(en.target); } });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: .08 });
+    }, { rootMargin: "0px 0px 12% 0px", threshold: 0 });
     els.forEach(function (el) { io.observe(el); });
   }
 
@@ -429,7 +438,7 @@
   window.Aura = {
     cfg: CFG, cat: CAT, get: get, $: $, $$: $$, esc: esc, LS: LS, SS: SS,
     product: product, status: status, catName: catName, sortProducts: sortProducts,
-    cart: cart, card: card, wa: wa, bindLinks: bindLinks, observe: observe, splitText: splitText,
+    cart: cart, card: card, pageUrl: pageUrl, imgAttrs: imgAttrs, wa: wa, bindLinks: bindLinks, observe: observe, splitText: splitText,
     toast: toast, openCart: openCart, track: track, syncStock: syncStock, forgetStock: forgetStock, reduce: reduce
   };
 })();

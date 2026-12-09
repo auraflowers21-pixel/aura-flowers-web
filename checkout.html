@@ -7,10 +7,14 @@
 <meta name="description" content="Finaliza tu pedido de Aura Flowers.">
 <meta name="robots" content="noindex,follow">
 <meta name="theme-color" content="#fffdf9">
-<link rel="icon" type="image/png" href="assets/brand/favicon-512.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/brand/favicon-192.png">
+<link rel="manifest" href="site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap"></noscript>
 <link rel="stylesheet" href="css/aura.css">
 <script>document.documentElement.className="js intro-seen"</script>
 </head>
@@ -19,8 +23,8 @@
   <div class="container">
     <a class="co-back" href="index.html#coleccion">← Seguir comprando</a>
     <a class="brand" href="index.html" aria-label="Aura Flowers, inicio">
-      <img class="brand-orchid" src="assets/brand/aura-orquidea-dorado.png" alt="" width="300" height="280">
-      <img src="assets/brand/aura-texto-dorado.png" alt="Aura" width="600" height="164">
+      <img class="brand-orchid" src="assets/brand/aura-orquidea-dorado.webp" alt="" width="300" height="280">
+      <img src="assets/brand/aura-texto-dorado.webp" alt="Aura" width="600" height="164">
     </a>
     <span class="co-help">¿Dudas? <a data-wa="general" href="#" style="border-bottom:1px solid var(--gold)">Escríbenos</a></span>
   </div>
@@ -107,9 +111,10 @@
   </div>
 </main>
 
-<script src="js/config.js"></script>
-<script src="js/productos.js"></script>
-<script src="js/core.js"></script>
+<script src="js/config.js" defer></script>
+<script src="js/productos.js" defer></script>
+<script src="js/generado.js" defer></script>
+<script src="js/core.js" defer></script>
 <script src="js/checkout.js" defer></script>
 </body>
 </html>

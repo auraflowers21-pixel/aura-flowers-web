@@ -6,18 +6,27 @@
 <title>Pieza · Aura Flowers</title>
 <meta name="description" content="Joya artesanal de Aura Flowers hecha a mano con flores naturales preservadas en resina. Pieza única.">
 <meta name="theme-color" content="#fffdf9">
-<link rel="icon" type="image/png" href="assets/brand/favicon-512.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/brand/favicon-192.png">
+<link rel="manifest" href="site.webmanifest">
 <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<!-- SEO:INICIO -->
+<meta name="robots" content="noindex,follow">
 <meta property="og:type" content="product">
 <meta property="og:site_name" content="Aura Flowers">
 <meta property="og:title" content="Aura Flowers · Joyería con flores naturales">
 <meta property="og:description" content="Piezas únicas hechas a mano con orquídeas y flores reales.">
 <meta property="og:image" content="https://auraflowers21-pixel.github.io/aura-flowers-web/assets/brand/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<!-- SEO:FIN -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap"></noscript>
 <link rel="stylesheet" href="css/aura.css">
+<script src="js/generado.js"></script>
+<!-- REDIRIGIR:INICIO --><script>(function(){var q=new URLSearchParams(location.search),id=q.get("id"),g=window.AURA_GEN&&AURA_GEN.paginas[id];if(g){q.delete("id");var s=q.toString();location.replace(g+(s?"?"+s:"")+location.hash)}})();</script><!-- REDIRIGIR:FIN -->
 <script>document.documentElement.className="js intro-seen"</script>
 </head>
 <body class="has-bar">
@@ -34,8 +43,8 @@
     </nav>
     <button class="burger" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
     <a class="brand" href="index.html" aria-label="Aura Flowers, inicio">
-      <img class="brand-orchid" src="assets/brand/aura-orquidea-dorado.png" alt="" width="300" height="280">
-      <img src="assets/brand/aura-texto-dorado.png" alt="Aura" width="600" height="164">
+      <img class="brand-orchid" src="assets/brand/aura-orquidea-dorado.webp" alt="" width="300" height="280">
+      <img src="assets/brand/aura-texto-dorado.webp" alt="Aura" width="600" height="164">
     </a>
     <div class="header-actions">
       <a class="icon-btn" data-social="instagram" href="#" aria-label="Instagram de Aura Flowers"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".5"/></svg></a>
@@ -53,9 +62,7 @@
 
 <main id="main">
   <section class="pdp">
-    <div class="container" data-pdp>
-      <p class="center" style="padding:120px 0;color:var(--muted)">Cargando pieza…</p>
-    </div>
+    <div class="container" data-pdp><!-- FICHA:INICIO --><p class="center" style="padding:120px 0;color:var(--muted)">Cargando pieza…</p><!-- FICHA:FIN --></div>
   </section>
 
   <section class="related">
@@ -64,7 +71,7 @@
         <div><p class="eyebrow reveal">Sigue descubriendo</p><h2 class="h2" data-split>También te <em>puede enamorar.</em></h2></div>
         <a class="link reveal" href="index.html#coleccion">Ver toda la colección</a>
       </div>
-      <div class="grid" data-related></div>
+      <div class="grid" data-related><!-- RELACIONADAS:INICIO --><!-- RELACIONADAS:FIN --></div>
     </div>
   </section>
 </main>
@@ -73,7 +80,7 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <img class="footer-logo" src="assets/brand/aura-logo-marfil.png" alt="Aura Flowers" width="700" height="838" loading="lazy">
+        <img class="footer-logo" src="assets/brand/aura-logo-marfil.webp" alt="Aura Flowers" width="700" height="838" loading="lazy">
         <p>Flores naturales convertidas en joyas únicas, hechas a mano en <span data-cfg="marca.ciudad">Lloret de Mar</span>.</p>
         <div class="social">
           <a data-social="instagram" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".5"/></svg></a>
@@ -92,9 +99,9 @@
 
 <div class="pbar" data-pbar></div>
 
-<script src="js/config.js"></script>
-<script src="js/productos.js"></script>
-<script src="js/core.js"></script>
+<script src="js/config.js" defer></script>
+<script src="js/productos.js" defer></script>
+<script src="js/core.js" defer></script>
 <script src="js/producto.js" defer></script>
 </body>
 </html>

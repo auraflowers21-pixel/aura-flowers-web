@@ -11,13 +11,15 @@
     var desktop = matchMedia("(min-width: 901px)");
     var soundOn = false, inView = true, fadeT, MAXV = .6, scrollGain = 1;
 
-    // Calidad según pantalla: 1080p en ordenador, 720p en móvil
-    main.src = desktop.matches ? main.getAttribute("data-src-hd") : main.getAttribute("data-src-sd");
+    // Calidad según el tamaño real del marco: 1080p solo si de verdad se nota (pantallas muy grandes)
+    var frame = $("[data-vframe]", hero) || main;
+    var sd = main.getAttribute("data-src-sd"), hd = main.getAttribute("data-src-hd");
+    main.src = (frame.clientWidth || innerWidth) * (window.devicePixelRatio || 1) > 1000 ? hd : sd;
 
     // Fondo desenfocado (solo escritorio): el mismo archivo, sin sonido
     function startBg() {
       if (!desktop.matches || A.reduce) { bg.pause(); return; }
-      if (!bg.getAttribute("src")) bg.src = main.currentSrc || main.src;
+      if (!bg.getAttribute("src")) bg.src = sd; // fondo desenfocado: basta la versión ligera
       try { bg.currentTime = main.currentTime || 0; } catch (e) {}
       var p = bg.play(); if (p && p.catch) p.catch(function () {});
     }
@@ -193,7 +195,7 @@
       ["assets/hero/phalaenopsis-cesta.jpg", "Orquídeas Phalaenopsis"]
     ];
     var ig = A.get("redes.instagram") || "#";
-    var html = imgs.map(function (x) { return '<a href="' + A.esc(ig) + '" target="_blank" rel="noopener" aria-label="Ver en Instagram"><img src="' + x[0] + '" alt="' + A.esc(x[1]) + '" loading="lazy" decoding="async"></a>'; }).join("");
+    var html = imgs.map(function (x) { return '<a href="' + A.esc(ig) + '" target="_blank" rel="noopener" aria-label="Ver en Instagram"><img ' + A.imgAttrs(x[0], "(max-width: 640px) 45vw, 260px") + ' alt="' + A.esc(x[1]) + '" loading="lazy" decoding="async" width="360" height="640"></a>'; }).join("");
     insta.innerHTML = html + html.replace(/<a /g, '<a tabindex="-1" aria-hidden="true" ');
   }
 })();

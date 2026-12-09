@@ -1,0 +1,52 @@
+# Cada vez que cambian las piezas, la configuración o las fotos, crea las
+# versiones WebP de las fotos nuevas, las páginas de cada pieza, sitemap.xml
+# y llms.txt, guarda el resultado en main y vuelve a publicar la web.
+name: Generar páginas y fotos
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "js/productos.js"
+      - "js/config.js"
+      - "producto.html"
+      - "index.html"
+      - "assets/**"
+      - "herramientas/generar-paginas.mjs"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: generar-paginas
+  cancel-in-progress: false
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Instalar sharp (fotos WebP)
+        run: npm install --no-save --no-package-lock sharp@0.33
+      - name: Generar
+        run: node herramientas/generar-paginas.mjs
+      - name: Guardar cambios
+        id: guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- . ':!node_modules'
+          if git diff --cached --quiet; then echo "cambios=no" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -m "Actualiza páginas de piezas, fotos WebP y sitemap"
+          git push
+          echo "cambios=si" >> "$GITHUB_OUTPUT"
+      - name: Volver a publicar GitHub Pages
+        if: steps.guardar.outputs.cambios == 'si'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
