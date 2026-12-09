@@ -47,12 +47,10 @@ const PIEZAS_INICIALES = [
   ["pendientes-jardin-azul", "Pendientes Jardín Azul", 0, "agotado"],
   ["anillo-cielo-azul", "Anillo Cielo Azul", 0, "agotado"],
   ["anillos-perla-granate", "Anillos Pétalo", 0, "agotado"],
-  ["colgante-orquidea-lila", "Colgante Orquídea Lila", 0, "agotado"],
   ["pendientes-margarita-lila", "Pendientes Margarita Lila", 0, "agotado"],
   ["pendientes-margaritas", "Pendientes Margaritas", 0, "agotado"],
   ["pendientes-jardin-rosa", "Pendientes Jardín Rosa", 0, "agotado"],
-  ["pendientes-gota-flor-blanca", "Pendientes Gota Flor Blanca", 0, "agotado"],
-  ["caja-regalo-flores", "Caja Regalo Flores", 0, "agotado"]
+  ["pendientes-gota-flor-blanca", "Pendientes Gota Flor Blanca", 0, "agotado"]
 ];
 
 const HOJA_PEDIDOS = "Pedidos";

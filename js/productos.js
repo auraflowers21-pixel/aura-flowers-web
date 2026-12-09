@@ -30,8 +30,7 @@ window.AURA_CATALOGO = {
   categorias: [
     { id: "collares", nombre: "Collares" },
     { id: "pendientes", nombre: "Pendientes" },
-    { id: "anillos", nombre: "Anillos" },
-    { id: "regalos", nombre: "Para regalar" }
+    { id: "anillos", nombre: "Anillos" }
   ],
 
   productos: [
@@ -162,17 +161,6 @@ window.AURA_CATALOGO = {
       materiales: { "Flores": "Pétalos naturales", "Talla": "Ajustable", "Aro": "Dorado" }
     },
     {
-      id: "colgante-orquidea-lila",
-      nombre: "Colgante Orquídea Lila",
-      categoria: "collares",
-      estado: "agotado",
-      stock: 1,
-      imagenes: ["assets/aura/collar-orquidea.jpg"],
-      resumen: "Una orquídea lila entera, tal y como la creó la naturaleza, en colgante de acero.",
-      descripcion: "Una orquídea natural entera, con sus pétalos lilas y su corazón magenta, preservada en resina para que su color no se apague. La flor favorita de Amanda convertida en joya.",
-      materiales: { "Flor": "Orquídea Phalaenopsis natural", "Cadena": "Acero inoxidable", "Acabado": "Resina con protección UV" }
-    },
-    {
       id: "pendientes-margarita-lila",
       nombre: "Pendientes Margarita Lila",
       categoria: "pendientes",
@@ -215,19 +203,6 @@ window.AURA_CATALOGO = {
       resumen: "Aro dorado en forma de gota con diminutas flores blancas en resina.",
       descripcion: "Un aro dorado en forma de gota del que cuelga un círculo de resina con diminutas flores blancas y un toque verde.",
       materiales: { "Flores": "Flores blancas y hojas verdes", "Herrajes": "Acero inoxidable bañado en oro" }
-    },
-    {
-      id: "caja-regalo-flores",
-      nombre: "Caja Regalo Flores",
-      categoria: "regalos",
-      estado: "agotado",
-      stock: 1,
-      etiqueta: "Lista para regalar",
-      foco: "50% 70%",
-      imagenes: ["assets/productos/caja-regalo.jpg", "assets/productos/caja-regalo-2.jpg", "assets/ig/ig-10.jpg"],
-      resumen: "Tu pieza en caja de regalo atada con cordel y decorada con gipsófila seca.",
-      descripcion: "Cada pieza de Aura Flowers puede viajar en su caja de regalo blanca, atada a mano con cordel de algodón y un ramito de gipsófila seca. Lista para regalar, o para regalarte.",
-      materiales: { "Incluye": "Pendientes + caja de regalo", "Presentación": "Cordel de algodón y flores secas" }
     }
   ]
 };

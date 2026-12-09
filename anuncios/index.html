@@ -218,7 +218,7 @@
   var WEB = "https://auraflowers21.com/";
   var FORMATS = [["feed-4x5", "Feed 4:5 · 1080×1350"], ["story-9x16", "Story / Reels 9:16"], ["cuadrado-1x1", "Cuadrado 1:1"], ["horizontal-1200x628", "Horizontal 1200×628"], ["pinterest-2x3", "Pinterest 2:3"]];
   var CONCEPTS = [
-    { id: "orquidea", name: "Una orquídea real, para siempre", dest: "producto.html?id=colgante-orquidea-lila", use: "Ventas · público principal" },
+    { id: "orquidea", name: "Una orquídea real, para siempre", dest: "producto.html?id=colgante-orquidea-fucsia", use: "Ventas · público principal" },
     { id: "fucsia", name: "El color de la buganvilla", dest: "producto.html?id=colgante-orquidea-fucsia", use: "Ventas · pieza nueva" },
     { id: "amanda", name: "Flores naturales, convertidas en joyas eternas", dest: "#coleccion", use: "Marca · público frío" },
     { id: "regalo", name: "No regalas una flor. Regalas un recuerdo", dest: "producto.html?id=caja-regalo-flores", use: "Regalo · fechas señaladas" },
@@ -256,7 +256,7 @@
   });
   // Reels
   var REELS = [
-    { id: "reel-orquidea", name: "Una orquídea real, para siempre", dest: "producto.html?id=colgante-orquidea-lila", text: "Una orquídea de verdad, preservada a mano pétalo a pétalo. 🌸 Cada pieza de Aura Flowers es única: cuando se vende, no vuelve a existir.", title: "Una orquídea real, para siempre" },
+    { id: "reel-orquidea", name: "Una orquídea real, para siempre", dest: "producto.html?id=colgante-orquidea-fucsia", text: "Una orquídea de verdad, preservada a mano pétalo a pétalo. 🌸 Cada pieza de Aura Flowers es única: cuando se vende, no vuelve a existir.", title: "Una orquídea real, para siempre" },
     { id: "reel-regalo", name: "No regalas una flor. Regalas un recuerdo", dest: "producto.html?id=caja-regalo-flores", text: "¿Buscas un regalo que no se olvide? 🎁 Joyas hechas a mano con flores naturales, listas para regalar.", title: "El regalo que no se marchita" },
     { id: "reel-a-medida", name: "Tu flor, para siempre (a medida)", dest: "#a-medida", text: "¿Tu ramo de novia, un aniversario, una flor que no quieres olvidar? 💍 La convertimos en una joya única. Cuéntanos su historia.", title: "Tu flor de boda, en una joya" },
     { id: "reel-marca", name: "Flores naturales, joyas eternas", dest: "#coleccion", text: "Flores naturales, cuidadas una a una y convertidas en joyas eternas. ✨ Hechas a mano en Lloret de Mar.", title: "Joyas con flores naturales" }
@@ -316,7 +316,7 @@
   // Enlaces por plataforma
   document.querySelector('[data-link="tiktok"]').appendChild(row("URL de destino (reel / marca)", link("#coleccion", "tiktok", "paid_social", "aura_tiktok", "")));
   document.querySelector('[data-link="google"]').appendChild(row("URL final", WEB));
-  document.querySelector('[data-link="pinterest"]').appendChild(row("URL de destino (orquídea)", link("producto.html?id=colgante-orquidea-lila", "pinterest", "paid_social", "aura_pinterest", "orquidea")));
+  document.querySelector('[data-link="pinterest"]').appendChild(row("URL de destino (orquídea)", link("producto.html?id=colgante-orquidea-fucsia", "pinterest", "paid_social", "aura_pinterest", "orquidea")));
   fill("[data-pinterest]", [
     ["Título del pin", "Joyas con orquídeas y flores naturales", 100],
     ["Descripción", "Collares, pendientes y anillos hechos a mano con flores reales preservadas. Piezas únicas de Aura Flowers, Lloret de Mar. Ideas de regalo y joyas para novias.", 500]
