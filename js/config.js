@@ -22,7 +22,7 @@ window.AURA_CONFIG = {
     whatsapp: "34633847052",
     telefono: "+34 633 84 70 52",
     // Email público de atención al cliente (vacío = no se muestra)
-    email: ""
+    email: "auraflowers21@gmail.com"
   },
 
   /* Redes sociales: pega la URL completa del perfil. Vacío = el botón no aparece. */
@@ -95,6 +95,6 @@ window.AURA_CONFIG = {
     titular: "Amanda Carrasco Guijarro", // Nombre y apellidos o razón social
     nif: "",
     domicilio: "Carrer de les Puntaires, 17310 Lloret de Mar (Girona)",
-    email: ""
+    email: "auraflowers21@gmail.com"
   }
 };
