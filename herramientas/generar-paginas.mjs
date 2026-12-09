@@ -43,7 +43,7 @@ function status(p) {
 }
 const rank = { disponible: 0, proximamente: 1, agotado: 2 };
 const sorted = CAT.productos.slice().sort((a, b) => rank[status(a).estado] - rank[status(b).estado]);
-const RESERVED = new Set(["index", "producto", "checkout", "legal", "404"]);
+const RESERVED = new Set(["index", "producto", "checkout", "legal", "404", "ramo-de-novia"]);
 const pageOf = (p) => (RESERVED.has(p.id) ? "pieza-" + p.id : p.id) + ".html";
 
 /* ---------- Imágenes WebP ---------- */
@@ -200,7 +200,7 @@ index = index.replace(/<!-- LISTA:INICIO -->[\s\S]*?<!-- LISTA:FIN -->/, '<!-- L
 write("index.html", index);
 
 /* ---------- sitemap.xml ---------- */
-const urls = [{ loc: SITE + "/", pri: "1.0", imgs: ["assets/brand/og-image.jpg"] }]
+const urls = [{ loc: SITE + "/", pri: "1.0", imgs: ["assets/brand/og-image.jpg"] }, { loc: abs("ramo-de-novia.html"), pri: "0.9", imgs: ["assets/historia/ramo-boda.jpg", "assets/novias/collar-flores-perla.jpg", "assets/novias/colgante-flores-rosa.jpg"] }]
   .concat(sorted.map((p) => ({ loc: abs(pageOf(p)), pri: status(p).comprable ? "0.9" : "0.6", imgs: p.imagenes || [] })))
   .concat([{ loc: abs("legal.html"), pri: "0.2", imgs: [] }]);
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' +
@@ -215,7 +215,7 @@ write("llms.txt", "# " + CFG.marca.nombre + "\n\n" +
   (CFG.contacto.whatsapp ? "- WhatsApp: +" + CFG.contacto.whatsapp + "\n" : "") + (CFG.contacto.email ? "- Email: " + CFG.contacto.email + "\n" : "") +
   (CFG.redes.instagram ? "- Instagram: " + CFG.redes.instagram + "\n" : "") +
   "- Pago: transferencia bancaria (se confirma el importe con el envío antes de pagar)\n- Envíos desde " + CFG.marca.ciudad + "; devoluciones en 14 días para piezas de catálogo\n- Cada pieza es única: cuando se vende queda en el archivo y se puede encargar una similar\n\n" +
-  "## Páginas principales\n\n- [Portada y colección](" + SITE + "/): historia de la marca, proceso artesanal, piezas a medida y preguntas frecuentes\n- [Aviso legal y condiciones de venta](" + abs("legal.html") + ")\n\n" +
+  "## Páginas principales\n\n- [Portada y colección](" + SITE + "/): historia de la marca, proceso artesanal, piezas a medida y preguntas frecuentes\n- [Joyas con tu ramo de novia](" + abs("ramo-de-novia.html") + "): qué hacer con el ramo de novia después de la boda; conservamos sus flores en un collar, pendientes o anillo de resina hechos a mano\n- [Aviso legal y condiciones de venta](" + abs("legal.html") + ")\n\n" +
   "## Piezas" + (avail.length ? " (" + avail.length + " disponibles)" : "") + "\n\n" +
   sorted.map((p) => "- [" + p.nombre + "](" + abs(pageOf(p)) + "): " + p.resumen + " — " + catName(p.categoria) + ", " + ({ disponible: "disponible", agotado: "vendida (se puede encargar similar)", proximamente: "próximamente" }[status(p).estado])).join("\n") + "\n");
 

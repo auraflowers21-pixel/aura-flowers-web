@@ -18,6 +18,7 @@ Web estática (HTML, CSS y JavaScript, sin dependencias) publicada en **https://
 | `index.html` | Portada, colección, historia, taller, a medida, Instagram, preguntas y contacto |
 | `ID.html` (p. ej. `collar-narciso.html`) | Página propia de cada pieza, generada automáticamente (enlace ideal para anuncios y para Google) |
 | `producto.html?id=ID` | Enlace antiguo: redirige a la página de la pieza (los enlaces de anuncios ya publicados siguen funcionando) |
+| `ramo-de-novia.html` | Página para novias: qué hacer con el ramo de novia y joyas con sus flores (posicionamiento en Google; se edita a mano) |
 | `checkout.html` | Carrito → datos → envío → pago → confirmación |
 | `legal.html` | Aviso legal, condiciones de venta, privacidad y cookies |
 
