@@ -794,6 +794,7 @@ html:not(.menu-open) .vhero-page .header:not(.is-solid) .nav a::after { backgrou
 .vhero-kicker::before { content: ""; width: 28px; height: 1px; background: currentColor; }
 .vhero-title { font: 300 clamp(36px, 3.9vw, 66px)/1.03 var(--serif); margin: 20px 0 32px; text-shadow: 0 2px 30px rgba(0, 0, 0, .25); }
 .vhero-title em { color: #f3dfb4; }
+.vhero-motto { font: italic 300 clamp(19px, 1.6vw, 26px)/1.35 var(--serif); color: #f3dfb4; margin: -12px 0 30px; text-shadow: 0 2px 20px rgba(0, 0, 0, .35); }
 .vhero-sound { position: absolute; z-index: 3; right: var(--gutter); bottom: 13vh; display: inline-flex; align-items: center; gap: 12px; padding: 13px 20px; border: 1px solid rgba(255, 255, 255, .45); border-radius: 40px;
   background: rgba(20, 14, 12, .18); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); color: #fff; font: 400 11px/1 var(--sans); letter-spacing: .22em; text-transform: uppercase; transition: background .4s var(--ease), border-color .4s var(--ease); }
 .vhero-sound:hover { background: rgba(255, 255, 255, .16); border-color: #fff; }
@@ -837,6 +838,7 @@ html:not(.menu-open) .vhero-page .header:not(.is-solid) .nav a::after { backgrou
   .vhero-kicker { justify-content: center; font-size: 10px; letter-spacing: .26em; }
   .vhero-kicker::before { display: none; }
   .vhero-title { font-size: clamp(34px, 9.6vw, 46px); margin: 12px 0 22px; }
+  .vhero-motto { margin: -6px 0 20px; font-size: 19px; }
   .vhero-sound { top: calc(var(--header-h) + 10px); bottom: auto; right: var(--gutter); padding: 10px 15px; font-size: 10px; letter-spacing: .16em; }
   .vhero-scroll { display: none; }
   .vhero-progress { left: 0; right: 0; bottom: 0; }
