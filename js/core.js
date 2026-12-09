@@ -308,7 +308,7 @@
         '<div class="line-row"><div class="qty" aria-label="Cantidad"><button data-q="-1" data-id="' + esc(x.p.id) + '" aria-label="Quitar una"' + (x.qty <= 1 ? " disabled" : "") + '>−</button><span>' + x.qty + '</span><button data-q="1" data-id="' + esc(x.p.id) + '" aria-label="Añadir una"' + (x.qty >= x.s.stock ? " disabled" : "") + '>+</button></div>' +
         '<button class="remove" data-rm="' + esc(x.p.id) + '">Eliminar</button></div></div></div>';
     }).join("");
-    foot.innerHTML = '<p>Al recibir tu pedido te confirmamos disponibilidad, importe total y envío. Después pagas cómodamente por Bizum o transferencia.</p>' +
+    foot.innerHTML = '<p>Al recibir tu pedido te confirmamos disponibilidad, importe total y envío. Después pagas por transferencia bancaria.</p>' +
       '<a class="btn btn--full" href="checkout.html">Finalizar pedido <i class="arr"></i></a><button class="btn btn--line btn--full" data-cart-close>Seguir mirando</button>';
   }
   function updateCount(bump) {

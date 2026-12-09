@@ -214,7 +214,7 @@ write("llms.txt", "# " + CFG.marca.nombre + "\n\n" +
   "- Web: " + SITE + "/\n- Ubicación del taller: " + CFG.marca.ciudad + ", Girona, España\n" +
   (CFG.contacto.whatsapp ? "- WhatsApp: +" + CFG.contacto.whatsapp + "\n" : "") + (CFG.contacto.email ? "- Email: " + CFG.contacto.email + "\n" : "") +
   (CFG.redes.instagram ? "- Instagram: " + CFG.redes.instagram + "\n" : "") +
-  "- Pago: Bizum o transferencia bancaria (se confirma el importe con el envío antes de pagar)\n- Envíos desde " + CFG.marca.ciudad + "; devoluciones en 14 días para piezas de catálogo\n- Cada pieza es única: cuando se vende queda en el archivo y se puede encargar una similar\n\n" +
+  "- Pago: transferencia bancaria (se confirma el importe con el envío antes de pagar)\n- Envíos desde " + CFG.marca.ciudad + "; devoluciones en 14 días para piezas de catálogo\n- Cada pieza es única: cuando se vende queda en el archivo y se puede encargar una similar\n\n" +
   "## Páginas principales\n\n- [Portada y colección](" + SITE + "/): historia de la marca, proceso artesanal, piezas a medida y preguntas frecuentes\n- [Aviso legal y condiciones de venta](" + abs("legal.html") + ")\n\n" +
   "## Piezas" + (avail.length ? " (" + avail.length + " disponibles)" : "") + "\n\n" +
   sorted.map((p) => "- [" + p.nombre + "](" + abs(pageOf(p)) + "): " + p.resumen + " — " + catName(p.categoria) + ", " + ({ disponible: "disponible", agotado: "vendida (se puede encargar similar)", proximamente: "próximamente" }[status(p).estado])).join("\n") + "\n");
