@@ -1,6 +1,6 @@
 # Cada vez que cambian las piezas, la configuración o las fotos, crea las
 # versiones WebP de las fotos nuevas, las páginas de cada pieza, sitemap.xml
-# y llms.txt, guarda el resultado en main y vuelve a publicar la web.
+# y llms.txt y guarda el resultado en main (Vercel lo publica solo).
 name: Generar páginas y fotos
 
 on:
