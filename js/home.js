@@ -209,7 +209,6 @@
       ["assets/ig/ig-07.jpg", "Pendientes de margarita lila"],
       ["assets/ig/mundo-collar-playa.jpg", "Collar de nácar con margarita sujeto frente al mar"],
       ["assets/ig/mundo-orquidea-blanca.jpg", "Colgante de orquídea blanca sobre un vestido burdeos"],
-      ["assets/ig/ig-05.jpg", "Pendientes con flores rosas"],
       ["assets/ig/mundo-pendiente-lila.jpg", "Pendiente con margarita lila puesto"],
       ["assets/ig/mundo-orquidea-encaje.jpg", "Colgante de orquídea blanca sobre encaje negro"],
       ["assets/ig/ig-03.jpg", "Collar con rosa natural"]
