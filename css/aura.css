@@ -316,11 +316,11 @@ em { font-style: italic; }
 .chapters { position: relative; }
 .story-line { position: absolute; left: 50%; top: 0; bottom: 0; width: 1px; background: var(--line); }
 .story-line span { position: absolute; inset: 0; background: var(--gold); transform-origin: top; transform: scaleY(0); }
-.chapter { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 84px); align-items: center; margin-bottom: clamp(56px, 7vw, 104px); }
+.chapter { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 84px); align-items: center; margin-bottom: clamp(40px, 5vw, 72px); }
 .chapter:last-child { margin-bottom: 0; }
 .chapter::before { content: ""; position: absolute; left: 50%; top: 50%; width: 9px; height: 9px; margin: -4px 0 0 -4px; transform: rotate(45deg); background: var(--ivory); border: 1px solid var(--gold); z-index: 1; }
 .chapter--rev .chapter-media { order: 2; }
-.chapter-num { display: block; font: italic 300 clamp(52px, 6vw, 88px)/.8 var(--serif); color: var(--gold); opacity: .35; margin-bottom: 10px; }
+.chapter-num { display: block; font: italic 300 clamp(64px, 8vw, 120px)/.8 var(--serif); color: var(--gold); opacity: .35; margin-bottom: 10px; }
 .chapter-kicker { display: block; font-size: 11px; letter-spacing: .3em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
 .chapter h3 { font-size: clamp(32px, 3.6vw, 52px); font-weight: 300; margin-bottom: 16px; }
 .chapter h3 em { color: var(--gold); }
