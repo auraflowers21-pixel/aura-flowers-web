@@ -395,6 +395,8 @@ em { font-style: italic; }
 .custom-form .field input, .custom-form .field select, .custom-form .field textarea { color: var(--ink); }
 .custom-form .field .err { color: #ffcfc4; }
 .custom-form .btn { margin-top: 26px; }
+.custom-more { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px 24px; }
+.custom-more .link { color: var(--gold-2); }
 .custom-media { position: relative; }
 .custom-media .arch-sm img { aspect-ratio: 4 / 5; }
 .custom-media .mini { position: absolute; left: -12%; bottom: 10%; width: 40%; border: 6px solid var(--choco); }
