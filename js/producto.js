@@ -76,7 +76,7 @@
         "</ul>" +
         '<div class="acc">' +
           (specs ? '<details open><summary>Materiales y detalles<i></i></summary><div class="acc-body">' + specs + "</div></details>" : "") +
-          '<details><summary>Cuidados<i></i></summary><div class="acc-body">Evita el contacto prolongado con agua, perfumes y cremas, y no la dejes al sol directo durante horas. Guárdala en su caja y límpiala con un paño suave. Al ser una flor natural, su tono puede variar ligeramente respecto a la foto.</div></details>' +
+          '<details><summary>Cuidados<i></i></summary><div class="acc-body">Evita el contacto prolongado con agua, perfumes y cremas, y no la dejes al sol directo durante horas. Guárdala en su caja y límpiala con un paño suave. Al ser una flor natural, su tono puede variar ligeramente respecto a la foto. <a href="cuidados-joya-flores-naturales.html" style="border-bottom:1px solid var(--gold)">Ver todos los cuidados</a>.</div></details>' +
           '<details><summary>Envío y pago<i></i></summary><div class="acc-body">Sale desde ' + esc(A.get("marca.ciudad") || "Lloret de Mar") + ' envuelta y lista para regalar. Tras tu pedido te confirmamos el importe total con el envío y te indicamos cómo pagar por transferencia bancaria. <a href="legal.html#condiciones" style="border-bottom:1px solid var(--gold)">Condiciones de venta</a>.</div></details>' +
         "</div>" +
       "</div></div>";
