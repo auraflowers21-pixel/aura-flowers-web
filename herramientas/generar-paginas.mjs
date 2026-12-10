@@ -43,7 +43,7 @@ function status(p) {
 }
 const rank = { disponible: 0, proximamente: 1, agotado: 2 };
 const sorted = CAT.productos.slice().sort((a, b) => rank[status(a).estado] - rank[status(b).estado]);
-const RESERVED = new Set(["index", "producto", "checkout", "legal", "404", "ramo-de-novia"]);
+const RESERVED = new Set(["index", "producto", "checkout", "legal", "404", "ramo-de-novia", "como-enviar-tus-flores", "joya-flor-ser-querido", "regalos-flores-naturales", "cuidados-joya-flores-naturales"]);
 const pageOf = (p) => (RESERVED.has(p.id) ? "pieza-" + p.id : p.id) + ".html";
 
 /* ---------- Imágenes WebP ---------- */
@@ -149,7 +149,7 @@ function pdp(p) {
     (s.estado === "agotado" ? '<span class="state"><span>Vendida</span></span>' : s.estado === "proximamente" ? '<span class="state"><span>Próximamente</span></span>' : "") + "</div></div>" +
     '<div class="pdp-info"><span class="card-cat">' + esc(catName(p.categoria)) + "</span><h1>" + esc(p.nombre) + '</h1><div class="pdp-tags">' + tags + '</div><p class="pdp-desc">' + esc(p.descripcion || p.resumen) + "</p>" + buy +
     '<div class="acc">' + (specs ? '<details open><summary>Materiales y detalles<i></i></summary><div class="acc-body">' + specs + "</div></details>" : "") +
-    '<details><summary>Cuidados<i></i></summary><div class="acc-body">Evita el contacto prolongado con agua, perfumes y cremas, y no la dejes al sol directo durante horas. Guárdala en su caja y límpiala con un paño suave.</div></details></div></div></div>';
+    '<details><summary>Cuidados<i></i></summary><div class="acc-body">Evita el contacto prolongado con agua, perfumes y cremas, y no la dejes al sol directo durante horas. Guárdala en su caja y límpiala con un paño suave. <a href="cuidados-joya-flores-naturales.html" style="border-bottom:1px solid var(--gold)">Ver todos los cuidados</a>.</div></details></div></div></div>';
 }
 
 /* ---------- Páginas de cada pieza ---------- */
@@ -200,7 +200,7 @@ index = index.replace(/<!-- LISTA:INICIO -->[\s\S]*?<!-- LISTA:FIN -->/, '<!-- L
 write("index.html", index);
 
 /* ---------- sitemap.xml ---------- */
-const urls = [{ loc: SITE + "/", pri: "1.0", imgs: ["assets/brand/og-image.jpg"] }, { loc: abs("ramo-de-novia.html"), pri: "0.9", imgs: ["assets/historia/ramo-boda.jpg", "assets/novias/collar-flores-perla.jpg", "assets/novias/colgante-flores-rosa.jpg"] }]
+const urls = [{ loc: SITE + "/", pri: "1.0", imgs: ["assets/brand/og-image.jpg"] }, { loc: abs("ramo-de-novia.html"), pri: "0.9", imgs: ["assets/historia/ramo-boda.jpg", "assets/novias/collar-flores-perla.jpg", "assets/novias/colgante-flores-rosa.jpg"] }, { loc: abs("joya-flor-ser-querido.html"), pri: "0.8", imgs: ["assets/ig/mundo-orquidea-blanca.jpg"] }, { loc: abs("regalos-flores-naturales.html"), pri: "0.8", imgs: [] }, { loc: abs("como-enviar-tus-flores.html"), pri: "0.7", imgs: [] }, { loc: abs("cuidados-joya-flores-naturales.html"), pri: "0.6", imgs: [] }]
   .concat(sorted.map((p) => ({ loc: abs(pageOf(p)), pri: status(p).comprable ? "0.9" : "0.6", imgs: p.imagenes || [] })))
   .concat([{ loc: abs("legal.html"), pri: "0.2", imgs: [] }]);
 write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' +
@@ -215,7 +215,7 @@ write("llms.txt", "# " + CFG.marca.nombre + "\n\n" +
   (CFG.contacto.whatsapp ? "- WhatsApp: +" + CFG.contacto.whatsapp + "\n" : "") + (CFG.contacto.email ? "- Email: " + CFG.contacto.email + "\n" : "") +
   (CFG.redes.instagram ? "- Instagram: " + CFG.redes.instagram + "\n" : "") +
   "- Pago: transferencia bancaria (se confirma el importe con el envío antes de pagar)\n- Envíos desde " + CFG.marca.ciudad + "; devoluciones en 14 días para piezas de catálogo\n- Cada pieza es única: cuando se vende queda en el archivo y se puede encargar una similar\n\n" +
-  "## Páginas principales\n\n- [Portada y colección](" + SITE + "/): historia de la marca, proceso artesanal, piezas a medida y preguntas frecuentes\n- [Joyas con tu ramo de novia](" + abs("ramo-de-novia.html") + "): qué hacer con el ramo de novia después de la boda; conservamos sus flores en un collar, pendientes o anillo de resina hechos a mano\n- [Aviso legal y condiciones de venta](" + abs("legal.html") + ")\n\n" +
+  "## Páginas principales\n\n- [Portada y colección](" + SITE + "/): historia de la marca, proceso artesanal, piezas a medida y preguntas frecuentes\n- [Joyas con tu ramo de novia](" + abs("ramo-de-novia.html") + "): qué hacer con el ramo de novia después de la boda; conservamos sus flores en un collar, pendientes o anillo de resina hechos a mano\n- [Joya con la flor de un ser querido](" + abs("joya-flor-ser-querido.html") + "): conservar en una joya las flores de un recuerdo, un jardín o una despedida\n- [Regalos con flores naturales](" + abs("regalos-flores-naturales.html") + "): ideas de regalo para San Valentín, Día de la Madre, aniversarios y cumpleaños\n- [Cómo enviarnos tus flores](" + abs("como-enviar-tus-flores.html") + "): guía para secar y enviar flores; el método de secado se explica según cada flor\n- [Cuidados de tu joya](" + abs("cuidados-joya-flores-naturales.html") + "): cómo cuidar una joya con flores naturales en resina (sol, humedad, agua, perfume y limpieza)\n- [Aviso legal y condiciones de venta](" + abs("legal.html") + ")\n\n" +
   "## Piezas" + (avail.length ? " (" + avail.length + " disponibles)" : "") + "\n\n" +
   sorted.map((p) => "- [" + p.nombre + "](" + abs(pageOf(p)) + "): " + p.resumen + " — " + catName(p.categoria) + ", " + ({ disponible: "disponible", agotado: "vendida (se puede encargar similar)", proximamente: "próximamente" }[status(p).estado])).join("\n") + "\n");
 
