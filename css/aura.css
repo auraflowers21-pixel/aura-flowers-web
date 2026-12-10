@@ -684,7 +684,7 @@ em { font-style: italic; }
   .seal text { font-size: 13.5px; }
   .hero-scroll { display: none; }
   .chapter, .chapter--rev { grid-template-columns: 1fr; gap: 36px; }
-  .chapter--rev .chapter-media { order: 0; }
+  .chapter-media, .chapter--rev .chapter-media { order: 2; }
   .story-line, .chapter::before { display: none; }
   .steps { grid-template-columns: 1fr 1fr; }
   .step:nth-child(even) { margin-top: 40px; }
