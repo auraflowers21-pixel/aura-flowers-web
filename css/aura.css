@@ -251,6 +251,7 @@ em { font-style: italic; }
 
 /* ---------- Tienda ---------- */
 .shop { background: var(--paper); }
+.ribbon + .shop { padding-top: clamp(44px, 5vw, 72px); }
 .filters { display: flex; flex-wrap: wrap; gap: 8px; }
 .filter {
   min-height: 40px; padding: 0 18px; border: 1px solid var(--line); border-radius: 40px;
