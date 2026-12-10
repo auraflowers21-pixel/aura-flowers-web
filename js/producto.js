@@ -74,10 +74,11 @@
           '<li><svg viewBox="0 0 40 40"><path d="M9 31c5-2 9-7 11-13l4 4c-6 2-11 6-13 11zM24 22l6-6a2.8 2.8 0 0 0-4-4l-6 6"/></svg>Hecha<br>a mano</li>' +
           '<li><svg viewBox="0 0 40 40"><rect x="8" y="15" width="24" height="17"/><path d="M6 11h28v4H6zM20 11v21M20 11c-3-5-8-5-8-2s5 2 8 2c3 0 8 1 8-2s-5-3-8 2"/></svg>Lista para<br>regalar</li>' +
         "</ul>" +
+        '<ul class="pdp-guarantees"><li>Envío a toda España con número de seguimiento</li><li>Devolución en 14 días (piezas del catálogo)</li><li>Si llega dañada, te la solucionamos</li><li>No se cobra nada al hacer el pedido</li></ul>' +
         '<div class="acc">' +
           (specs ? '<details open><summary>Materiales y detalles<i></i></summary><div class="acc-body">' + specs + "</div></details>" : "") +
           '<details><summary>Cuidados<i></i></summary><div class="acc-body">Evita el contacto prolongado con agua, perfumes y cremas, y no la dejes al sol directo durante horas. Guárdala en su caja y límpiala con un paño suave. Al ser una flor natural, su tono puede variar ligeramente respecto a la foto. <a href="cuidados-joya-flores-naturales.html" style="border-bottom:1px solid var(--gold)">Ver todos los cuidados</a>.</div></details>' +
-          '<details><summary>Envío y pago<i></i></summary><div class="acc-body">Sale desde ' + esc(A.get("marca.ciudad") || "Lloret de Mar") + ' envuelta y lista para regalar. Tras tu pedido te confirmamos el importe total con el envío y te indicamos cómo pagar por transferencia bancaria. <a href="legal.html#condiciones" style="border-bottom:1px solid var(--gold)">Condiciones de venta</a>.</div></details>' +
+          '<details><summary>Envío, pago y devoluciones<i></i></summary><div class="acc-body">Sale desde ' + esc(A.get("marca.ciudad") || "Lloret de Mar") + ' envuelta y lista para regalar, con envío a toda España y número de seguimiento. Tras tu pedido te confirmamos el importe total con el envío y te indicamos cómo pagar por transferencia bancaria; al hacer el pedido no se cobra nada. Tienes 14 días desde la entrega para devolver una pieza del catálogo, y si llega dañada o con algún defecto, escríbenos en cuanto la recibas y lo solucionamos. <a href="legal.html#condiciones" style="border-bottom:1px solid var(--gold)">Condiciones de venta</a>.</div></details>' +
         "</div>" +
       "</div></div>";
 

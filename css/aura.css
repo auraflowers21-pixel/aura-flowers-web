@@ -538,6 +538,9 @@ em { font-style: italic; }
 .pdp-trust { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 30px 0; padding: 22px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .pdp-trust li { text-align: center; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-2); line-height: 1.5; }
 .pdp-trust svg { width: 26px; height: 26px; margin: 0 auto 8px; display: block; fill: none; stroke: var(--gold); stroke-width: 1.1; }
+.pdp-guarantees { list-style: none; margin: 0 0 28px; padding: 0; display: grid; gap: 8px; font-size: 14px; color: var(--ink-2); }
+.pdp-guarantees li { display: flex; gap: 10px; align-items: baseline; }
+.pdp-guarantees li::before { content: ""; flex: none; width: 7px; height: 7px; transform: rotate(45deg) translateY(-1px); border: 1px solid var(--gold); }
 .specs { display: grid; grid-template-columns: auto 1fr; gap: 10px 22px; font-size: 14px; margin: 0; }
 .specs dt { color: var(--muted); font-size: 11px; letter-spacing: .18em; text-transform: uppercase; padding-top: 3px; }
 .specs dd { margin: 0; }
