@@ -159,8 +159,21 @@ console.log("Generando páginas de piezas…");
 for (const p of CAT.productos) {
   const file = pageOf(p); pages[p.id] = file;
   const s = status(p);
-  const title = p.nombre + " · Joya con flores naturales | " + CFG.marca.nombre;
-  const desc = (p.resumen + " Joya artesanal hecha a mano en " + CFG.marca.ciudad + (s.estado === "agotado" ? ". Pieza única vendida: encarga una similar." : ".")).slice(0, 300);
+  // Google corta los títulos a unos 60 caracteres y las descripciones a unos
+  // 160: se usa la versión más completa que quepa.
+  const corto = (opciones, max) => opciones.find((t) => t.length <= max) || opciones[opciones.length - 1].slice(0, max);
+  const marca = " | " + CFG.marca.nombre;
+  const title = corto([
+    p.nombre + " · Joya con flores naturales" + marca,
+    p.nombre + " · Flores naturales" + marca,
+    p.nombre + marca
+  ], 60);
+  const vendida = s.estado === "agotado" ? " Pieza vendida: encarga una similar." : "";
+  const desc = corto([
+    p.resumen + " Hecha a mano en " + CFG.marca.ciudad + "." + vendida,
+    p.resumen + vendida,
+    p.resumen
+  ], 160);
   const img0 = (p.imagenes || [])[0];
   let html = tpl
     .replace(/<title>[\s\S]*?<\/title>/, "<title>" + esc(title) + "</title>")
