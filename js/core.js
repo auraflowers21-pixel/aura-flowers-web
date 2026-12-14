@@ -420,8 +420,20 @@
     parallax();
   }
 
+  /* ---------------- Botón flotante de WhatsApp ---------------- */
+  function waFloat() {
+    if (!get("contacto.whatsapp") || $(".wa-float")) return;
+    var a = doc.createElement("a");
+    a.className = "wa-float"; a.href = "#";
+    a.setAttribute("data-wa", "general");
+    a.setAttribute("aria-label", "Escríbenos por WhatsApp");
+    a.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8.5 8.5 0 1 1 8.4 19z"/><path d="M9.2 8.6c.3-.6.6-.6.9-.6h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.7l-.5.6c-.1.1-.1.3 0 .5.5.9 1.3 1.7 2.3 2.2.2.1.4.1.5-.1l.6-.7c.2-.2.4-.2.6-.1l1.6.7c.2.1.3.3.3.5 0 .9-.6 1.6-1.6 1.7-2.8.2-6.4-3.3-6.3-5.9 0-.5.3-1.1.6-1.5z" class="wa-phone"/></svg><span class="wa-float-txt">WhatsApp</span>';
+    doc.body.appendChild(a);
+  }
+
   /* ---------------- Arranque ---------------- */
   function init() {
+    waFloat();
     bindLinks(doc);
     header();
     buildDrawer();
