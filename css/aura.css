@@ -504,7 +504,7 @@ em { font-style: italic; }
 
 /* ---------- Botón flotante de WhatsApp ---------- */
 .wa-float {
-  position: fixed; right: 22px; bottom: 22px; z-index: 85; display: inline-flex; align-items: center; gap: 10px;
+  position: fixed; right: 22px; bottom: 22px; z-index: 91; display: inline-flex; align-items: center; gap: 10px;
   height: 54px; padding: 0 22px 0 16px; border-radius: 999px; background: var(--gold-text); color: #fff;
   font: 400 11px/1 var(--sans); letter-spacing: .2em; text-transform: uppercase;
   box-shadow: 0 14px 34px -14px rgba(36, 29, 26, .55); transition: background .3s, transform .3s var(--ease);
@@ -515,7 +515,9 @@ em { font-style: italic; }
 @media (max-width: 900px) {
   .wa-float { right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); width: 54px; padding: 0; justify-content: center; }
   .wa-float-txt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-  .has-bar .wa-float { bottom: calc(84px + env(safe-area-inset-bottom)); }
+  /* Si aparece la barra inferior (Ver colección / carrito o la de compra), el botón sube por encima */
+  .wa-float { transition: background .3s, transform .3s var(--ease), bottom .5s var(--ease); }
+  .has-bar .wa-float, body:has(.mbar.show) .wa-float, body:has(.pbar.show) .wa-float { bottom: calc(84px + env(safe-area-inset-bottom)); }
 }
 @media print { .wa-float { display: none; } }
 
