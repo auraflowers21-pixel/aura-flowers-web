@@ -53,6 +53,28 @@
   ],
   "redirects": [
     {
+      "source": "/producto.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "(?<pieza>[a-z0-9-]+)"
+        }
+      ],
+      "destination": "/:pieza.html",
+      "permanent": true
+    },
+    {
+      "source": "/pendientes.html",
+      "destination": "/#coleccion",
+      "permanent": true
+    },
+    {
+      "source": "/pendientes",
+      "destination": "/#coleccion",
+      "permanent": true
+    },
+    {
       "source": "/colgante-orquidea-lila.html",
       "destination": "/#coleccion",
       "permanent": true
